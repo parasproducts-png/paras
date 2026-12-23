@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env.local
+.env
+data/uploads/*
+!data/uploads/.gitkeep
+*.tsbuildinfo
+next-env.d.ts
+*.ogg
+.next-dev

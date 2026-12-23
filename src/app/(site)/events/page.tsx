@@ -1,0 +1,82 @@
+import { PageFilm } from "@/components/PageFilm";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import Link from "next/link";
+import type { Metadata } from "next";
+import { RiCalendarLine, RiMapPinLine } from "@remixicon/react";
+import { readDb } from "@/lib/db";
+import { buildWhatsAppUrl } from "@/lib/utils";
+
+export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Forthcoming Events and Printing Exhibitions",
+  description:
+    "Upcoming print and packaging trade exhibitions, technical workshops, and Ink Kitchen sessions.",
+};
+
+export default async function EventsPage() {
+  const db = await readDb();
+
+  return (
+    <div className="min-h-screen bg-paper pb-20">
+      <PageFilm scene="events">
+        <h1 className="text-3xl font-bold tracking-[-0.025em] text-ink sm:text-[44px]">
+          Forthcoming events
+        </h1>
+        <p className="mt-3 max-w-[52ch] text-[16px] leading-relaxed text-ink-2">
+          Meet our team at trade exhibitions or reserve a colour-lab workshop slot.
+        </p>
+      </PageFilm>
+
+      <div className="mx-auto max-w-[1440px] px-4 pt-12 sm:px-6 lg:px-8">
+        <div data-stagger-group className="divide-y divide-rule border-y border-rule">
+          {db.events.map((evt) => {
+            const waUrl = buildWhatsAppUrl(
+              db.settings.whatsappNumber,
+              `Hello Paras Products, I would like to schedule a meeting during ${evt.title} (${evt.dateLabel}).`
+            );
+            return (
+              <article
+                data-stagger-item
+                key={evt.id}
+                className="grid gap-6 py-8 lg:grid-cols-12 lg:items-center"
+              >
+                <div className="lg:col-span-3">
+                  <p className="inline-flex items-center gap-2 text-[14px] font-semibold text-accent">
+                    <RiCalendarLine className="h-4 w-4 shrink-0" />
+                    {evt.dateLabel}
+                  </p>
+                  <p className="mt-2 inline-flex items-start gap-2 text-[13px] text-ink-2">
+                    <RiMapPinLine className="mt-0.5 h-4 w-4 shrink-0 text-muted" />
+                    <span>
+                      {evt.venue}
+                      <br />
+                      {evt.city}
+                    </span>
+                  </p>
+                </div>
+                <div className="lg:col-span-6">
+                  <p className="text-[13px] text-muted">{evt.category}, {evt.status}</p>
+                  <h2 className="mt-1 text-2xl font-bold text-ink">{evt.title}</h2>
+                  <p className="mt-3 max-w-[60ch] text-[15px] leading-relaxed text-ink-2">{evt.description}</p>
+                  {evt.booth && (
+                    <p className="mt-3 text-[13px] text-muted">{evt.booth}</p>
+                  )}
+                </div>
+                <div className="flex flex-col gap-2.5 lg:col-span-3">
+                  <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn-whatsapp gap-2 px-5 text-[14px]">
+                    <WhatsAppIcon />
+                    Book meeting
+                  </a>
+                  <Link href="/contact" className="btn-secondary px-5 text-[14px]">
+                    Send RSVP enquiry
+                  </Link>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,1161 @@
+{
+  "categories": [
+    {
+      "id": "cat-offset",
+      "name": "Offset Printing Inks",
+      "slug": "offset-printing-inks",
+      "shortDescription": "High-strength sheetfed, web-offset, and packaging carton inks engineered for sharp dot gain and rapid setting.",
+      "description": "Comprehensive portfolio of conventional, vegetable-oil based, and low-migration sheetfed offset inks suited for commercial catalogues, rigid folding cartons, pharma inserts, and high-speed publication presses.",
+      "image": "/images/cat-offset-inks.jpg",
+      "icon": "Layers",
+      "order": 1
+    },
+    {
+      "id": "cat-liquid",
+      "name": "Flexo & Gravure Liquid Inks",
+      "slug": "flexo-gravure-liquid-inks",
+      "shortDescription": "Toluene-free liquid packaging inks for BOPP, PET, CPP, PE films, milk pouches, and corrugated boards.",
+      "description": "Food-safety conscious flexible packaging inks formulated for crisp solids, reliable lamination bond strength, and clean press stability across wide-web rotogravure and CI flexographic lines.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "icon": "Droplets",
+      "order": 2
+    },
+    {
+      "id": "cat-uv",
+      "name": "UV & LED-UV Curable Inks",
+      "slug": "uv-led-uv-inks",
+      "shortDescription": "Instant-cure inks and coatings for non-absorbent substrates, metallised boards, and high-speed labels.",
+      "description": "Energy-efficient UV and LED-UV offset, flexo, and screen inks built for zero-wait finishing, high scuff resistance, and vivid opacity on synthetic films, PVC, PET, and laminated cartons.",
+      "image": "/images/cat-uv-inks.jpg",
+      "icon": "Sparkles",
+      "order": 3
+    },
+    {
+      "id": "cat-specialty",
+      "name": "Specialty & Screen Inks",
+      "slug": "specialty-screen-inks",
+      "shortDescription": "Metallic golds, silvers, fluorescent spot colours, security accents, and industrial screen inks.",
+      "description": "High-opacity graphic and industrial screen inks plus Pantone spot blends crafted to match strict brand standards on cartons, signage, textiles, metal cans, and durable industrial labels.",
+      "image": "/images/cat-offset-inks.jpg",
+      "icon": "Palette",
+      "order": 4
+    },
+    {
+      "id": "cat-media",
+      "name": "Digital Print Media",
+      "slug": "digital-print-media",
+      "shortDescription": "Non-tearable PET/PP synthetic films, adhesive label stocks, CAD rolls, and glossy art substrates.",
+      "description": "Application-ready digital print media engineered for HP Indigo, dry-toner laser, and wide-format inkjet systems covering photobooks, menus, tags, retail signage, and commercial packaging proofs.",
+      "image": "/images/cat-print-media.jpg",
+      "icon": "ScrollText",
+      "order": 5
+    },
+    {
+      "id": "cat-pressroom",
+      "name": "Pressroom Chemicals & Blankets",
+      "slug": "pressroom-chemicals-blankets",
+      "shortDescription": "Fountain solutions, FOGRA-aligned washes, compressible offset blankets, and auto-wash cloths.",
+      "description": "Essential pressroom consumables designed to minimize downtime, protect rollers, stabilize ink-water balance, and deliver consistent transfer quality across Heidelberg, Komori, Roland, and KBA presses.",
+      "image": "/images/cat-pressroom.jpg",
+      "icon": "FlaskConical",
+      "order": 6
+    },
+    {
+      "id": "cat-adhesives",
+      "name": "Lamination Adhesives & Coatings",
+      "slug": "lamination-adhesives-coatings",
+      "shortDescription": "Aqueous gloss/matte barrier coatings, OP varnishes, and solventless laminating adhesives.",
+      "description": "High-rub protective varnishes, inline aqueous coatings, soft-touch finishes, and food-grade lamination adhesives engineered to elevate carton shelf presence and durability.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "icon": "ShieldCheck",
+      "order": 7
+    }
+  ],
+  "brands": [
+    {
+      "id": "br-artience",
+      "name": "artience Toyo Ink",
+      "slug": "artience-toyo-ink",
+      "origin": "Japan / India",
+      "tagline": "Precision Sheetfed, UV & Toluene-Free Liquid Inks",
+      "description": "Authorised supply partner for high-strength offset inks, LED-UV packaging series, and toluene-free flexible packaging gravure & flexo systems.",
+      "specialties": [
+        "Offset Inks",
+        "Gravure & Flexo",
+        "LED-UV Curable"
+      ],
+      "website": "https://artience-toyoinkindia.com/",
+      "monogram": "AT",
+      "accentColor": "#C8A24D",
+      "featured": true
+    },
+    {
+      "id": "br-technova",
+      "name": "TechNova Imaging",
+      "slug": "technova",
+      "origin": "India",
+      "tagline": "Digital Print Media & Prepress Consumables",
+      "description": "Trusted distribution line for NovaLife synthetic substrates, NovaJet wide-format media, offset chemistry, and digital press consumables.",
+      "specialties": [
+        "Digital Media",
+        "Label Stocks",
+        "Pressroom Chemistry"
+      ],
+      "website": "https://www.technovaworld.com/",
+      "monogram": "TN",
+      "accentColor": "#1D4ED8",
+      "featured": true
+    },
+    {
+      "id": "br-polyplex",
+      "name": "Polyplex DigiPrint",
+      "slug": "polyplex-digiprint",
+      "origin": "India",
+      "tagline": "Non-Tearable Synthetic Films & Specialty Substrates",
+      "description": "Coated polyester and polypropylene digital print films engineered for extreme tear resistance, crisp toner adhesion, and waterproof commercial print.",
+      "specialties": [
+        "Saraprint PET",
+        "Synthetic Media",
+        "Reprographic Films"
+      ],
+      "website": "https://polyplexdigiprint.com/",
+      "monogram": "PD",
+      "accentColor": "#0F766E",
+      "featured": true
+    },
+    {
+      "id": "br-dic",
+      "name": "DIC India",
+      "slug": "dic-india",
+      "origin": "Japan / India",
+      "tagline": "Industrial Offset, Web & Packaging Ink Systems",
+      "description": "Global standard process inks, heatset web-offset series, and food-safe carton inks built for consistent mileage and colour stability.",
+      "specialties": [
+        "Process Sets",
+        "Carton Inks",
+        "Publication Inks"
+      ],
+      "monogram": "DC",
+      "accentColor": "#B91C1C",
+      "featured": true
+    },
+    {
+      "id": "br-flint",
+      "name": "Flint Group",
+      "slug": "flint-group",
+      "origin": "Global",
+      "tagline": "Blankets, Pressroom Chemicals & Packaging Inks",
+      "description": "High-performance compressible rubber blankets, low-VOC press washes, and specialty flexographic consumables for demanding multi-shift pressrooms.",
+      "specialties": [
+        "Offset Blankets",
+        "Varnishes",
+        "Press Washes"
+      ],
+      "monogram": "FG",
+      "accentColor": "#1E3A5F",
+      "featured": true
+    },
+    {
+      "id": "br-chemline",
+      "name": "Chemline Solutions",
+      "slug": "chemline",
+      "origin": "India",
+      "tagline": "Industrial Adhesives, Hotmelts & Barrier Coatings",
+      "description": "Specialty packaging adhesives, side-pasting emulsions, aqueous barrier coatings, and lamination solutions supporting sustainable print conversion.",
+      "specialties": [
+        "Lamination Adhesives",
+        "Barrier Coatings",
+        "Hotmelts"
+      ],
+      "website": "https://chemlineglobal.com/",
+      "monogram": "CL",
+      "accentColor": "#92400E",
+      "featured": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "name": "Toyo UltraGloss Process CMYK Offset Ink",
+      "slug": "toyo-ultragloss-process-cmyk-offset-ink",
+      "sku": "PP-OFF-101",
+      "categorySlug": "offset-printing-inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "High-density sheetfed process ink set with rapid setting, superior gloss retention, and sharp halftone reproduction.",
+      "description": "Engineered for high-speed multi-colour sheetfed presses running coated art paper, matt paper, and folding box board. Delivers balanced ink-water tolerance, minimal dot gain, and fast work-and-turn backup with exceptional rub resistance for commercial catalogues and premium cartons.",
+      "image": "/images/cat-offset-inks.jpg",
+      "indicativeMrp": 680,
+      "mrpUnit": "per kg",
+      "showMrp": true,
+      "mrpNote": "Rough estimate (excl. GST). Final B2B rate varies by shade (K/C/M/Y), order tonnage & press contract.",
+      "packSizes": [
+        "1 kg Vacuum Can",
+        "2.5 kg Can",
+        "200 kg Drum (Black)"
+      ],
+      "substrates": [
+        "Coated Art Paper",
+        "Art Card",
+        "FBB / SBS Carton Board",
+        "Matte Paper"
+      ],
+      "applications": [
+        "Commercial Brochures",
+        "Luxury Folding Cartons",
+        "Coffee-Table Books",
+        "Corporate Annual Reports"
+      ],
+      "features": [
+        "Vegetable-oil balanced binder system",
+        "Fast setting for immediate post-press folding & die-cutting",
+        "ISO 2846-1 compliant process colour gamut",
+        "Excellent overnight duct stability (stay-open formulation)"
+      ],
+      "specs": [
+        {
+          "label": "Ink Type",
+          "value": "Sheetfed Conventional Offset (CMYK)"
+        },
+        {
+          "label": "Tack (400 rpm, 30°C)",
+          "value": "8.0 – 9.5"
+        },
+        {
+          "label": "Setting Time (Art Paper)",
+          "value": "8 – 12 minutes"
+        },
+        {
+          "label": "Gloss (60° Gardner)",
+          "value": "68 – 75 GU"
+        },
+        {
+          "label": "Rub Resistance",
+          "value": "High (200+ strokes Sutherland)"
+        },
+        {
+          "label": "Lightfastness (Blue Wool)",
+          "value": "Y: 5 | M: 5 | C: 8 | K: 8"
+        }
+      ],
+      "leadTime": "Ready Stock — 24–48 hrs dispatch",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Toyo UltraGloss CMYK Offset Ink | Paras Products B2B Supplier",
+      "seoDescription": "Buy bulk Toyo UltraGloss sheetfed offset process CMYK inks with technical datasheets, indicative MRP, and fast pan-India B2B dispatch from Paras Products.",
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-02",
+      "name": "DIC Sovereign Low-Migration Carton Ink",
+      "slug": "dic-sovereign-low-migration-carton-ink",
+      "sku": "PP-OFF-204",
+      "categorySlug": "offset-printing-inks",
+      "brandSlug": "dic-india",
+      "shortDescription": "Low-odour, food-packaging compliant sheetfed offset ink formulated for pharma and FMCG secondary cartons.",
+      "description": "Developed specifically for food, confectionery, and pharmaceutical carton converters requiring strict odour control and low migration profiles. Offers clean printing across long continuous press runs with consistent colour density.",
+      "image": "/images/cat-offset-inks.jpg",
+      "indicativeMrp": 940,
+      "mrpUnit": "per kg",
+      "showMrp": true,
+      "mrpNote": "Indicative MRP estimate (excl. GST). Custom quotation provided for monthly blanket contracts.",
+      "packSizes": [
+        "1 kg Can",
+        "2.5 kg Can",
+        "5 kg Tin"
+      ],
+      "substrates": [
+        "SBS Food Board",
+        "FBB Carton Board",
+        "Recycled Duplex Board"
+      ],
+      "applications": [
+        "Pharma Cartons",
+        "Food & Beverage Packaging",
+        "Confectionery Boxes",
+        "Cosmetic Cartons"
+      ],
+      "features": [
+        "Low-odour mineral-oil-free formulation",
+        "Consistent colour strength at reduced film weights",
+        "High stackability with minimal set-off",
+        "Compatible with inline aqueous dispersion coatings"
+      ],
+      "specs": [
+        {
+          "label": "Compliance",
+          "value": "Low-Migration / Low-Odour Secondary Packaging"
+        },
+        {
+          "label": "Binder Base",
+          "value": "100% Vegetable Ester System"
+        },
+        {
+          "label": "Drying Mechanism",
+          "value": "Absorption + Oxidation"
+        },
+        {
+          "label": "Heat Resistance",
+          "value": "Up to 180°C (Foil Stamping Ready)"
+        },
+        {
+          "label": "Press Speed",
+          "value": "Up to 18,000 sheets/hr"
+        }
+      ],
+      "leadTime": "2–3 working days",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-03",
+      "name": "ApexGrav Toluene-Free Flexible Packaging Ink",
+      "slug": "apexgrav-toluene-free-flexible-packaging-ink",
+      "sku": "PP-LIQ-301",
+      "categorySlug": "flexo-gravure-liquid-inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "High-bond polyurethane toluene-free rotogravure ink series for PET, BOPP, and snack lamination pouches.",
+      "description": "Formulated without toluene or ketone hazards to meet modern food packaging safety norms. Provides superb printability at high press speeds (250–350 m/min) with low solvent retention and strong extrusion & solventless lamination bond strength.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": 420,
+      "mrpUnit": "per kg",
+      "showMrp": true,
+      "mrpNote": "Rough estimate for standard process colours (excl. GST). White & metallics quoted separately.",
+      "packSizes": [
+        "20 kg Pail",
+        "25 kg Carboy",
+        "180 kg Steel Drum"
+      ],
+      "substrates": [
+        "Corona-Treated PET",
+        "BOPP Film",
+        "Metallised PET",
+        "CPP"
+      ],
+      "applications": [
+        "Snack Pouches",
+        "Tea & Spice Laminates",
+        "FMCG Sachets",
+        "Frozen Food Wrappers"
+      ],
+      "features": [
+        "100% Toluene-free & MEK-free food-safe chemistry",
+        "Outstanding lamination bond strength with solventless adhesives",
+        "Low retained solvent for odour-critical packaging",
+        "Smooth vignette and reverse-print clarity"
+      ],
+      "specs": [
+        {
+          "label": "Process",
+          "value": "Rotogravure Reverse & Surface Print"
+        },
+        {
+          "label": "Viscosity (Zahn #2)",
+          "value": "16 – 19 seconds @ 25°C"
+        },
+        {
+          "label": "Solids Content",
+          "value": "30 – 45% (Shade dependent)"
+        },
+        {
+          "label": "Dilution Solvents",
+          "value": "Ethyl Acetate / IPA"
+        },
+        {
+          "label": "Press Speed",
+          "value": "Up to 350 m/min"
+        }
+      ],
+      "leadTime": "Ready Stock — Standard shades",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-04",
+      "name": "HydroFlex Water-Based Corrugated Ink",
+      "slug": "hydroflex-water-based-corrugated-ink",
+      "sku": "PP-LIQ-318",
+      "categorySlug": "flexo-gravure-liquid-inks",
+      "brandSlug": "dic-india",
+      "shortDescription": "Low-VOC water-based flexographic ink tailored for kraft liners, master cartons, and e-commerce shippers.",
+      "description": "Delivers bold solid coverage and crisp barcode readability on recycled kraft, bleached white-top liners, and corrugated boards. Fast drying with excellent wet-rub resistance and clean anilox release.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": 295,
+      "mrpUnit": "per kg",
+      "showMrp": true,
+      "mrpNote": "Rough estimate (excl. GST). Drum orders receive tiered bulk pricing.",
+      "packSizes": [
+        "25 kg Drum",
+        "50 kg Drum",
+        "200 kg Barrel"
+      ],
+      "substrates": [
+        "Kraft Liner Board",
+        "White-Top Corrugated",
+        "Test Liner"
+      ],
+      "applications": [
+        "Master Shipper Boxes",
+        "E-Commerce Cartons",
+        "Paper Carry Bags",
+        "Industrial Wrappers"
+      ],
+      "features": [
+        "Eco-conscious water-based low-VOC system",
+        "High pH stability reduces press-side adjustments",
+        "Excellent barcode edge sharpness",
+        "Rapid drying for inline folder-gluers"
+      ],
+      "specs": [
+        {
+          "label": "pH Range",
+          "value": "8.5 – 9.2"
+        },
+        {
+          "label": "Viscosity (Ford Cup #4)",
+          "value": "22 – 28 seconds"
+        },
+        {
+          "label": "Pigment Strength",
+          "value": "High (Economical dilution)"
+        },
+        {
+          "label": "Clean-up",
+          "value": "Water / Mild alkaline wash"
+        }
+      ],
+      "leadTime": "24–48 hrs dispatch",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-05",
+      "name": "LumaCure LED-UV High-Speed Offset Ink",
+      "slug": "lumacure-led-uv-high-speed-offset-ink",
+      "sku": "PP-UV-402",
+      "categorySlug": "uv-led-uv-inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Instant-curing LED-UV (385–395 nm) ink designed for non-absorbent plastic films, metallic boards, and tight turnarounds.",
+      "description": "Maximise press productivity with zero powder spray and instant dry-to-touch output. Compatible with modern LED-UV curing arrays and H-UV retrofits across commercial and packaging presses.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": 1650,
+      "mrpUnit": "per kg",
+      "showMrp": true,
+      "mrpNote": "Indicative MRP estimate (excl. GST). Request quote for complete CMYK + Opaque White kit.",
+      "packSizes": [
+        "1 kg UV-Shielded Can",
+        "2.5 kg Can"
+      ],
+      "substrates": [
+        "Metallised PET Board",
+        "PVC / PP Sheets",
+        "Uncoated Premium Paper",
+        "Synthetic Films"
+      ],
+      "applications": [
+        "Luxury Cosmetic Cartons",
+        "Lenticular & PVC Cards",
+        "Short-Run Fast-Turn Commercial",
+        "Rigid Labels"
+      ],
+      "features": [
+        "Cures instantly under 385 nm & 395 nm LED arrays",
+        "Zero ozone emission and lower pressroom heat load",
+        "Eliminates anti-set-off spray powder completely",
+        "Exceptional scratch and chemical resistance"
+      ],
+      "specs": [
+        {
+          "label": "Curing Wavelength",
+          "value": "385 nm – 395 nm LED-UV"
+        },
+        {
+          "label": "Energy Requirement",
+          "value": "40 – 60 mJ/cm²"
+        },
+        {
+          "label": "Viscosity",
+          "value": "Medium-High (High stability)"
+        },
+        {
+          "label": "Shelf Life",
+          "value": "12 months (stored < 25°C, dark)"
+        }
+      ],
+      "leadTime": "2–4 working days",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-06",
+      "name": "OptiUV High-Opacity Metallic Gold & Silver",
+      "slug": "optiuv-high-opacity-metallic-gold-silver",
+      "sku": "PP-SPEC-509",
+      "categorySlug": "specialty-screen-inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Brilliant mirror-like metallic gold (871/874) and silver (877) specialty inks for luxury packaging and festive editions.",
+      "description": "Leafing-grade micro-milled metallic pigments suspended in a high-gloss carrier vehicle to achieve dramatic foil-like brilliance directly on press without hot-foil tooling costs.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": 2150,
+      "mrpUnit": "per kg",
+      "showMrp": true,
+      "mrpNote": "Rough estimate for Rich Gold / Silver (excl. GST). Custom metallic Pantone blends via Ink Kitchen.",
+      "packSizes": [
+        "500 g Tin",
+        "1 kg Can",
+        "2.5 kg Can"
+      ],
+      "substrates": [
+        "Gloss Art Card",
+        "Black Dyed Paper",
+        "Laminated Cartons",
+        "Synthetic Tags"
+      ],
+      "applications": [
+        "Perfume & Spirits Boxes",
+        "Wedding & Festive Editions",
+        "Premium Book Jackets",
+        "Wine Labels"
+      ],
+      "features": [
+        "Rich bronze/gold brilliance comparable to cold-foil",
+        "Smooth transfer with minimal plate piling",
+        "Available in Pantone 871–877 references",
+        "Custom matched tones available via Paras Ink Kitchen"
+      ],
+      "specs": [
+        {
+          "label": "Shade Family",
+          "value": "Rich Gold, Pale Gold, Rich Pale, Silver"
+        },
+        {
+          "label": "Pigment Particle",
+          "value": "Ultra-fine leafing metallic flake"
+        },
+        {
+          "label": "Overprint Compatibility",
+          "value": "Direct gloss/matte coating tested"
+        },
+        {
+          "label": "Recommended Screen / Mesh",
+          "value": "Offset / 120–140T Screen"
+        }
+      ],
+      "leadTime": "Ready Stock / Custom mix in 48 hrs",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-07",
+      "name": "Saraprint Non-Tearable Digital PET Film",
+      "slug": "saraprint-non-tearable-digital-pet-film",
+      "sku": "PP-MED-601",
+      "categorySlug": "digital-print-media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Waterproof, tear-resistant coated polyester sheets engineered for dry-toner laser & HP Indigo production presses.",
+      "description": "Dual-side matte coated PET substrate that combines crisp photographic reproduction with extreme mechanical durability. Resists moisture, grease, chemicals, and repeated handling without lamination.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": 1850,
+      "mrpUnit": "per 100-sheet pack",
+      "showMrp": true,
+      "mrpNote": "Estimate for 175 micron (13x19 in) pack, excl. GST. Multiple thicknesses available.",
+      "packSizes": [
+        "100 Sheets (12×18 in)",
+        "100 Sheets (13×19 in)",
+        "Custom Roll Slitting"
+      ],
+      "substrates": [
+        "Coated Matte PET Polyester Film"
+      ],
+      "applications": [
+        "Restaurant Menus",
+        "Industrial Manuals",
+        "Garment Hang Tags",
+        "Outdoor Maps & Badges"
+      ],
+      "features": [
+        "100% waterproof, oil-resistant, and tear-proof",
+        "Zero-static coating for jam-free high-speed feeding",
+        "Superior toner anchorage and fold durability",
+        "Printable both sides without curling"
+      ],
+      "specs": [
+        {
+          "label": "Micron Options",
+          "value": "100 / 125 / 175 / 250 / 350 micron"
+        },
+        {
+          "label": "Finish",
+          "value": "Ultra-Smooth Matte White"
+        },
+        {
+          "label": "Press Compatibility",
+          "value": "Laser / Dry Toner / HP Indigo"
+        },
+        {
+          "label": "Service Temp",
+          "value": "-20°C to +120°C"
+        }
+      ],
+      "leadTime": "Ready Stock — Same/Next day dispatch",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-08",
+      "name": "NovaJet Self-Adhesive Digital Label Stock",
+      "slug": "novajet-self-adhesive-digital-label-stock",
+      "sku": "PP-MED-615",
+      "categorySlug": "digital-print-media",
+      "brandSlug": "technova",
+      "shortDescription": "Precision-converted paper and filmic self-adhesive sheets for high-vibrancy short-run product labels.",
+      "description": "High-tack acrylic permanent adhesive paired with lay-flat release liners ensures clean die-cutting and bubble-free application across cosmetics, pharma vials, food jars, and logistics barcodes.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": 1420,
+      "mrpUnit": "per 100-sheet pack",
+      "showMrp": true,
+      "mrpNote": "Rough estimate (excl. GST) for 13×19 in gloss paper/PVC grades.",
+      "packSizes": [
+        "100 Sheets (12×18 in)",
+        "100 Sheets (13×19 in)",
+        "Jumbo Rolls"
+      ],
+      "substrates": [
+        "Gloss Art Paper",
+        "Clear BOPP",
+        "White Matte PVC",
+        "Gold/Silver Metallic PET"
+      ],
+      "applications": [
+        "FMCG Bottle Labels",
+        "Pharma Vials",
+        "Logistics Shipping Labels",
+        "Asset Stickers"
+      ],
+      "features": [
+        "Clean bleed-free edge cutting on flatbed plotters",
+        "High-tack moisture-resistant adhesive",
+        "Lay-flat kraft liner minimizes printer curl",
+        "Compatible with UV, laser, and digital offset presses"
+      ],
+      "specs": [
+        {
+          "label": "Face Stock GSM",
+          "value": "80 – 100 gsm (paper) / 50 – 80 μm (film)"
+        },
+        {
+          "label": "Adhesive",
+          "value": "Permanent Acrylic Emulsion"
+        },
+        {
+          "label": "Application Temp",
+          "value": "Min +5°C"
+        },
+        {
+          "label": "Release Liner",
+          "value": "Glassine / Yellow Kraft 90–120 gsm"
+        }
+      ],
+      "leadTime": "Ready Stock",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-09",
+      "name": "Flint PolyComp Compressible Offset Blanket",
+      "slug": "flint-polycomp-compressible-offset-blanket",
+      "sku": "PP-PRS-701",
+      "categorySlug": "pressroom-chemicals-blankets",
+      "brandSlug": "flint-group",
+      "shortDescription": "Precision 4-ply compressible rubber offset blanket engineered for razor-sharp solids and minimal smash recovery time.",
+      "description": "Ideal for mixed commercial and heavy packaging carton runs. Features a micro-ground buffing surface that minimizes dot gain, releases sheets effortlessly, and resists swelling against both conventional and UV washes.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": 4850,
+      "mrpUnit": "per sq. mtr (barred extra)",
+      "showMrp": true,
+      "mrpNote": "Rough estimate per sq. meter. Custom barring available for Heidelberg, Komori, Roland & KBA.",
+      "packSizes": [
+        "Cut-to-Size Barred Blanket",
+        "Master Roll (10 m / 25 m)"
+      ],
+      "substrates": [
+        "All Commercial & Packaging Presses"
+      ],
+      "applications": [
+        "Sheetfed Offset",
+        "Packaging Carton Printing",
+        "Web Offset"
+      ],
+      "features": [
+        "Closed-cell compressible layer absorbs smash shocks",
+        "Superior ink transfer for solids and fine reversed type",
+        "Swelling-resistant top rubber compound",
+        "Custom precision aluminium barring available on order"
+      ],
+      "specs": [
+        {
+          "label": "Thickness",
+          "value": "1.95 mm (4-ply) / 1.70 mm (3-ply)"
+        },
+        {
+          "label": "Surface Roughness (Ra)",
+          "value": "0.9 – 1.2 μm"
+        },
+        {
+          "label": "Hardness (Shore A)",
+          "value": "78 – 80°"
+        },
+        {
+          "label": "Elongation @ 10 N/mm",
+          "value": "< 0.8%"
+        }
+      ],
+      "leadTime": "24–48 hrs custom barring",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-10",
+      "name": "NovaWash Pro FOGRA-Approved Blanket Wash",
+      "slug": "novawash-pro-fogra-approved-blanket-wash",
+      "sku": "PP-PRS-714",
+      "categorySlug": "pressroom-chemicals-blankets",
+      "brandSlug": "technova",
+      "shortDescription": "High-flash-point water-miscible press wash delivering rapid ink solvency with minimal roller swelling.",
+      "description": "Safe, economical manual and automatic blanket & roller wash engineered for high-volume commercial pressrooms. Cleans stubborn dried ink pigments rapidly while protecting rubber elastomers and extending blanket life.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": 245,
+      "mrpUnit": "per litre",
+      "showMrp": true,
+      "mrpNote": "Rough estimate (excl. GST). 200L barrel pricing offers substantial B2B savings.",
+      "packSizes": [
+        "5 Litre Jerrycan",
+        "20 Litre Drum",
+        "200 Litre Barrel"
+      ],
+      "substrates": [
+        "Auto-Wash Systems",
+        "Manual Wash Operations"
+      ],
+      "applications": [
+        "Offset Blanket Cleaning",
+        "Roller Maintenance",
+        "Colour Changeover"
+      ],
+      "features": [
+        "Flash point > 62°C for enhanced pressroom safety",
+        "Low aromatic odour profile",
+        "Leaves zero greasy residue on blankets",
+        "Water-miscible up to 30% for paper lint removal"
+      ],
+      "specs": [
+        {
+          "label": "Flash Point",
+          "value": "> 62°C (Closed Cup)"
+        },
+        {
+          "label": "Approval",
+          "value": "FOGRA Tested / OEM Safe"
+        },
+        {
+          "label": "Evaporation Rate",
+          "value": "Controlled Medium"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Conventional & Mixed EPDM/NBR Rollers"
+        }
+      ],
+      "leadTime": "Ready Stock — Daily dispatch",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-11",
+      "name": "AquaShield High-Gloss Aqueous Dispersion Coating",
+      "slug": "aquashield-high-gloss-aqueous-dispersion-coating",
+      "sku": "PP-ADH-802",
+      "categorySlug": "lamination-adhesives-coatings",
+      "brandSlug": "chemline",
+      "shortDescription": "Fast-drying inline water-based gloss coating offering crystal clarity, zero yellowing, and strong rub protection.",
+      "description": "Designed for inline chamber-doctor-blade and two-roller coating units on sheetfed offset presses. Provides fast block-free stacking, vibrant gloss pop over dark solids, and clean foil-stamp / glue-flap receptivity.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": 265,
+      "mrpUnit": "per kg",
+      "showMrp": true,
+      "mrpNote": "Rough estimate (excl. GST). Also available in Satin Matte & Soft-Touch Velvet grades.",
+      "packSizes": [
+        "25 kg Drum",
+        "50 kg Drum",
+        "200 kg Drum",
+        "1000 kg IBC"
+      ],
+      "substrates": [
+        "Coated Carton Board",
+        "Art Card",
+        "Duplex Board"
+      ],
+      "applications": [
+        "FMCG Cartons",
+        "Catalogue Covers",
+        "Pharma Folding Boxes",
+        "Luxury Rigid Boxes"
+      ],
+      "features": [
+        "Non-yellowing crystal-clear film",
+        "Rapid setting eliminates spray powder dependency",
+        "Strong scuff and fingerprint resistance",
+        "Food-packaging secondary carton compliant"
+      ],
+      "specs": [
+        {
+          "label": "Viscosity (Ford Cup #4)",
+          "value": "42 – 52 seconds @ 25°C"
+        },
+        {
+          "label": "Gloss (60°)",
+          "value": "75 – 84 GU"
+        },
+        {
+          "label": "Solids Content",
+          "value": "40 ± 2%"
+        },
+        {
+          "label": "pH",
+          "value": "8.0 – 8.8"
+        }
+      ],
+      "leadTime": "Ready Stock",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-12",
+      "name": "ChemBond Solventless Lamination Adhesive (2K)",
+      "slug": "chembond-solventless-lamination-adhesive-2k",
+      "sku": "PP-ADH-819",
+      "categorySlug": "lamination-adhesives-coatings",
+      "brandSlug": "chemline",
+      "shortDescription": "High-speed two-component solventless polyurethane adhesive for food-grade flexible packaging laminates.",
+      "description": "Built for modern high-output solventless laminators processing PET, BOPP, metallised films, aluminium foil, and PE. Fast curing kinetics enable quick slitting turnaround with zero primary aromatic amine migration risks.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": 360,
+      "mrpUnit": "per kg (set)",
+      "showMrp": true,
+      "mrpNote": "Rough estimate per blended kg set (excl. GST). Call for tanker/drum contract rates.",
+      "packSizes": [
+        "20 kg A + 16 kg B Pails",
+        "200 kg Drum Pair"
+      ],
+      "substrates": [
+        "PET / Met-PET",
+        "BOPP / CPP",
+        "Aluminium Foil",
+        "LDPE / LLDPE"
+      ],
+      "applications": [
+        "Barrier Food Pouches",
+        "Vacuum Packaging",
+        "Coffee & Dairy Laminates",
+        "Pharma Strips"
+      ],
+      "features": [
+        "100% solids — zero solvent emissions",
+        "Fast bond build for 24-hour slitting readiness",
+        "Excellent optical clarity on transparent structures",
+        "High COF retention for smooth form-fill-seal lines"
+      ],
+      "specs": [
+        {
+          "label": "Mix Ratio (NCO : OH)",
+          "value": "100 : 80 by weight"
+        },
+        {
+          "label": "Application Temp",
+          "value": "38 – 45°C"
+        },
+        {
+          "label": "Coating Weight",
+          "value": "1.4 – 2.2 g/m²"
+        },
+        {
+          "label": "Max Machine Speed",
+          "value": "Up to 450 m/min"
+        }
+      ],
+      "leadTime": "2–3 working days",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-20T10:00:00.000Z"
+    }
+  ],
+  "documents": [
+    {
+      "id": "doc-01",
+      "title": "Paras Products Master B2B Catalogue 2026–27",
+      "code": "PP-CAT-2026",
+      "type": "Catalogue",
+      "description": "Complete product index across offset inks, liquid packaging inks, UV systems, digital media, pressroom chemicals, and Ink Kitchen capabilities.",
+      "fileSizeLabel": "Generated PDF",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "doc-02",
+      "title": "Toyo UltraGloss CMYK Process Ink — Technical Data Sheet",
+      "code": "TDS-PP-OFF-101",
+      "type": "TDS",
+      "categorySlug": "offset-printing-inks",
+      "productId": "prod-01",
+      "description": "Tack, setting curve, lightfastness ratings, rub resistance, and press handling guidance.",
+      "fileSizeLabel": "Generated PDF",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "doc-03",
+      "title": "ApexGrav Toluene-Free Liquid Ink — Technical Data Sheet",
+      "code": "TDS-PP-LIQ-301",
+      "type": "TDS",
+      "categorySlug": "flexo-gravure-liquid-inks",
+      "productId": "prod-03",
+      "description": "Dilution ratios, viscosity windows, solvent retention notes, and lamination compatibility.",
+      "fileSizeLabel": "Generated PDF",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "doc-04",
+      "title": "LumaCure LED-UV Ink Series — Safety & Handling Sheet",
+      "code": "MSDS-PP-UV-402",
+      "type": "MSDS",
+      "categorySlug": "uv-led-uv-inks",
+      "productId": "prod-05",
+      "description": "Handling precautions, PPE guidance, storage temperature requirements, and spill response summary.",
+      "fileSizeLabel": "Generated PDF",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "doc-05",
+      "title": "Saraprint Synthetic PET Media — Application Guide",
+      "code": "GDE-PP-MED-601",
+      "type": "Guide",
+      "categorySlug": "digital-print-media",
+      "productId": "prod-07",
+      "description": "Printer profile recommendations, thickness selection matrix, finishing, and die-cutting tips.",
+      "fileSizeLabel": "Generated PDF",
+      "updatedAt": "2026-12-20"
+    },
+    {
+      "id": "doc-06",
+      "title": "Paras Ink Kitchen — Custom Shade Matching Brochure",
+      "code": "BR-IK-2026",
+      "type": "Brochure",
+      "description": "Overview of spectrophotometric shade formulation, Delta-E tolerances, minimum batch sizes, and turnaround SLAs.",
+      "fileSizeLabel": "Generated PDF",
+      "updatedAt": "2026-12-20"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-01",
+      "title": "PRINTPACK INDIA 2027",
+      "slug": "printpack-india-2027",
+      "dateLabel": "30 Jan – 03 Feb 2027",
+      "startDate": "2027-01-30",
+      "endDate": "2027-02-03",
+      "venue": "India Expo Centre & Mart",
+      "city": "Greater Noida, Delhi-NCR",
+      "booth": "Exhibition Visitor & Partner Desk (Details TBC)",
+      "category": "Print & Packaging Exhibition",
+      "description": "India's premier exhibition for printing, packaging, and converting technologies. Connect with the Paras Products technical team to discuss custom Ink Kitchen shade programs, toluene-free packaging systems, and annual pressroom supply contracts.",
+      "status": "Upcoming"
+    },
+    {
+      "id": "evt-02",
+      "title": "LabelExpo India Technical Meet",
+      "slug": "labelexpo-india-technical-meet",
+      "dateLabel": "18 – 21 Mar 2027",
+      "startDate": "2027-03-18",
+      "endDate": "2027-03-21",
+      "venue": "Pragati Maidan (Bharat Mandapam)",
+      "city": "New Delhi",
+      "booth": "Partner Briefing",
+      "category": "Narrow-Web & Labels",
+      "description": "Focused technical showcase covering UV/LED-UV label inks, synthetic non-tearable digital label stocks, and inline barrier coating solutions.",
+      "status": "Upcoming"
+    },
+    {
+      "id": "evt-03",
+      "title": "Paras Color Lab Open House & Workshop",
+      "slug": "paras-color-lab-open-house",
+      "dateLabel": "15 May 2027",
+      "startDate": "2027-05-15",
+      "endDate": "2027-05-15",
+      "venue": "Paras Ink Kitchen & Matching Centre",
+      "city": "Head Office Facility",
+      "booth": "By Prior RSVP",
+      "category": "Technical Workshop",
+      "description": "Hands-on session for press managers and brand QC teams on spectrophotometric colour control, Delta-E tolerances, Pantone drawdown verification, and waste reduction.",
+      "status": "Upcoming"
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "enq-seed-01",
+      "type": "quote",
+      "name": "Rajesh Mehta",
+      "company": "Crest Packaging Pvt. Ltd.",
+      "email": "procurement@crestpack.example",
+      "phone": "+91 98200 11223",
+      "city": "Mumbai",
+      "productId": "prod-01",
+      "productName": "Toyo UltraGloss Process CMYK Offset Ink",
+      "productSku": "PP-OFF-101",
+      "quantity": "500 kg / month",
+      "indicativeMrpShown": "₹680 per kg",
+      "message": "Looking for annual contract pricing for 4-colour Heidelberg XL press running folding cartons.",
+      "status": "New",
+      "createdAt": "2026-12-22T09:15:00.000Z"
+    }
+  ],
+  "settings": {
+    "companyName": "Paras Products",
+    "tagline": "Precision Printing Inks, Industrial Materials & Custom Ink Kitchen",
+    "foundedYear": 1995,
+    "yearsExperienceLabel": "30+",
+    "email": "parasproducts@parasproduct.com",
+    "phoneDisplay": "+91 98100 00000",
+    "phoneRaw": "+919810000000",
+    "whatsappNumber": "919810000000",
+    "addressLine1": "Industrial Printing Materials Hub",
+    "addressLine2": "Authorised Distribution & Ink Matching Centre",
+    "cityStatePin": "India",
+    "businessHours": "Mon – Sat: 9:30 AM – 6:30 PM IST",
+    "gstNote": "All indicative MRP figures shown are rough estimates excluding applicable GST & freight. Final B2B pricing is confirmed via formal quotation.",
+    "stats": [
+      {
+        "value": "30+",
+        "label": "Years Industry Experience"
+      },
+      {
+        "value": "6+",
+        "label": "Global Brand Partners"
+      },
+      {
+        "value": "250+",
+        "label": "SKUs & Consumables"
+      },
+      {
+        "value": "ΔE < 1.0",
+        "label": "Ink Kitchen Precision"
+      }
+    ],
+    "milestones": [
+      {
+        "year": "1995",
+        "title": "Foundation & Print Supply Roots",
+        "description": "Established Paras Products with a mission to bring dependable, genuine offset inks and pressroom materials to commercial printers."
+      },
+      {
+        "year": "2004",
+        "title": "Authorised Global Partnerships",
+        "description": "Expanded into authorised B2B distribution of leading international ink, blanket, and pressroom chemistry manufacturers."
+      },
+      {
+        "year": "2013",
+        "title": "Dedicated Ink Matching Centre",
+        "description": "Commissioned precision spectrophotometric matching and drawdown lab to deliver repeatable custom spot colours on tight schedules."
+      },
+      {
+        "year": "2020",
+        "title": "Digital Media & Liquid Packaging Expansion",
+        "description": "Added synthetic non-tearable digital substrates, LED-UV systems, and toluene-free flexible packaging inks to serve full-spectrum print converters."
+      },
+      {
+        "year": "2026",
+        "title": "Next-Gen Ink Kitchen & Digital B2B Desk",
+        "description": "Launched transparent indicative MRP catalogue, downloadable technical documentation, and dedicated Ink Kitchen custom shade portal."
+      }
+    ],
+    "inkKitchen": {
+      "badge": "Dedicated Sub-Division · Color Lab & Ink Kitchen",
+      "headline": "Paras Ink Kitchen & Precision Matching Centre",
+      "subheadline": "Custom Pantone, brand-standard, and substrate-specific spot ink formulations engineered with spectrophotometric accuracy.",
+      "introNote": "This dedicated Ink Kitchen micro-section is built to host Paras Products' complete custom ink blending details, lab standards, and shade library. Additional client specifications can be published anytime via the Admin Panel.",
+      "turnaroundLabel": "24 – 48 Hours",
+      "deltaETarget": "ΔE ≤ 1.0",
+      "minBatchLabel": "From 1 kg Trial to Tonnage",
+      "capabilities": [
+        {
+          "title": "Pantone® & Physical Sample Matching",
+          "description": "Match exact coated/uncoated Pantone references, swatch books, or printed client press sheets under D50/D65 daylight viewing."
+        },
+        {
+          "title": "Substrate-Specific Calibration",
+          "description": "Formulations tuned directly on your actual board, uncoated paper, kraft, BOPP, PET, or metallic film for true on-press accuracy."
+        },
+        {
+          "title": "Repeat Batch Traceability",
+          "description": "Every approved recipe is archived digitally by unique shade ID so re-orders months later match your original run consistently."
+        },
+        {
+          "title": "Rapid Pressroom Support",
+          "description": "Emergency shade top-ups and colour troubleshooting to eliminate expensive press downtime during high-stakes brand runs."
+        }
+      ],
+      "equipment": [
+        {
+          "name": "Spectrophotometer (D50 / D65)",
+          "purpose": "Measures LAB colour coordinates and verifies ΔE tolerance against master targets."
+        },
+        {
+          "name": "Precision Gravimetric Blending Scale",
+          "purpose": "Micro-gram accuracy dispensing for repeatable small trials and bulk scale-ups."
+        },
+        {
+          "name": "IGT / Automated Lab Proofer",
+          "purpose": "Simulates controlled ink film weight on the customer's exact substrate before dispatch."
+        },
+        {
+          "name": "Standardized Viewing Booth",
+          "purpose": "Eliminates metamerism under calibrated daylight, store TL84, and UV lighting sources."
+        }
+      ],
+      "processSteps": [
+        {
+          "step": "01",
+          "title": "Submit Shade Brief",
+          "detail": "Share Pantone code, HEX/CMYK target, substrate, ink type (Offset/UV/Flexo), finish, and required batch size."
+        },
+        {
+          "step": "02",
+          "title": "Lab Formulation",
+          "detail": "Our technicians calculate base pigment recipes digitally and weigh precision test batches in the Ink Kitchen."
+        },
+        {
+          "step": "03",
+          "title": "Drawdown & ΔE Proof",
+          "detail": "Printed drawdown strips are verified spectrophotometrically for ΔE ≤ 1.0 and shared for approval."
+        },
+        {
+          "step": "04",
+          "title": "Batch Blending & Dispatch",
+          "detail": "Approved recipe is blended in sealed containers, tagged with batch code, and dispatched with full traceability."
+        }
+      ],
+      "extraSections": [
+        {
+          "heading": "Additional Ink Kitchen Information",
+          "content": "Detailed Ink Kitchen capabilities, shade charts, specialised packaging compliance notes, and custom service SLAs will be updated here directly via the Paras Products content manager."
+        }
+      ]
+    }
+  }
+}

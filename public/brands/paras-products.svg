@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 66" role="img" aria-label="Paras Products">
+  <path fill="#00c4f5" d="M4 59V22C4 11 12 4 23 4h15v12H24a8 8 0 0 0-8 8v27Z"/>
+  <path fill="#ff267d" d="M26 4h13a20 20 0 0 1 0 40H19V32h20a8 8 0 0 0 0-16H26Z"/>
+  <path fill="#6435db" d="M26 4h12v12H26z"/>
+  <path fill="#ffca26" d="M37 59a7 7 0 0 1-14 0c0-4 7-12 7-12s7 8 7 12Z" transform="translate(0 -1) scale(1 .99)"/>
+  <g fill="none" stroke="#f8f8fc" stroke-width="6" stroke-linejoin="round">
+  <path d="M79 37V10h11a8 8 0 0 1 0 16H79M102 37l11-27h3l11 27m-21-8h17M135 37V10h11a7.5 7.5 0 0 1 0 15h-11m10 0 10 12M161 37l11-27h3l11 27m-21-8h17M212 15c-3-8-20-7-20 1 0 10 20 4 20 14 0 8-17 9-21 1"/>
+  <path stroke-width="2.6" d="M78 59V47h5a3.5 3.5 0 0 1 0 7h-5m17 5V47h5a3.3 3.3 0 0 1 0 6.6h-5m5 0 4 5.4M112 52.5a5.5 5.8 0 1 0 11 0 5.5 5.8 0 1 0-11 0ZM132 47h4a5.5 5.5 0 0 1 0 11h-4ZM150 46v8a4.5 4.5 0 0 0 9 0v-8M178 49a5.8 5.8 0 1 0 0 7M185 47h11m-5.5 0v12M212 49c-2-4-9-3-9 1 0 4 9 1 9 5 0 4-7 5-9 1"/>
+  </g>
+</svg>

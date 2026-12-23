@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 66" role="img" aria-label="Paras Products">
+  <path fill="#00c4f5" d="M4 59V22C4 11 12 4 23 4h15v12H24a8 8 0 0 0-8 8v27Z"/>
+  <path fill="#ff267d" d="M26 4h13a20 20 0 0 1 0 40H19V32h20a8 8 0 0 0 0-16H26Z"/>
+  <path fill="#6435db" d="M26 4h12v12H26z"/>
+  <path fill="#ffca26" d="M37 59a7 7 0 0 1-14 0c0-4 7-12 7-12s7 8 7 12Z" transform="translate(0 -1) scale(1 .99)"/>
+  
+</svg>
