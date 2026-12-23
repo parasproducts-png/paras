@@ -49,9 +49,20 @@ export async function POST(req: NextRequest) {
       });
     } else {
       const publicUploads = path.join(process.cwd(), "public", "uploads");
-      await fs.mkdir(publicUploads, { recursive: true });
-      await fs.writeFile(path.join(publicUploads, filename), bytes);
-      return NextResponse.json({ ok: true, url: `/uploads/${filename}` });
+      try {
+        await fs.mkdir(publicUploads, { recursive: true });
+        await fs.writeFile(path.join(publicUploads, filename), bytes);
+        return NextResponse.json({ ok: true, url: `/uploads/${filename}` });
+      } catch (err) {
+        const code = (err as NodeJS.ErrnoException)?.code;
+        if (code === "EROFS" || code === "EACCES" || code === "EPERM") {
+          return NextResponse.json(
+            { error: "Image disk uploads are unavailable on read-only serverless hosting; use a hosted image URL or object storage." },
+            { status: 503 }
+          );
+        }
+        throw err;
+      }
     }
   } catch {
     return NextResponse.json({ error: "File upload failed" }, { status: 500 });
