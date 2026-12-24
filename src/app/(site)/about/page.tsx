@@ -54,16 +54,16 @@ export default async function AboutPage() {
             <p className="mt-4 max-w-[60ch] text-[15px] leading-relaxed text-ink-2">
               Commercial printers, folding-carton converters, flexible packaging plants, and publication houses rely on Paras Products for over {settings.yearsExperienceLabel} years, pairing authorised global lines with custom matching inside our Ink Kitchen.
             </p>
-            <dl className="mt-8 grid grid-cols-2 gap-6 border-t border-rule pt-6">
+            <dl className="mt-8 grid grid-cols-1 gap-4 border-t border-rule pt-6 sm:grid-cols-2">
               {[
-                { icon: RiShieldCheckLine, title: "Batch traceability", desc: "Factory-sealed lots with documentation." },
-                { icon: RiAwardLine, title: "Authorised supply", desc: "Direct partner brands across print segments." },
-                { icon: RiTruckLine, title: "Reliable inventory", desc: "Dispatch aligned to press runs." },
-                { icon: RiGroupLine, title: "Technical support", desc: "On-press and colour-lab guidance." },
+                { icon: RiShieldCheckLine, title: "Batch traceability", desc: "Factory-sealed lots with documentation.", tone: "cyan" },
+                { icon: RiAwardLine, title: "Authorised supply", desc: "Direct partner brands across print segments.", tone: "lime" },
+                { icon: RiTruckLine, title: "Reliable inventory", desc: "Dispatch aligned to press runs.", tone: "coral" },
+                { icon: RiGroupLine, title: "Technical support", desc: "On-press and colour-lab guidance.", tone: "violet" },
               ].map((item) => (
-                <div key={item.title}>
-                  <item.icon className="h-5 w-5 text-accent" />
-                  <dt className="mt-2 text-[15px] font-semibold text-ink">{item.title}</dt>
+                <div key={item.title} className={`about-pillar about-pillar-${item.tone}`}>
+                  <item.icon className="about-pillar-icon h-5 w-5" />
+                  <dt className="mt-2.5 text-[15px] font-semibold text-ink">{item.title}</dt>
                   <dd className="mt-1 text-[13px] text-ink-2">{item.desc}</dd>
                 </div>
               ))}
@@ -90,8 +90,10 @@ export default async function AboutPage() {
           </div>
         </div>
 
-        <div className="surface-card mt-20 p-8 sm:p-12">
-          <div className="grid items-center gap-8 lg:grid-cols-12">
+        <div className="luminous-cta mt-20 rounded-2xl border border-rule p-8 sm:p-12">
+          <span className="luminous-cta-orb luminous-cta-orb-a" aria-hidden="true" />
+          <span className="luminous-cta-orb luminous-cta-orb-b" aria-hidden="true" />
+          <div className="relative z-10 grid items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-8">
               <h2 data-aos="ink-title" className="text-2xl font-bold text-ink sm:text-3xl">
                 Partner with an experienced print supplier

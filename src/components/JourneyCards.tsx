@@ -69,7 +69,7 @@ export function JourneyCards({
     <ol
       id={id}
       aria-label={ariaLabel}
-      className={`swatch-cards grid grid-cols-1 ${colsClass}`}
+      className={`swatch-cards grid grid-cols-2 ${colsClass}`}
     >
       {steps.map((step, i) => {
         const Icon = ICONS[step.icon];

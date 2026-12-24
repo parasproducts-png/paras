@@ -170,7 +170,7 @@ export default async function ProductDetailPage({
               {product.description}
             </p>
 
-            <div className="surface-card mt-6 p-5">
+            <div className="luminous-panel mt-6 p-5">
               <div className="flex flex-wrap items-baseline justify-between gap-2 text-[13px]">
                 <span className="text-muted">
                   {mrpShown ? "Indicative MRP (rough estimate)" : "B2B commercial pricing"}

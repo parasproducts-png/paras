@@ -63,7 +63,7 @@ export default async function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const theme = (await cookies()).get("paras-theme")?.value === "light" ? "light" : "dark";
+  const theme = (await cookies()).get("paras-theme")?.value === "dark" ? "dark" : "light";
   const db = await readDb();
   const orgJsonLd = {
     "@context": "https://schema.org",

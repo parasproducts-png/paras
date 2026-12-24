@@ -4,7 +4,7 @@ import { createContext, useContext, useState, type ReactNode } from "react";
 import { RiMoonLine, RiSunLine } from "@remixicon/react";
 
 type Theme = "light" | "dark";
-const ThemeContext = createContext({ theme: "dark" as Theme, toggle: () => {} });
+const ThemeContext = createContext({ theme: "light" as Theme, toggle: () => {} });
 export const useTheme = () => useContext(ThemeContext);
 
 export function ThemeProvider({ initial, children }: { initial: Theme; children: ReactNode }) {

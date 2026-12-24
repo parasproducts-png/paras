@@ -36,7 +36,7 @@ export default async function ContactPage() {
       <div className="mx-auto max-w-[1440px] px-4 pt-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <div className="surface-card p-7">
+            <div className="luminous-panel p-7">
               <h2 className="text-xl font-bold text-ink">Direct contact channels</h2>
               <dl className="mt-6 space-y-5 text-[14px]">
                 <a href={`mailto:${settings.email}`} className="flex items-start gap-3.5 text-ink transition-colors hover:text-accent">

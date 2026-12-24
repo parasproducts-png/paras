@@ -30,17 +30,18 @@ export default async function PartnersPage() {
 
       <div className="mx-auto max-w-[1440px] px-4 pt-12 sm:px-6 lg:px-8">
         <div data-stagger-group className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {db.brands.map((brand) => {
+          {db.brands.map((brand, idx) => {
             const productCount = db.products.filter((p) => p.brandSlug === brand.slug).length;
+            const tone = ["tone-cyan", "tone-magenta", "tone-violet", "tone-yellow", "tone-lime", "tone-coral"][idx % 6];
             return (
               <article
                 data-stagger-item
                 key={brand.id}
-                className="surface-card surface-card-interactive flex h-full flex-col p-7"
+                className={`pigment-card ${tone} flex h-full flex-col p-7`}
               >
                 <div className="flex items-center justify-between gap-3">
                   <PartnerLogo brand={brand} />
-                  <span className="inline-flex items-center gap-1 text-[13px] text-accent">
+                  <span className="tone-text inline-flex items-center gap-1 text-[13px] font-medium">
                     <RiAwardLine className="h-4 w-4" />
                     Authorised
                   </span>

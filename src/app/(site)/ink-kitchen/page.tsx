@@ -32,7 +32,7 @@ export default async function InkKitchenPage({
         <p className="mt-4 max-w-[52ch] text-[16px] leading-relaxed text-ink-2">
           Custom Pantone and spot ink matching verified with spectrophotometric precision.
         </p>
-        <dl className="mt-8 grid grid-cols-3 gap-6 border-y border-rule py-5">
+        <dl className="mt-8 grid grid-cols-1 gap-4 border-y border-rule py-5 min-[400px]:grid-cols-3 min-[400px]:gap-6">
           <div>
             <dt className="text-[12px] text-muted">Turnaround</dt>
             <dd className="mt-1 font-mono text-[15px] font-semibold text-ink">{inkKitchen.turnaroundLabel}</dd>
@@ -59,7 +59,7 @@ export default async function InkKitchenPage({
 
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
         {inkKitchen.introNote && (
-          <div className="mt-10 rounded-2xl border border-rule bg-paper-2 px-6 py-4 text-[14px] text-ink-2">
+          <div className="ink-note mt-10 px-6 py-4 text-[14px] leading-relaxed text-ink-2">
             {inkKitchen.introNote}
           </div>
         )}
@@ -96,28 +96,34 @@ export default async function InkKitchenPage({
         <div className="mt-20 grid gap-10 lg:grid-cols-2">
           <div>
             <h2 data-aos="ink-title" className="text-2xl font-bold text-ink">Lab capabilities</h2>
-            <ul className="mt-6 space-y-4">
-              {inkKitchen.capabilities.map((cap) => (
-                <li key={cap.title} className="flex items-start gap-3">
-                  <RiCheckboxCircleLine className="mt-1 h-4 w-4 shrink-0 text-accent" />
-                  <div>
-                    <h3 className="text-[15px] font-semibold text-ink">{cap.title}</h3>
-                    <p className="mt-1 text-[14px] leading-relaxed text-ink-2">{cap.description}</p>
-                  </div>
-                </li>
-              ))}
+            <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+              {inkKitchen.capabilities.map((cap, idx) => {
+                const tone = ["about-pillar-cyan", "about-pillar-lime", "about-pillar-coral", "about-pillar-violet"][idx % 4];
+                return (
+                  <li key={cap.title} className={`about-pillar ${tone} flex items-start gap-3`}>
+                    <RiCheckboxCircleLine className="about-pillar-icon mt-0.5 h-5 w-5 shrink-0" />
+                    <div>
+                      <h3 className="text-[15px] font-semibold text-ink">{cap.title}</h3>
+                      <p className="mt-1 text-[14px] leading-relaxed text-ink-2">{cap.description}</p>
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           </div>
 
           <div>
             <h2 data-aos="ink-title" className="text-2xl font-bold text-ink">Lab instrumentation</h2>
             <dl className="mt-6 divide-y divide-rule border-y border-rule">
-              {inkKitchen.equipment.map((eq) => (
-                <div key={eq.name} className="py-4">
-                  <dt className="text-[15px] font-semibold text-accent">{eq.name}</dt>
-                  <dd className="mt-1 text-[14px] text-ink-2">{eq.purpose}</dd>
-                </div>
-              ))}
+              {inkKitchen.equipment.map((eq, idx) => {
+                const tone = ["tone-cyan", "tone-violet", "tone-magenta", "tone-yellow"][idx % 4];
+                return (
+                  <div key={eq.name} className={`event-row ${tone} py-4`}>
+                    <dt className="tone-text text-[15px] font-semibold">{eq.name}</dt>
+                    <dd className="mt-1 text-[14px] text-ink-2">{eq.purpose}</dd>
+                  </div>
+                );
+              })}
             </dl>
           </div>
         </div>

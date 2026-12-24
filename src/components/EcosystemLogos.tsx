@@ -12,13 +12,10 @@ export function EcosystemLogos() {
   return (
     <div className="w-full pt-12">
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-2 border-t border-rule pt-12 sm:flex-row sm:items-baseline">
+        <div className="border-t border-rule pt-12">
           <h3 className="text-[19px] font-semibold text-ink">
             Compatible press and prepress ecosystems
           </h3>
-          <p className="text-[13px] text-muted">
-            Logos via <a href="https://thesvg.org/" className="link-glide text-ink-2">theSVG</a> for reference only.
-          </p>
         </div>
       </div>
       <div className="logo-marquee mt-8 w-full overflow-hidden">

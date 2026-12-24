@@ -30,7 +30,8 @@ export default async function EventsPage() {
 
       <div className="mx-auto max-w-[1440px] px-4 pt-12 sm:px-6 lg:px-8">
         <div data-stagger-group className="divide-y divide-rule border-y border-rule">
-          {db.events.map((evt) => {
+          {db.events.map((evt, idx) => {
+            const tone = ["tone-cyan", "tone-magenta", "tone-violet", "tone-yellow"][idx % 4];
             const waUrl = buildWhatsAppUrl(
               db.settings.whatsappNumber,
               `Hello Paras Products, I would like to schedule a meeting during ${evt.title} (${evt.dateLabel}).`
@@ -39,10 +40,10 @@ export default async function EventsPage() {
               <article
                 data-stagger-item
                 key={evt.id}
-                className="grid gap-6 py-8 lg:grid-cols-12 lg:items-center"
+                className={`event-row ${tone} grid gap-6 py-8 lg:grid-cols-12 lg:items-center`}
               >
                 <div className="lg:col-span-3">
-                  <p className="inline-flex items-center gap-2 text-[14px] font-semibold text-accent">
+                  <p className="tone-text inline-flex items-center gap-2 text-[14px] font-semibold">
                     <RiCalendarLine className="h-4 w-4 shrink-0" />
                     {evt.dateLabel}
                   </p>
@@ -75,6 +76,22 @@ export default async function EventsPage() {
               </article>
             );
           })}
+        </div>
+
+        <div className="luminous-cta mt-16 rounded-2xl border border-rule p-8 sm:p-10">
+          <span className="luminous-cta-orb luminous-cta-orb-a" aria-hidden="true" />
+          <span className="luminous-cta-orb luminous-cta-orb-b" aria-hidden="true" />
+          <div className="relative z-10 flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+            <div>
+              <h2 className="text-2xl font-bold text-ink">Book a pressroom or Ink Kitchen visit</h2>
+              <p className="mt-2 max-w-[52ch] text-[15px] text-ink-2">
+                Schedule a live drawdown demonstration or substrate trial with our technical team.
+              </p>
+            </div>
+            <Link href="/contact" className="btn-primary shrink-0 px-6 text-[14px]">
+              Schedule visit
+            </Link>
+          </div>
         </div>
       </div>
     </div>

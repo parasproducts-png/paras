@@ -201,7 +201,7 @@ export function ProductsCatalogueClient({
           </button>
         </div>
       ) : (
-        <div data-stagger-group className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div data-stagger-group className="mt-6 grid grid-cols-2 gap-3 sm:mt-8 sm:gap-6 lg:grid-cols-3">
           {filtered.map((product) => (
             <div data-stagger-item key={product.id} className="h-full min-w-0">
               <ProductCard
