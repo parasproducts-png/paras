@@ -69,6 +69,10 @@ export const metadata: Metadata = {
     images: [
       {
         url: toAbsoluteUrl("/images/hero-inks.jpg"),
+        ...(toAbsoluteUrl("/images/hero-inks.jpg").startsWith("https://")
+          ? { secureUrl: toAbsoluteUrl("/images/hero-inks.jpg") }
+          : {}),
+        type: "image/jpeg",
         width: 1200,
         height: 675,
         alt: "Paras Products industrial printing inks",
@@ -80,7 +84,12 @@ export const metadata: Metadata = {
     title: "Paras Products | B2B Printing & Industrial Materials Supplier",
     description:
       "Printing inks, pressroom consumables, digital media, and custom Pantone ink matching.",
-    images: [toAbsoluteUrl("/images/hero-inks.jpg")],
+    images: [
+      {
+        url: toAbsoluteUrl("/images/hero-inks.jpg"),
+        alt: "Paras Products industrial printing inks",
+      },
+    ],
   },
   robots: {
     index: true,

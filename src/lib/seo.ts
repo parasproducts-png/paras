@@ -6,12 +6,41 @@ export function getSiteUrl(): string {
   if (configured) {
     return configured.replace(/\/+$/, "");
   }
+  const prodVercel = process.env.VERCEL_PROJECT_PRODUCTION_URL?.trim();
+  if (prodVercel) {
+    const normalized = prodVercel.startsWith("http") ? prodVercel : `https://${prodVercel}`;
+    return normalized.replace(/\/+$/, "");
+  }
   const vercel = process.env.VERCEL_URL?.trim();
   if (vercel) {
     const normalized = vercel.startsWith("http") ? vercel : `https://${vercel}`;
     return normalized.replace(/\/+$/, "");
   }
   return "http://localhost:3000";
+}
+
+const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  "/images/hero-inks.jpg": { width: 1200, height: 675 },
+  "/images/cat-offset-inks.jpg": { width: 1200, height: 800 },
+  "/images/cat-liquid-inks.jpg": { width: 1200, height: 800 },
+  "/images/cat-uv-inks.jpg": { width: 1200, height: 800 },
+  "/images/cat-print-media.jpg": { width: 1200, height: 800 },
+  "/images/cat-pressroom.jpg": { width: 1200, height: 800 },
+  "/images/ink-kitchen-lab.jpg": { width: 1200, height: 800 },
+  "/images/corporate-heritage.jpg": { width: 1200, height: 800 },
+};
+
+function getImageMeta(pathOrUrl: string): { width: number; height: number; type: string } {
+  const cleanPath = pathOrUrl.split("?")[0];
+  const dims = IMAGE_DIMENSIONS[cleanPath] || { width: 1200, height: 675 };
+  const ext = cleanPath.toLowerCase().split(".").pop();
+  const type =
+    ext === "png"
+      ? "image/png"
+      : ext === "webp"
+      ? "image/webp"
+      : "image/jpeg";
+  return { ...dims, type };
 }
 
 export function toAbsoluteUrl(pathOrUrl: string): string {
@@ -60,6 +89,7 @@ export function buildPageMetadata({
 }): Metadata {
   const url = toAbsoluteUrl(path);
   const absImage = toAbsoluteUrl(image);
+  const imgMeta = getImageMeta(image);
 
   return {
     title,
@@ -78,8 +108,10 @@ export function buildPageMetadata({
       images: [
         {
           url: absImage,
-          width: 1200,
-          height: 675,
+          ...(absImage.startsWith("https://") ? { secureUrl: absImage } : {}),
+          type: imgMeta.type,
+          width: imgMeta.width,
+          height: imgMeta.height,
           alt: imageAlt,
         },
       ],
@@ -88,7 +120,7 @@ export function buildPageMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [absImage],
+      images: [{ url: absImage, alt: imageAlt }],
     },
     ...(noIndex
       ? {
