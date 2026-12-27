@@ -36,7 +36,7 @@ export function ProductFilm({ category, name }: { category: string; name: string
 export function PageFilm({ scene, children }: { scene: Scene; children: ReactNode }) {
   const { theme } = useTheme();
   const home = scene === "home";
-  const base = home ? "/images/ink-loop" + (theme === "light" ? "-light" : "") : "/reels/" + scene;
+  const base = "/reels/" + scene + (theme === "light" ? "-light" : "");
   const video = useRef<HTMLVideoElement>(null);
 
   useEffect(() => {
@@ -71,22 +71,10 @@ export function PageFilm({ scene, children }: { scene: Scene; children: ReactNod
       <section className="film-banner print-hero" data-scene={scene}>
         <div className="print-hero-stage">
           <div className="film-copy">{children}</div>
-          <div className="print-hero-media">
-            <video
-              key={base}
-              ref={video}
-              muted
-              playsInline
-              loop
-              preload="metadata"
-              disablePictureInPicture
-              disableRemotePlayback
-              aria-hidden="true"
-              tabIndex={-1}
-              poster={base + ".webp"}
-              src={base + ".mp4"}
-            />
-          </div>
+          <picture className="print-hero-media" aria-hidden="true">
+            <source media="(prefers-reduced-motion: reduce)" srcSet="/images/ink-knot-still.webp" />
+            <img src="/images/ink-knot.webp" alt="" width={600} height={600} fetchPriority="high" />
+          </picture>
         </div>
       </section>
     );

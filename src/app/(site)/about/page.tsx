@@ -1,7 +1,6 @@
 import { PageFilm } from "@/components/PageFilm";
 import { JourneyCards, type JourneyIconName } from "@/components/JourneyCards";
 import Link from "next/link";
-import type { Metadata } from "next";
 import {
   RiAwardLine,
   RiCheckboxCircleLine,
@@ -10,21 +9,60 @@ import {
   RiGroupLine,
 } from "@remixicon/react";
 import { readDb } from "@/lib/db";
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  getSiteUrl,
+  safeJsonLd,
+  toAbsoluteUrl,
+} from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "About Paras Products: Company History and Experience",
+export const metadata = buildPageMetadata({
+  title: "About Paras Products: Company History & Experience",
   description:
-    "Paras Products' history supplying printing inks, industrial consumables, digital media, and Ink Kitchen services across India.",
-};
+    "Paras Products' history supplying printing inks, industrial consumables, digital media, and Ink Kitchen colour matching services across India.",
+  path: "/about",
+  image: "/images/corporate-heritage.jpg",
+  imageAlt: "Offset printing press and commercial print shop facility",
+  keywords: [
+    "about Paras Products",
+    "printing ink supplier since 1995",
+    "industrial printing materials India",
+  ],
+});
 
 export default async function AboutPage() {
   const db = await readDb();
   const { settings } = db;
+  const baseUrl = getSiteUrl();
+
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "About", path: "/about" },
+  ]);
+
+  const aboutJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: `About ${settings.companyName}`,
+    url: toAbsoluteUrl("/about"),
+    description: settings.tagline,
+    mainEntity: { "@id": `${baseUrl}/#organization` },
+  };
 
   return (
     <div className="min-h-screen bg-paper pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(aboutJsonLd) }}
+      />
+
       <PageFilm scene="about">
         <h1 className="max-w-[26ch] text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-[46px]">
           Supplying printing inks and pressroom materials since {settings.foundedYear}
@@ -38,7 +76,8 @@ export default async function AboutPage() {
         <div className="grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-2xl border border-rule bg-paper-2">
-              <img data-aos="ink-photo"
+              <img
+                data-aos="ink-photo"
                 src="/images/corporate-heritage.jpg"
                 alt="Offset printing press and stacked paper in a commercial print shop"
                 width={960}

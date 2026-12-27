@@ -1,24 +1,75 @@
 import { PageFilm } from "@/components/PageFilm";
 import { PartnerLogo } from "@/components/PartnerLogo";
 import Link from "next/link";
-import type { Metadata } from "next";
 import { RiAwardLine, RiExternalLinkLine } from "@remixicon/react";
 import { readDb } from "@/lib/db";
 import { EcosystemLogos } from "@/components/EcosystemLogos";
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  safeJsonLd,
+  toAbsoluteUrl,
+} from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
+export const metadata = buildPageMetadata({
   title: "Authorised Brand Partners",
   description:
-    "Global printing ink, digital media, pressroom chemical, and adhesive manufacturers represented by Paras Products.",
-};
+    "Global printing ink, digital media, pressroom chemical, and adhesive manufacturers represented by Paras Products across India.",
+  path: "/partners",
+  image: "/images/hero-inks.jpg",
+  imageAlt: "Authorised global printing ink and industrial material partners",
+  keywords: [
+    "authorised printing ink distributor India",
+    "artience Toyo Ink distributor",
+    "TechNova digital media supplier",
+    "Polyplex DigiPrint",
+    "DIC India inks",
+    "Flint Group blankets",
+  ],
+});
 
 export default async function PartnersPage() {
   const db = await readDb();
 
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Partners", path: "/partners" },
+  ]);
+
+  const partnersJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Authorised Brand Partners — Paras Products",
+    url: toAbsoluteUrl("/partners"),
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: db.brands.length,
+      itemListElement: db.brands.map((brand, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        item: {
+          "@type": "Brand",
+          name: brand.name,
+          description: brand.description,
+          ...(brand.website ? { url: brand.website } : {}),
+        },
+      })),
+    },
+  };
+
   return (
     <div className="min-h-screen bg-paper pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(partnersJsonLd) }}
+      />
+
       <PageFilm scene="partners">
         <h1 className="text-3xl font-bold tracking-[-0.025em] text-ink sm:text-[44px]">
           Authorised brand partners

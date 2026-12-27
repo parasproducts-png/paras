@@ -69,10 +69,28 @@ export function MotionDirector() {
         gsap.utils.toArray<HTMLElement>("[data-aos]").forEach((el) => {
           ScrollTrigger.create({
             trigger: el,
-            start: "top 90%",
+            start: "top 88%",
             once: true,
             onEnter: () => el.classList.add("aos-animate"),
           });
+        });
+
+        gsap.utils.toArray<HTMLElement>("[data-tl-spine]").forEach((spine) => {
+          gsap.fromTo(
+            spine,
+            { scaleY: 0 },
+            {
+              scaleY: 1,
+              ease: "none",
+              transformOrigin: "top center",
+              scrollTrigger: {
+                trigger: spine.parentElement || spine,
+                start: "top 82%",
+                end: "bottom 72%",
+                scrub: 0.35,
+              },
+            }
+          );
         });
 
         gsap.utils.toArray<HTMLElement>("[data-parallax]").forEach((el) => {
@@ -99,6 +117,40 @@ export function MotionDirector() {
             scrollTrigger: {
               trigger: el,
               start: "top 88%",
+              once: true,
+            },
+          });
+        });
+
+        gsap.utils.toArray<HTMLElement>("[data-draw-rule]").forEach((el) => {
+          gsap.fromTo(
+            el,
+            { scaleX: 0 },
+            {
+              scaleX: 1,
+              duration: 0.9,
+              ease: "power3.out",
+              transformOrigin: "left center",
+              scrollTrigger: {
+                trigger: el,
+                start: "top 90%",
+                once: true,
+              },
+            }
+          );
+        });
+
+        gsap.utils.toArray<HTMLElement>(".luminous-cta").forEach((el) => {
+          gsap.from(el, {
+            y: 20,
+            scale: 0.985,
+            opacity: 0,
+            duration: 0.72,
+            ease: "power3.out",
+            clearProps: "transform,opacity",
+            scrollTrigger: {
+              trigger: el,
+              start: "top 90%",
               once: true,
             },
           });

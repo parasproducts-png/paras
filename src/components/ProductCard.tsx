@@ -8,14 +8,16 @@ import { formatINR, safeImageSrc } from "@/lib/utils";
 import type { BrandPartner, Category, Product } from "@/lib/types";
 
 // Match droplet framing to photos that actually show liquid/paste ink or paint.
-const INK_DROP_IMAGE_TONES: Record<string, { pigment: string; soft: string }> = {
+const INK_DROP_IMAGE_TONES: Record<string, { pigment: string; soft: string; edge: string }> = {
   "/images/cat-offset-inks.jpg": {
     pigment: "var(--color-magenta)",
     soft: "var(--ps-coral-rim)",
+    edge: "var(--color-magenta)",
   },
   "/images/cat-liquid-inks.jpg": {
     pigment: "var(--color-cyan)",
     soft: "var(--ps-cyan-rim)",
+    edge: "var(--ps-cyan-mid)",
   },
 };
 
@@ -24,19 +26,19 @@ const CATEGORY_TONES: Record<string, string> = {
   "flexo-gravure-liquid-inks": "yellow",
   "uv-led-uv-inks": "violet",
   "specialty-screen-inks": "magenta",
-  "digital-print-media": "slate",
-  "pressroom-chemicals-blankets": "teal",
+  "digital-print-media": "emerald",
+  "pressroom-chemicals-blankets": "amber",
   "lamination-adhesives-coatings": "coral",
 };
 
-const TONE_VARS: Record<string, { pigment: string; soft: string }> = {
-  cyan: { pigment: "var(--color-cyan)", soft: "var(--ps-cyan-rim)" },
-  yellow: { pigment: "var(--color-yellow)", soft: "var(--color-accent)" },
-  violet: { pigment: "var(--color-violet)", soft: "var(--ps-violet-rim)" },
-  magenta: { pigment: "var(--color-magenta)", soft: "var(--ps-coral-rim)" },
-  slate: { pigment: "var(--color-ink-2)", soft: "var(--color-cyan)" },
-  teal: { pigment: "var(--ps-lime-deep)", soft: "var(--ps-lime-rim)" },
-  coral: { pigment: "var(--ps-coral-rim)", soft: "var(--color-yellow)" },
+const TONE_VARS: Record<string, { pigment: string; soft: string; edge: string }> = {
+  cyan: { pigment: "var(--color-cyan)", soft: "var(--ps-cyan-rim)", edge: "var(--ps-cyan-mid)" },
+  yellow: { pigment: "var(--color-yellow)", soft: "var(--color-accent)", edge: "var(--color-yellow)" },
+  violet: { pigment: "var(--color-violet)", soft: "var(--ps-violet-rim)", edge: "var(--color-violet)" },
+  magenta: { pigment: "var(--color-magenta)", soft: "var(--ps-coral-rim)", edge: "var(--color-magenta)" },
+  emerald: { pigment: "var(--color-success)", soft: "var(--ps-lime-rim)", edge: "var(--ps-lime-deep)" },
+  amber: { pigment: "var(--color-yellow)", soft: "var(--ps-lime-rim)", edge: "var(--color-yellow)" },
+  coral: { pigment: "var(--ps-coral-rim)", soft: "var(--color-yellow)", edge: "var(--color-magenta)" },
 };
 
 export function ProductCard({
@@ -69,17 +71,21 @@ export function ProductCard({
       style={{
         ["--tag-pigment" as string]: tone.pigment,
         ["--tag-soft" as string]: tone.soft,
+        ["--tag-edge" as string]: tone.edge,
       }}
     >
+      {/* Subtle pigment top-wash overlay to differentiate cards cleanly */}
+      <span aria-hidden="true" className="ink-tag-overlay" />
+
       {/* Punched hang-tag eyelet hole */}
       <span aria-hidden="true" className="ink-tag-hole" />
 
-      {/* Ink-drop specimen for ink/paint categories; clean rectangular frame for media, rolls, blankets, and chemicals */}
-      <Link
-        href={`/products/${product.slug}`}
-        className="ink-tag-specimen"
-        aria-label={`View ${product.name}`}
-      >
+        {/* Ink-drop specimen for ink/paint categories; clean rectangular frame for media, rolls, blankets, and chemicals */}
+        <Link
+          href={`/products/${product.slug}`}
+          className="ink-tag-specimen"
+          aria-label={`View ${product.name}`}
+        >
         {isInkDrop ? (
           <svg
             aria-hidden="true"

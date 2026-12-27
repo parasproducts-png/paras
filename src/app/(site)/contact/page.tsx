@@ -1,29 +1,67 @@
 import { PageFilm } from "@/components/PageFilm";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
-import type { Metadata } from "next";
 import { RiTimeLine, RiMailLine, RiPhoneLine } from "@remixicon/react";
 import { readDb } from "@/lib/db";
 import { ContactFormClient } from "@/components/ContactFormClient";
 import { buildWhatsAppUrl } from "@/lib/utils";
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  getSiteUrl,
+  safeJsonLd,
+  toAbsoluteUrl,
+} from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Contact and Request B2B Quotation",
+export const metadata = buildPageMetadata({
+  title: "Contact & Request B2B Quotation",
   description:
     "Reach Paras Products for bulk printing ink quotations, datasheets, or Ink Kitchen shade matches at parasproducts@parasproduct.com.",
-};
+  path: "/contact",
+  image: "/images/hero-inks.jpg",
+  imageAlt: "Contact Paras Products sales desk and Ink Kitchen",
+  keywords: [
+    "Paras Products contact",
+    "printing ink quotation India",
+    "bulk ink supplier enquiry",
+    "Ink Kitchen shade matching request",
+  ],
+});
 
 export default async function ContactPage() {
   const db = await readDb();
   const { settings } = db;
+  const baseUrl = getSiteUrl();
   const waUrl = buildWhatsAppUrl(
     settings.whatsappNumber,
     "Hello Paras Products, I would like to request a B2B quotation."
   );
 
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Contact", path: "/contact" },
+  ]);
+
+  const contactJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    name: `Contact ${settings.companyName}`,
+    url: toAbsoluteUrl("/contact"),
+    mainEntity: { "@id": `${baseUrl}/#organization` },
+  };
+
   return (
     <div className="min-h-screen bg-paper pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(contactJsonLd) }}
+      />
+
       <PageFilm scene="contact">
         <h1 className="text-3xl font-bold tracking-[-0.025em] text-ink sm:text-[44px]">
           Contact Paras Products

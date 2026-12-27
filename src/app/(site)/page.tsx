@@ -4,7 +4,7 @@ import Link from "next/link";
 import {
   RiAwardLine,
   RiCalendarLine,
-  RiCheckboxCircleLine,
+  RiAddLine,
   RiDownloadLine,
   RiFileTextLine,
   RiFlaskLine,
@@ -18,17 +18,37 @@ import {
   RiTruckLine,
 } from "@remixicon/react";
 import { readDb } from "@/lib/db";
+import { buildPageMetadata } from "@/lib/seo";
 import { PageFilm } from "@/components/PageFilm";
+import { AnswerBlocks } from "@/components/AnswerBlocks";
 import { SystemOverviewPanel } from "@/components/SystemOverviewPanel";
 import { EcosystemLogos } from "@/components/EcosystemLogos";
 import { JourneyCards, type JourneyIconName } from "@/components/JourneyCards";
 import { PigmentSpotlightCards } from "@/components/PigmentSpotlightCards";
-import { FeaturedProductsSection, InkSwatchPreviewWidget } from "@/components/HomeInteractive";
+import { ShadeExplorer } from "@/components/ShadeExplorer";
+import { FeaturedProductsSection } from "@/components/HomeInteractive";
 import { buildWhatsAppUrl, safeImageSrc } from "@/lib/utils";
 
 const divisionIcons = new Map(Object.entries({ Layers: RiStackLine, Droplets: RiDropLine, Sparkles: RiSparklingLine, Palette: RiPaletteLine, ScrollText: RiFileList3Line, FlaskConical: RiFlaskLine, ShieldCheck: RiShieldCheckLine }));
 
 export const dynamic = "force-dynamic";
+
+export const metadata = buildPageMetadata({
+  title: "Paras Products | B2B Printing Inks, Industrial Materials & Ink Kitchen",
+  description:
+    "Authorised B2B supplier of offset inks, flexo and gravure liquid inks, LED-UV systems, digital print media, pressroom chemicals, and custom Pantone Ink Kitchen shade matching in India.",
+  path: "/",
+  keywords: [
+    "printing inks supplier India",
+    "offset printing inks",
+    "flexo gravure liquid inks",
+    "LED-UV inks",
+    "Pantone ink matching",
+    "Ink Kitchen",
+    "pressroom consumables",
+    "digital print media",
+  ],
+});
 
 export default async function HomePage() {
   const db = await readDb();
@@ -48,7 +68,25 @@ export default async function HomePage() {
         </div>
         <h1 className="font-bold">
           <span data-print-word>Printing</span>{" "}<span data-print-word>inks.</span><br />
-          <span data-print-word>Precise</span>{" "}<span data-print-word className="process-text">colour.</span>
+          <span data-print-word>Precise</span>{" "}
+          <span data-print-word className="hero-draw-wrap">
+            <span className="process-text">colour.</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 220 18"
+              preserveAspectRatio="none"
+              className="hero-draw-underline"
+            >
+              <path
+                d="M3 13 C 52 5, 118 4, 217 11"
+                pathLength="1"
+                fill="none"
+                stroke="var(--color-accent)"
+                strokeWidth="4.5"
+                strokeLinecap="round"
+              />
+            </svg>
+          </span>
         </h1>
         <p data-hero-item className="mt-6 max-w-[42ch] text-base leading-relaxed text-ink-2 lg:text-lg">
           Offset, flexo and UV inks, pressroom materials, and custom shade matching.
@@ -76,6 +114,7 @@ export default async function HomePage() {
       {/* Value pillars: 2-column compact grid on mobile */}
       <section className="border-t border-rule bg-paper">
         <div className="mx-auto max-w-[1440px] px-4 py-10 sm:px-6 sm:py-16 lg:px-8">
+          <div data-draw-rule aria-hidden="true" className="mb-6 h-[1px] w-full origin-left bg-rule-strong sm:mb-8" />
           <div data-stagger-group className="grid grid-cols-2 gap-x-4 gap-y-6 sm:gap-8 lg:grid-cols-4">
             {[
               { icon: RiShieldCheckLine, title: "Authorised supply", desc: "Direct manufacturer lines with sealed lots and batch certificates." },
@@ -175,81 +214,29 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Dedicated Ink Kitchen and Matching Centre */}
-      <section className="border-t border-rule bg-paper-2 py-14 sm:py-20 lg:py-28">
-        <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
-            <div data-aos="ink-title" className="lg:col-span-6">
-              <h2 className="text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-[42px]">
-                {settings.inkKitchen.headline}
-              </h2>
-              <p className="mt-4 max-w-[54ch] text-[16px] leading-relaxed text-ink-2">
-                {settings.inkKitchen.subheadline}
-              </p>
+      <section className="kitchen-feature" aria-labelledby="kitchen-heading">
+        <div className="kitchen-layout">
+          <div className="kitchen-intro" data-aos="ink-title">
+            <h2 id="kitchen-heading">{settings.inkKitchen.headline}</h2>
+            <p>{settings.inkKitchen.subheadline}</p>
+          </div>
 
-              <dl className="mt-8 grid grid-cols-1 gap-4 border-y border-rule py-5 min-[400px]:grid-cols-3 min-[400px]:gap-6">
-                <div>
-                  <dt className="text-[12px] text-muted">Turnaround</dt>
-                  <dd className="mt-1 font-mono text-[15px] font-semibold text-ink">
-                    {settings.inkKitchen.turnaroundLabel}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-[12px] text-muted">Tolerance</dt>
-                  <dd className="mt-1 font-mono text-[15px] font-semibold text-accent">
-                    {settings.inkKitchen.deltaETarget}
-                  </dd>
-                </div>
-                <div>
-                  <dt className="text-[12px] text-muted">Batching</dt>
-                  <dd className="mt-1 font-mono text-[15px] font-semibold text-ink">
-                    1 kg to drum
-                  </dd>
-                </div>
-              </dl>
+          <ShadeExplorer whatsappNumber={settings.whatsappNumber} />
 
-              <ul className="mt-6 divide-y divide-rule border-b border-rule text-[14.5px] text-ink-2">
-                {settings.inkKitchen.capabilities.slice(0, 3).map((cap) => (
-                  <li key={cap.title} className="flex items-start gap-3 py-3.5">
-                    <RiCheckboxCircleLine className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
-                    <span>
-                      <strong className="font-semibold text-ink">{cap.title}:</strong> {cap.description}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-8 flex flex-wrap gap-3">
-                <Link href="/ink-kitchen" className="btn-primary px-6 text-[14px]">
-                  Open Ink Kitchen
-                </Link>
-                <a
-                  href={buildWhatsAppUrl(
-                    settings.whatsappNumber,
-                    "Hello Paras Ink Kitchen, I need a custom Pantone or spot ink shade match."
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-secondary px-5 text-[14px]"
-                >
-                  Send sample on WhatsApp
-                </a>
-              </div>
-            </div>
-
-            <div className="space-y-5 lg:col-span-6">
-              <div data-aos="ink-photo" className="overflow-hidden rounded-2xl border border-rule bg-paper">
-                <img
-                  data-parallax="6"
-                  src="/images/ink-kitchen-lab.jpg"
-                  alt="Orange ink sample being checked against a colour swatch"
-                  width={960}
-                  height={480}
-                  className="photo-editorial aspect-[16/8] w-full scale-105 object-cover"
-                />
-              </div>
-              <InkSwatchPreviewWidget />
-            </div>
+          <div className="kitchen-service">
+            <dl className="kitchen-facts">
+              <div><dt>Turnaround</dt><dd>{settings.inkKitchen.turnaroundLabel}</dd></div>
+              <div><dt>Tolerance</dt><dd>{settings.inkKitchen.deltaETarget}</dd></div>
+              <div><dt>Batch size</dt><dd>1 kg to drum</dd></div>
+            </dl>
+            <img src="/images/ink-kitchen-lab.jpg" width={1200} height={800}
+              alt="Orange ink being spread beside a reference swatch" loading="lazy" />
+            {settings.inkKitchen.capabilities.slice(0, 3).map(cap => (
+              <details key={cap.title}>
+                <summary>{cap.title}<RiAddLine size={18} aria-hidden="true" /></summary>
+                <p>{cap.description}</p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
@@ -434,6 +421,31 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Direct answer blocks for buyers and search engines */}
+      <AnswerBlocks
+        id="buyers-faq"
+        heading="Frequently asked questions"
+        subheading="Direct answers on product supply, indicative MRP pricing, custom shade matching, and technical documentation."
+        items={[
+          {
+            question: "What does Paras Products supply?",
+            answer: `Founded in ${settings.foundedYear}, Paras Products is a B2B supplier of ${categories.map((c) => c.name.toLowerCase()).join(", ")}. We serve commercial printers, folding-carton converters, flexible packaging plants, and publication houses across India.`,
+          },
+          {
+            question: "Which printing ink and media brands are authorised?",
+            answer: `We represent authorised global and Indian lines including ${brands.map((b) => b.name).join(", ")}, supplying factory-sealed stock with batch traceability and technical datasheets.`,
+          },
+          {
+            question: "Is Paras Products an e-commerce store or a B2B quotation portal?",
+            answer: `Paras Products operates as a B2B catalogue and quotation portal rather than an online checkout. ${settings.gstNote} Customers can request bulk slab pricing directly via WhatsApp, phone (${settings.phoneDisplay}), or email (${settings.email}).`,
+          },
+          {
+            question: "How does the Paras Ink Kitchen custom colour matching work?",
+            answer: `Our Ink Kitchen matches Pantone references, brand swatches, and physical press sheets using spectrophotometric calibration targeting ${settings.inkKitchen.deltaETarget}. Typical turnaround is ${settings.inkKitchen.turnaroundLabel} with batch sizes starting at ${settings.inkKitchen.minBatchLabel}.`,
+          },
+        ]}
+      />
 
       {/* Direct RFQ band */}
       <section className="luminous-cta border-t border-rule py-20">

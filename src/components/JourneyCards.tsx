@@ -41,13 +41,12 @@ const ICONS = {
 } as const;
 
 const PIGMENTS = [
-  "var(--color-magenta)",
   "var(--color-cyan)",
-  "var(--color-yellow)",
   "var(--color-violet)",
+  "var(--color-magenta)",
+  "var(--color-success)",
+  "var(--color-yellow)",
 ] as const;
-
-const TAPE_TILTS = ["-5deg", "4deg", "-3deg", "6deg", "-4deg"] as const;
 
 export function JourneyCards({
   steps,
@@ -58,50 +57,57 @@ export function JourneyCards({
   ariaLabel: string;
   id?: string;
 }) {
-  const colsClass =
-    steps.length === 5
-      ? "sm:grid-cols-2 lg:grid-cols-5"
-      : steps.length === 4
-      ? "sm:grid-cols-2 lg:grid-cols-4"
-      : "sm:grid-cols-2 lg:grid-cols-3";
-
   return (
-    <ol
-      id={id}
-      aria-label={ariaLabel}
-      className={`swatch-cards grid grid-cols-2 ${colsClass}`}
-    >
-      {steps.map((step, i) => {
-        const Icon = ICONS[step.icon];
-        const pigment = PIGMENTS[i % PIGMENTS.length];
-        const tapeTilt = TAPE_TILTS[i % TAPE_TILTS.length];
-        return (
-          <li
-            key={step.marker}
-            className="swatch-card-slot"
-            style={{
-              ["--card-pigment" as string]: pigment,
-              ["--tape-tilt" as string]: tapeTilt,
-            }}
-          >
-            <article className="swatch-card">
-              <span aria-hidden="true" className="swatch-tape" />
-              <div className="swatch-inner">
-                <div className="flex items-start justify-between gap-2">
-                  <span className="swatch-marker font-mono tabular-nums">
-                    {step.marker}
+    <div className="tl-board">
+      <div aria-hidden="true" data-tl-spine className="tl-spine" />
+      <ol id={id} aria-label={ariaLabel} className="tl-list">
+        {steps.map((step, i) => {
+          const Icon = ICONS[step.icon];
+          const pigment = PIGMENTS[i % PIGMENTS.length];
+          const side = i % 2 === 0 ? "left" : "right";
+          const progressPct = Math.round(((i + 1) / Math.max(steps.length, 1)) * 100);
+          const displayMarker = /^\d{1,2}$/.test(step.marker)
+            ? `${step.marker.padStart(2, "0")}.`
+            : step.marker;
+
+          return (
+            <li
+              key={step.marker}
+              data-aos={side === "left" ? "tl-left" : "tl-right"}
+              className={`tl-item tl-item-${side}`}
+              style={{
+                ["--tl-pigment" as string]: pigment,
+                ["--tl-progress" as string]: `${progressPct}%`,
+                ["--tl-delay" as string]: `${Math.min(i * 60, 240)}ms`,
+              }}
+            >
+              <span aria-hidden="true" className="tl-connector" />
+              <span aria-hidden="true" className="tl-node" />
+
+              <article className="tl-card">
+                <div className="flex items-start justify-between gap-3">
+                  <span className="tl-marker font-mono tabular-nums">
+                    {displayMarker}
                   </span>
-                  <span className="swatch-icon" aria-hidden="true">
+                  <span className="tl-icon" aria-hidden="true">
                     <Icon size={20} />
                   </span>
                 </div>
-                <h3 className="swatch-title">{step.title}</h3>
-                <p className="swatch-desc">{step.description}</p>
-              </div>
-            </article>
-          </li>
-        );
-      })}
-    </ol>
+
+                <h3 className="tl-title">{step.title}</h3>
+                <p className="tl-desc">{step.description}</p>
+
+                <div className="tl-footer" aria-hidden="true">
+                  <span className="tl-bar-track">
+                    <span className="tl-bar-fill" />
+                  </span>
+                  <span className="tl-bar-tick" />
+                </div>
+              </article>
+            </li>
+          );
+        })}
+      </ol>
+    </div>
   );
 }

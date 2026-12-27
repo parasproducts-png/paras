@@ -1,21 +1,21 @@
-/** node scripts/render-ink.mjs [still] [light] — offline 3D render, requires ffmpeg */
+/** node scripts/render-ink.mjs [still] — offline 3D render, requires ffmpeg */
 import * as THREE from "three";
 import { spawn } from "node:child_process";
 import { once } from "node:events";
+import { rename } from "node:fs/promises";
 import sharp from "sharp";
 const { sin, cos, PI, min, max, exp } = Math;
-const light = process.argv.includes("light");
-const output = "public/images/ink-loop" + (light ? "-light" : "");
-const size = 1200, frames = 240;
+const output = "public/images/ink-knot";
+const size = 1200, fps = 24, frames = 8 * fps;
 const mesh = new THREE.TorusKnotGeometry(2, .69, 640, 144, 2, 3);
 const { position, normal, uv } = mesh.attributes;
-const pixels = Buffer.alloc(size * size * 3);
+const pixels = Buffer.alloc(size * size * 4);
 const depth = new Float32Array(size * size);
 const vertices = Array.from({length: position.count}, () => new Float32Array(6));
 const palette = [0x00ddff,0x008bff,0x2822cb,0x8724ee,0xff0086,0xff2050,0xff8411,0xffda26,0xff4185,0x441bcc,0x00ddff].map(n=>[n>>16,n>>8&255,n&255]);
 function render(t) {
   depth.fill(-Infinity);
-  pixels.fill(light ? 255 : 0);
+  pixels.fill(0);
   const rot = new THREE.Euler(.27*sin(t), .31*cos(t), -.55+.18*sin(t));
   const p = new THREE.Vector3(), n = new THREE.Vector3();
   for(let i=0;i<vertices.length;i++){
@@ -48,22 +48,31 @@ function render(t) {
         const j=y*size+x, z=w*a[2]+s*b[2]+f*c[2];
         if(depth[j]>=z) continue;
         depth[j]=z;
-        for(let k=3;k<6;k++) pixels[j*3+k-3]=min(255,w*a[k]+s*b[k]+f*c[k]);
+        pixels[j*4+3]=255;
+        for(let k=3;k<6;k++) pixels[j*4+k-3]=min(255,w*a[k]+s*b[k]+f*c[k]);
       }
     }
   }
 }
+// Only covered pixels are opaque, including around the openings in the knot.
+function frame(t){
+  render(t);
+  return sharp(pixels,{raw:{width:size,height:size,channels:4}}).resize(600);
+}
 async function main(){
-  render(0);
-  await sharp(pixels,{raw:{width:size,height:size,channels:3}}).resize(800).extend({left:800,right:64,top:32,bottom:32,background:light?"white":"black"}).webp({quality:92}).toFile(output + ".webp");
+  await frame(0).webp({quality:92}).toFile(output + "-still.webp");
   if(process.argv.includes("still")) return;
-  const ff=spawn("ffmpeg",["-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",size+"x"+size,"-r","30","-i","-","-vf","scale=800:800,pad=1664:864:800:32:"+(light?"white":"black"),"-c:v","libx264","-crf","17","-pix_fmt","yuv420p","-movflags","+faststart",output + ".mp4"],{stdio:["pipe","ignore","inherit"]});
-  for(let frame=0;frame<frames;frame++){
-    render(2*PI*frame/frames);
-    if(!ff.stdin.write(Buffer.from(pixels))) await once(ff.stdin,"drain");
+  const ff=spawn("ffmpeg",[
+    "-loglevel","error","-y","-f","rawvideo","-pix_fmt","rgba","-s","600x600","-r",String(fps),"-i","-",
+    "-c:v","libwebp_anim","-quality","76","-compression_level","4","-loop","0",output+".tmp.webp"
+  ],{stdio:["pipe","ignore","inherit"]});
+  const done=once(ff,"close");
+  for(let i=0;i<frames;i++){
+    const rgba=await frame(2*PI*i/frames).raw().toBuffer();
+    if(!ff.stdin.write(rgba)) await once(ff.stdin,"drain");
   }
   ff.stdin.end();
-  process.exitCode=(await once(ff,"close"))[0];
+  if ((await done)[0]) throw new Error("WebP encoding failed");
+  await rename(output+".tmp.webp", output+".webp");
 }
-main();
-
+await main();

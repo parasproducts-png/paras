@@ -16,6 +16,13 @@ import { readDb } from "@/lib/db";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductDetailActions } from "@/components/ProductDetailActions";
 import { formatINR, safeImageSrc } from "@/lib/utils";
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  getSiteUrl,
+  safeJsonLd,
+  toAbsoluteUrl,
+} from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
@@ -27,18 +34,25 @@ export async function generateMetadata({
   const { slug } = await params;
   const db = await readDb();
   const product = db.products.find((p) => p.slug === slug);
-  if (!product) return { title: "Product not found" };
+  if (!product) return { title: "Product not found", robots: { index: false, follow: false } };
+  const category = db.categories.find((c) => c.slug === product.categorySlug);
+  const brand = db.brands.find((b) => b.slug === product.brandSlug);
   const title = product.seoTitle || `${product.name} (${product.sku})`;
   const description = product.seoDescription || product.shortDescription;
-  return {
+  return buildPageMetadata({
     title,
     description,
-    openGraph: {
-      title,
-      description,
-      images: [{ url: safeImageSrc(product.image), alt: product.name }],
-    },
-  };
+    path: `/products/${product.slug}`,
+    image: safeImageSrc(product.image),
+    imageAlt: product.name,
+    keywords: [
+      product.name,
+      product.sku,
+      ...(brand ? [brand.name] : []),
+      ...(category ? [category.name] : []),
+      ...product.applications.slice(0, 3),
+    ],
+  });
 }
 
 export default async function ProductDetailPage({
@@ -68,24 +82,61 @@ export default async function ProductDetailPage({
       ? `${formatINR(product.indicativeMrp)} ${product.mrpUnit}`
       : undefined;
 
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+  const baseUrl = getSiteUrl();
+  const productUrl = toAbsoluteUrl(`/products/${product.slug}`);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Products", path: "/products" },
+    ...(category ? [{ name: category.name, path: `/products?category=${category.slug}` }] : []),
+    { name: product.name, path: `/products/${product.slug}` },
+  ]);
+
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
+    "@id": `${productUrl}#product`,
     name: product.name,
     sku: product.sku,
+    mpn: product.sku,
     description: product.description,
-    image: `${siteUrl}${safeImageSrc(product.image)}`,
-    brand: brand ? { "@type": "Brand", name: brand.name } : undefined,
-    category: category?.name,
+    url: productUrl,
+    image: [toAbsoluteUrl(safeImageSrc(product.image))],
+    ...(brand ? { brand: { "@type": "Brand", name: brand.name } } : {}),
+    ...(category ? { category: category.name } : {}),
+    ...(product.specs.length > 0
+      ? {
+          additionalProperty: product.specs.map((spec) => ({
+            "@type": "PropertyValue",
+            name: spec.label,
+            value: spec.value,
+          })),
+        }
+      : {}),
+    ...(docs.length > 0
+      ? {
+          subjectOf: docs.slice(0, 4).map((doc) => ({
+            "@type": "DigitalDocument",
+            name: doc.title,
+            encodingFormat: "application/pdf",
+            url: toAbsoluteUrl(`/api/documents/${doc.id}/download`),
+          })),
+        }
+      : {}),
     ...(product.showMrp && product.indicativeMrp !== null
       ? {
           offers: {
             "@type": "Offer",
             priceCurrency: "INR",
             price: String(product.indicativeMrp),
-            availability: product.inStock ? "https://schema.org/InStock" : "https://schema.org/PreOrder",
-            url: `${siteUrl}/products/${product.slug}`,
+            availability: product.inStock
+              ? "https://schema.org/InStock"
+              : "https://schema.org/PreOrder",
+            url: productUrl,
+            itemCondition: "https://schema.org/NewCondition",
+            seller: {
+              "@id": `${baseUrl}/#organization`,
+              name: db.settings.companyName,
+            },
           },
         }
       : {}),
@@ -95,7 +146,11 @@ export default async function ProductDetailPage({
     <div className="min-h-screen bg-paper pb-20">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(productJsonLd) }}
       />
 
       <div className="border-b border-rule bg-paper-2">
@@ -127,7 +182,7 @@ export default async function ProductDetailPage({
             <div className="overflow-hidden rounded-2xl border border-rule bg-paper-2">
               <img
                 src={safeImageSrc(product.image)}
-                alt={product.name}
+                alt={`${product.name} — ${brand ? brand.name : "Paras Products"} ${category ? category.name : "printing consumable"}`}
                 width={800}
                 height={600}
                 className="photo-editorial aspect-[4/3] w-full object-cover"

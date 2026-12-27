@@ -1,24 +1,89 @@
 import { PageFilm } from "@/components/PageFilm";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import Link from "next/link";
-import type { Metadata } from "next";
 import { RiCalendarLine, RiMapPinLine } from "@remixicon/react";
 import { readDb } from "@/lib/db";
 import { buildWhatsAppUrl } from "@/lib/utils";
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  getSiteUrl,
+  parseIsoDateOrUndefined,
+  safeJsonLd,
+  toAbsoluteUrl,
+} from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Forthcoming Events and Printing Exhibitions",
+export const metadata = buildPageMetadata({
+  title: "Forthcoming Events & Printing Exhibitions",
   description:
-    "Upcoming print and packaging trade exhibitions, technical workshops, and Ink Kitchen sessions.",
-};
+    "Upcoming print and packaging trade exhibitions, technical workshops, and Ink Kitchen demonstration sessions hosted by Paras Products.",
+  path: "/events",
+  image: "/images/hero-inks.jpg",
+  imageAlt: "Printing and packaging exhibitions and Ink Kitchen workshops",
+  keywords: [
+    "printing exhibitions India",
+    "packaging trade fairs India",
+    "Ink Kitchen workshop",
+    "Paras Products events",
+  ],
+});
 
 export default async function EventsPage() {
   const db = await readDb();
+  const baseUrl = getSiteUrl();
+
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Events", path: "/events" },
+  ]);
+
+  const eventSchemas = db.events
+    .map((evt) => {
+      const startDate = parseIsoDateOrUndefined(evt.startDate);
+      if (!startDate) return null;
+      const endDate = parseIsoDateOrUndefined(evt.endDate);
+      return {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        name: evt.title,
+        description: evt.description,
+        startDate,
+        ...(endDate ? { endDate } : {}),
+        eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
+        eventStatus: "https://schema.org/EventScheduled",
+        url: toAbsoluteUrl("/events"),
+        location: {
+          "@type": "Place",
+          name: evt.venue,
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: evt.city,
+            addressCountry: "IN",
+          },
+        },
+        organizer: {
+          "@id": `${baseUrl}/#organization`,
+          name: db.settings.companyName,
+        },
+      };
+    })
+    .filter(Boolean);
 
   return (
     <div className="min-h-screen bg-paper pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }}
+      />
+      {eventSchemas.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: safeJsonLd(eventSchemas) }}
+        />
+      )}
+
       <PageFilm scene="events">
         <h1 className="text-3xl font-bold tracking-[-0.025em] text-ink sm:text-[44px]">
           Forthcoming events

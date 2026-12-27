@@ -1,17 +1,35 @@
 import { PageFilm } from "@/components/PageFilm";
 import { JourneyCards, type JourneyIconName } from "@/components/JourneyCards";
-import type { Metadata } from "next";
+import { AnswerBlocks } from "@/components/AnswerBlocks";
 import { RiCheckboxCircleLine, RiDownloadLine } from "@remixicon/react";
 import { readDb } from "@/lib/db";
 import { InkKitchenComposer } from "@/components/InkKitchenComposer";
+import {
+  buildBreadcrumbJsonLd,
+  buildPageMetadata,
+  getSiteUrl,
+  safeJsonLd,
+  toAbsoluteUrl,
+} from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
 
-export const metadata: Metadata = {
-  title: "Ink Kitchen and Custom Colour Matching Centre",
+export const metadata = buildPageMetadata({
+  title: "Ink Kitchen & Custom Pantone Colour Matching Centre",
   description:
-    "Paras Products dedicated Ink Kitchen and spectrophotometric matching centre for custom Pantone inks, sample matching, and repeatable batch blending.",
-};
+    "Paras Products dedicated Ink Kitchen and spectrophotometric matching centre for custom Pantone inks, CMYK/HEX/RGB/LAB/OKLCH calibration, sample drawdowns, and repeatable batch blending.",
+  path: "/ink-kitchen",
+  image: "/images/ink-kitchen-lab.jpg",
+  imageAlt: "Paras Products Ink Kitchen spectrophotometric colour matching laboratory",
+  keywords: [
+    "custom Pantone ink matching India",
+    "Ink Kitchen colour matching",
+    "spot ink formulation",
+    "spectrophotometric ink lab",
+    "offset spot colour blending",
+    "CMYK to Pantone matching",
+  ],
+});
 
 export default async function InkKitchenPage({
   searchParams,
@@ -22,9 +40,42 @@ export default async function InkKitchenPage({
   const db = await readDb();
   const { inkKitchen } = db.settings;
   const brochure = db.documents.find((d) => d.code === "BR-IK-2026") || db.documents[0];
+  const baseUrl = getSiteUrl();
+
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Ink Kitchen", path: "/ink-kitchen" },
+  ]);
+
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Paras Ink Kitchen — Custom Colour Matching & Spot Ink Blending",
+    serviceType: "Custom printing ink formulation and spectrophotometric shade matching",
+    url: toAbsoluteUrl("/ink-kitchen"),
+    provider: {
+      "@id": `${baseUrl}/#organization`,
+      name: db.settings.companyName,
+    },
+    areaServed: {
+      "@type": "Country",
+      name: "India",
+    },
+    description: `${inkKitchen.subheadline} Turnaround: ${inkKitchen.turnaroundLabel}. Tolerance: ${inkKitchen.deltaETarget}. Minimum batch: ${inkKitchen.minBatchLabel}.`,
+    image: toAbsoluteUrl("/images/ink-kitchen-lab.jpg"),
+  };
 
   return (
     <div className="min-h-screen bg-paper pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumbJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: safeJsonLd(serviceJsonLd) }}
+      />
+
       <PageFilm scene="kitchen">
         <h1 className="text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-[46px]">
           {inkKitchen.headline}
@@ -141,6 +192,29 @@ export default async function InkKitchenPage({
           </div>
         )}
       </div>
+
+      <AnswerBlocks
+        id="ink-kitchen-faq"
+        heading="Ink Kitchen common questions"
+        items={[
+          {
+            question: "What colour formats can I submit for matching?",
+            answer: "Submit Pantone coated or uncoated codes, CMYK percentages, HEX, RGB, HSL, CIE LAB, or OKLCH targets via our interactive shade composer, or share a physical printed press sheet for D50/D65 daylight verification.",
+          },
+          {
+            question: "What is the standard turnaround and colour tolerance?",
+            answer: `Custom formulations typically ship within ${inkKitchen.turnaroundLabel} and are spectrophotometrically calibrated to ${inkKitchen.deltaETarget} on your target paper, board, or film substrate.`,
+          },
+          {
+            question: "What batch sizes are supported?",
+            answer: `We blend from ${inkKitchen.minBatchLabel} for pilot proofs and press trials up to bulk drums for recurring commercial runs, with each approved recipe archived for repeat traceability.`,
+          },
+          {
+            question: "Are screen-only colours identical to offset printed inks?",
+            answer: "Digital RGB/HEX swatches approximate printed ink on screen. Final colour approval is verified with a physical drawdown proof on the exact production substrate under controlled daylight lighting.",
+          },
+        ]}
+      />
     </div>
   );
 }

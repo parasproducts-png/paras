@@ -1,9 +1,15 @@
 import { cookies } from "next/headers";
 import { ThemeProvider } from "@/components/Theme";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { readDb } from "@/lib/db";
+import {
+  buildOrganizationGraph,
+  getSiteUrl,
+  safeJsonLd,
+  toAbsoluteUrl,
+} from "@/lib/seo";
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -19,15 +25,29 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
+const siteUrl = getSiteUrl();
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f5f3ff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0c0920" },
+  ],
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  applicationName: "Paras Products",
+  category: "industrial printing supplies",
+  authors: [{ name: "Paras Products", url: siteUrl }],
+  creator: "Paras Products",
+  publisher: "Paras Products",
+  formatDetection: { telephone: true, email: true, address: true },
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
     shortcut: ["/icon.svg"],
+    apple: [{ url: "/icon.svg", type: "image/svg+xml" }],
   },
   title: {
     default: "Paras Products | B2B Printing Inks, Industrial Materials & Ink Kitchen",
@@ -35,6 +55,9 @@ export const metadata: Metadata = {
   },
   description:
     "Authorised B2B supplier of offset inks, flexo and gravure liquid inks, LED-UV systems, digital print media, pressroom chemicals, and custom Pantone Ink Kitchen shade matching.",
+  alternates: {
+    canonical: siteUrl,
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -43,18 +66,43 @@ export const metadata: Metadata = {
     title: "Paras Products | Printing Inks, Industrial Materials & Ink Kitchen",
     description:
       "B2B printing inks, authorised global brand partners, indicative MRP catalogue, downloadable datasheets, and custom Ink Kitchen.",
-    images: [{ url: "/images/hero-inks.jpg", width: 1200, height: 675, alt: "Paras Products industrial printing inks" }],
+    images: [
+      {
+        url: toAbsoluteUrl("/images/hero-inks.jpg"),
+        width: 1200,
+        height: 675,
+        alt: "Paras Products industrial printing inks",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Paras Products | B2B Printing & Industrial Materials Supplier",
-    description: "Printing inks, pressroom consumables, digital media, and custom Pantone ink matching.",
-    images: ["/images/hero-inks.jpg"],
+    description:
+      "Printing inks, pressroom consumables, digital media, and custom Pantone ink matching.",
+    images: [toAbsoluteUrl("/images/hero-inks.jpg")],
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  verification: {
+    ...(process.env.GOOGLE_SITE_VERIFICATION
+      ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+      : {}),
+    ...(process.env.YANDEX_SITE_VERIFICATION
+      ? { yandex: process.env.YANDEX_SITE_VERIFICATION }
+      : {}),
+    ...(process.env.BING_SITE_VERIFICATION
+      ? { other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION } }
+      : {}),
   },
 };
 
@@ -65,28 +113,19 @@ export default async function RootLayout({
 }>) {
   const theme = (await cookies()).get("paras-theme")?.value === "dark" ? "dark" : "light";
   const db = await readDb();
-  const orgJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: db.settings.companyName,
-    url: siteUrl,
-    email: db.settings.email,
-    telephone: db.settings.phoneRaw,
-    description: db.settings.tagline,
-    foundingDate: String(db.settings.foundedYear),
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: `${db.settings.addressLine1}, ${db.settings.addressLine2}`,
-      addressCountry: "IN",
-    },
-  };
+  const orgGraph = buildOrganizationGraph(db);
 
   return (
-    <html lang="en" data-theme={theme} suppressHydrationWarning className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}>
+    <html
+      lang="en-IN"
+      data-theme={theme}
+      suppressHydrationWarning
+      className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}
+    >
       <body className="min-h-screen bg-paper text-ink antialiased">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: safeJsonLd(orgGraph) }}
         />
         <ThemeProvider initial={theme}>{children}</ThemeProvider>
       </body>
