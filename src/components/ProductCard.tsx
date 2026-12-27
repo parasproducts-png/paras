@@ -22,6 +22,18 @@ const INK_DROP_IMAGE_TONES: Record<string, { pigment: string; soft: string; edge
 };
 
 const CATEGORY_TONES: Record<string, string> = {
+  "inks-and-varnish": "cyan",
+  "offset-uv-chemicals": "violet",
+  "rubber-blankets": "amber",
+  "ctp-plates": "cyan",
+  "packaging-adhesives-hotmelt": "coral",
+  "stitching-wire": "amber",
+  "plotter-paper-roll": "emerald",
+  "thermal-lamination-roll": "yellow",
+  "pet-pp-films": "emerald",
+  "digital-stickers-allied-products": "magenta",
+  other: "cyan",
+  // Legacy fallback keys
   "offset-printing-inks": "cyan",
   "flexo-gravure-liquid-inks": "yellow",
   "uv-led-uv-inks": "violet",

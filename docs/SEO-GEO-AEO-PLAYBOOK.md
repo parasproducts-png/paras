@@ -64,7 +64,7 @@ Code cannot manufacture third-party backlinks or citations. Prioritize these hig
 - Join and request member directory profiles with canonical links from printing/packaging trade bodies: **AIFMP**, **IPAMA**, **PrintPack India** exhibitor directory, and regional master printers associations.
 
 ### Tier 2 — Core Local & B2B Industrial Citations (Exact NAP Consistency)
-Keep **Name, Address, Phone, Email, and Founding Year (`1995`)** identical across every profile:
+Keep **Name, Address, Phone, Email, and Founding Year (`1996`)** identical across every profile:
 - **Google Business Profile (GBP)** — primary category: *Printing Equipment Supplier* / *Ink Manufacturer & Wholesaler*; add photos of Ink Kitchen, ink tins, pressroom supplies, and weekly posts linking to `/products` and `/ink-kitchen`.
 - **Bing Places for Business** — sync from GBP so Bing Maps & Copilot ground local queries.
 - **IndiaMART**, **TradeIndia**, **ExportersIndia**, **Justdial**, and **Sulekha B2B** — link product listings back to matching `/products/[slug]` pages.

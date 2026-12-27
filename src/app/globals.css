@@ -1148,7 +1148,25 @@ html:has(.mobile-menu[open]) { overflow: hidden; }
   }
 }
 
+.ink-popup-card {
+  box-shadow: 0 28px 60px -18px color-mix(in oklch, var(--color-paper) 78%, transparent);
+}
+
+[data-theme="light"] .ink-popup-card {
+  box-shadow: 0 28px 60px -18px color-mix(in oklch, var(--color-ink) 22%, transparent);
+}
+
+.ink-popup-accent {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background-color: var(--color-accent);
+}
+
 @media (prefers-reduced-motion: no-preference) {
+  .ink-popup-card {
+    animation: tl-node-pop 280ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
   .tl-item.aos-animate .tl-card {
     animation: tl-slide-right 620ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--tl-delay, 0ms) backwards;
   }

@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     template: "%s | Paras Products",
   },
   description:
-    "Authorised B2B supplier of offset inks, flexo and gravure liquid inks, LED-UV systems, digital print media, pressroom chemicals, and custom Pantone Ink Kitchen shade matching.",
+    "Authorised B2B supplier since 1996 of offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, plotter and thermal lamination paper rolls, and Pantone Ink Matching.",
   alternates: {
     canonical: siteUrl,
   },
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     siteName: "Paras Products",
     title: "Paras Products | Printing Inks, Industrial Materials & Ink Kitchen",
     description:
-      "B2B printing inks, authorised global brand partners, indicative MRP catalogue, downloadable datasheets, and custom Ink Kitchen.",
+      "Offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, paper rolls, and Pantone ink matching.",
     images: [
       {
         url: toAbsoluteUrl("/images/hero-inks.jpg"),

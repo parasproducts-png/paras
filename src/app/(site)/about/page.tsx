@@ -28,8 +28,10 @@ export const metadata = buildPageMetadata({
   imageAlt: "Offset printing press and commercial print shop facility",
   keywords: [
     "about Paras Products",
-    "printing ink supplier since 1995",
+    "printing ink supplier since 1996",
     "industrial printing materials India",
+    "Toyo Inks Pvt Ltd distributor",
+    "Polyplex Corporation Ltd distributor",
   ],
 });
 
@@ -118,12 +120,12 @@ export default async function AboutPage() {
           <div className="mt-12">
             <JourneyCards
               id="about-journey"
-              ariaLabel="Paras Products milestones from 1995 to present"
+              ariaLabel="Paras Products milestones from 1996 to 2026"
               steps={settings.milestones.map((m, i) => ({
                 marker: m.year,
                 title: m.title,
                 description: m.description,
-                icon: (["Flag", "Globe", "FlaskConical", "Layers", "Sparkles"] as JourneyIconName[])[i % 5],
+                icon: (["Flag", "Globe", "Layers", "Sparkles", "Beaker", "FlaskConical"] as JourneyIconName[])[i % 6],
               }))}
             />
           </div>

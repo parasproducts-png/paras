@@ -15,19 +15,19 @@ import {
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "Ink Kitchen & Custom Pantone Colour Matching Centre",
+  title: "Ink Matching Centre & Ink Kitchen — Pantone Ink Matching",
   description:
-    "Paras Products dedicated Ink Kitchen and spectrophotometric matching centre for custom Pantone inks, CMYK/HEX/RGB/LAB/OKLCH calibration, sample drawdowns, and repeatable batch blending.",
+    "Paras Products dedicated Ink Matching Centre (Ink Kitchen) for custom Pantone ink matching across offset, flexo, web, digital and UV inks, verified spectrophotometrically.",
   path: "/ink-kitchen",
   image: "/images/ink-kitchen-lab.jpg",
-  imageAlt: "Paras Products Ink Kitchen spectrophotometric colour matching laboratory",
+  imageAlt: "Paras Products Ink Matching Centre spectrophotometric colour matching laboratory",
   keywords: [
-    "custom Pantone ink matching India",
+    "Ink Matching Centre",
+    "Pantone ink matching",
+    "custom ink matching India",
+    "offset flexo UV spot ink matching",
     "Ink Kitchen colour matching",
-    "spot ink formulation",
     "spectrophotometric ink lab",
-    "offset spot colour blending",
-    "CMYK to Pantone matching",
   ],
 });
 

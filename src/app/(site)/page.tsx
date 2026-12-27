@@ -34,19 +34,27 @@ const divisionIcons = new Map(Object.entries({ Layers: RiStackLine, Droplets: Ri
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "Paras Products | B2B Printing Inks, Industrial Materials & Ink Kitchen",
+  title: "Paras Products | Offset, Flexo, Web, Digital & UV Inks, Pressroom Chemicals & Ink Matching Centre",
   description:
-    "Authorised B2B supplier of offset inks, flexo and gravure liquid inks, LED-UV systems, digital print media, pressroom chemicals, and custom Pantone Ink Kitchen shade matching in India.",
+    "Authorised B2B supplier since 1996 for offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, plotter and thermal lamination paper rolls, CTP plates, rubber blankets, adhesives, and Pantone Ink Matching.",
   path: "/",
   keywords: [
-    "printing inks supplier India",
-    "offset printing inks",
-    "flexo gravure liquid inks",
-    "LED-UV inks",
+    "offset inks",
+    "flexo inks",
+    "web offset inks",
+    "digital inks",
+    "UV inks",
+    "pressroom chemicals",
+    "digital media",
+    "PET PP films",
+    "plotter paper roll",
+    "thermal lamination roll",
     "Pantone ink matching",
-    "Ink Kitchen",
-    "pressroom consumables",
-    "digital print media",
+    "Ink Matching Centre",
+    "rubber blankets",
+    "CTP plates",
+    "stitching wire",
+    "packaging adhesives hotmelt",
   ],
 });
 
@@ -88,8 +96,8 @@ export default async function HomePage() {
             </svg>
           </span>
         </h1>
-        <p data-hero-item className="mt-6 max-w-[42ch] text-base leading-relaxed text-ink-2 lg:text-lg">
-          Offset, flexo and UV inks, pressroom materials, and custom shade matching.
+        <p data-hero-item className="mt-6 max-w-[46ch] text-base leading-relaxed text-ink-2 lg:text-lg">
+          Offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, paper rolls, and Pantone ink matching.
         </p>
         <div data-hero-item className="mt-8 flex flex-wrap gap-3">
           <Link href="/products" className="btn-primary gap-2 px-5 text-sm">
@@ -145,7 +153,7 @@ export default async function HomePage() {
           </div>
 
           <div data-stagger-group className="mt-7 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-6 lg:grid-cols-3">
-            {categories.slice(0, 6).map((cat, idx) => {
+            {categories.map((cat, idx) => {
               const Icon = divisionIcons.get(cat.icon) ?? RiStackLine;
               const count = products.filter((p) => p.categorySlug === cat.slug).length;
               return (
@@ -185,7 +193,7 @@ export default async function HomePage() {
             })}
           </div>
           <Link href="/products" className="btn-secondary mt-5 w-full px-5 text-[13.5px] md:hidden">
-            View all divisions
+            View all {categories.length} divisions
           </Link>
         </div>
       </section>
@@ -323,12 +331,12 @@ export default async function HomePage() {
           <div className="mt-16">
             <JourneyCards
               id="company-journey"
-              ariaLabel="Paras Products company journey milestones"
-              steps={settings.milestones.slice(0, 4).map((m, i) => ({
+              ariaLabel="Paras Products company journey milestones from 1996 to 2026"
+              steps={settings.milestones.map((m, i) => ({
                 marker: m.year,
                 title: m.title,
                 description: m.description,
-                icon: (["Flag", "Globe", "FlaskConical", "Layers"] as JourneyIconName[])[i % 4],
+                icon: (["Flag", "Globe", "Layers", "Sparkles", "Beaker", "FlaskConical"] as JourneyIconName[])[i % 6],
               }))}
             />
           </div>

@@ -12,19 +12,26 @@ import {
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "B2B Product Catalogue: Printing Inks, Media & Pressroom Consumables",
+  title: "B2B Product Catalogue: Inks, Pressroom Chemicals, Digital Media & Paper Rolls",
   description:
-    "Browse Paras Products' catalogue of offset inks, flexo and gravure liquid inks, LED-UV inks, digital print media, pressroom chemicals, and adhesives with indicative MRP and datasheets.",
+    "Browse Paras Products' catalogue of offset, flexo, web, digital and UV inks, varnish, offset/UV chemicals, rubber blankets, CTP plates, packaging adhesives & hotmelt, stitching wire, plotter and thermal lamination paper rolls, PET/PP films, and digital stickers.",
   path: "/products",
   image: "/images/cat-offset-inks.jpg",
-  imageAlt: "Offset, flexo, gravure, and UV printing ink product catalogue",
+  imageAlt: "Offset, flexo, web, digital, and UV printing inks and pressroom consumables catalogue",
   keywords: [
-    "printing ink catalogue India",
-    "offset ink price list",
-    "toluene-free liquid inks",
-    "LED-UV ink series",
-    "digital print media rolls",
-    "pressroom chemicals and blankets",
+    "offset flexo web digital UV inks",
+    "inks and varnish",
+    "offset UV chemicals",
+    "rubber blankets",
+    "CTP plates",
+    "packaging adhesives hotmelt",
+    "stitching wire",
+    "plotter paper roll",
+    "thermal lamination roll",
+    "PET PP films",
+    "digital stickers and allied products",
+    "pressroom chemicals",
+    "digital media",
   ],
 });
 
