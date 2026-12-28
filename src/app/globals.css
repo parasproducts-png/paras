@@ -2296,6 +2296,232 @@ li:has(> .ink-row) {
   padding-right: 2.25rem;
 }
 
+/* =========================================================================
+   FloatingContactRail — Theme-Aware WhatsApp Quick Enquiry Widget
+   ========================================================================= */
+.wa-rail {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 250;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.wa-rail > * {
+  pointer-events: auto;
+}
+
+.wa-phone-fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-right: 4px;
+  border-radius: 9999px;
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  color: var(--color-ink);
+  box-shadow: 0 10px 24px -10px color-mix(in oklch, var(--color-ink) 28%, transparent);
+  transition: transform 200ms cubic-bezier(0.2, 0.7, 0.2, 1), border-color 180ms ease;
+}
+
+.wa-phone-fab:hover,
+.wa-phone-fab:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.wa-fab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 9999px;
+  border: 0;
+  background-color: var(--color-whatsapp);
+  color: var(--color-whatsapp-ink);
+  cursor: pointer;
+  box-shadow: 0 12px 28px -8px color-mix(in oklch, var(--color-whatsapp) 55%, transparent);
+  transition: transform 220ms cubic-bezier(0.2, 0.7, 0.2, 1), filter 180ms ease;
+}
+
+.wa-fab:hover,
+.wa-fab:focus-visible {
+  transform: scale(1.06);
+  filter: brightness(1.06);
+}
+
+.wa-panel {
+  position: fixed;
+  right: 20px;
+  bottom: 88px;
+  width: min(352px, calc(100vw - 32px));
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid var(--color-rule-strong);
+  background-color: var(--color-paper-2);
+  color: var(--color-ink);
+  box-shadow: 0 24px 56px -16px color-mix(in oklch, var(--color-ink) 32%, transparent);
+  transform-origin: bottom right;
+  z-index: 260;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .wa-panel {
+    animation: wa-panel-in 220ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+}
+
+@keyframes wa-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.wa-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background-color: var(--color-whatsapp);
+  color: var(--color-whatsapp-ink);
+}
+
+.wa-avatar {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background-color: var(--color-logo-plate);
+  box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--color-ink) 12%, transparent);
+}
+
+.wa-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background-color: color-mix(in oklch, var(--color-whatsapp-ink) 16%, transparent);
+  color: var(--color-whatsapp-ink);
+  cursor: pointer;
+  transition: background-color 180ms ease;
+}
+
+.wa-close-btn:hover {
+  background-color: color-mix(in oklch, var(--color-whatsapp-ink) 28%, transparent);
+}
+
+.wa-panel-body {
+  padding: 14px 16px;
+  background-color: var(--color-paper);
+}
+
+.wa-greeting {
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--color-rule);
+  background-color: var(--color-paper-2);
+}
+
+.wa-quick-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid color-mix(in oklch, var(--color-whatsapp) 36%, var(--color-rule));
+  background-color: var(--color-paper-2);
+  color: var(--color-ink);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.wa-quick-btn:hover,
+.wa-quick-btn:focus-visible {
+  background-color: var(--color-success-bg);
+  border-color: var(--color-whatsapp);
+  color: var(--color-success);
+  transform: translateX(2px);
+}
+
+.wa-panel-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 14px;
+  border-top: 1px solid var(--color-rule);
+  background-color: var(--color-paper-2);
+}
+
+.wa-input {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding-inline: 14px;
+  border-radius: 9999px;
+  border: 1px solid var(--color-field-edge);
+  background-color: var(--color-field-bg);
+  color: var(--color-ink);
+  font-size: 13.5px;
+}
+
+.wa-input::placeholder {
+  color: var(--color-muted);
+}
+
+.wa-send-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  background-color: var(--color-whatsapp);
+  color: var(--color-whatsapp-ink);
+  cursor: pointer;
+  transition: filter 180ms ease, transform 180ms ease;
+}
+
+.wa-send-btn:hover,
+.wa-send-btn:focus-visible {
+  filter: brightness(1.08);
+  transform: scale(1.04);
+}
+
+@media (max-width: 480px) {
+  .wa-rail {
+    right: 14px;
+    bottom: 14px;
+  }
+  .wa-panel {
+    right: 14px;
+    bottom: 82px;
+    width: calc(100vw - 28px);
+  }
+}
+
 header .link-glide.font-semibold, .mobile-drawer-panel a[aria-current] { color: var(--color-violet); }
 .btn-secondary { color: var(--color-violet); border-color: color-mix(in srgb, var(--color-violet) 48%, transparent); }
 .btn-secondary:hover { color: var(--color-magenta); border-color: currentColor; }
