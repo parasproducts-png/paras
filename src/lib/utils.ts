@@ -15,7 +15,7 @@ export function slugify(value: string): string {
 }
 
 export function buildWhatsAppUrl(phoneDigits: string, message: string): string {
-  const digits = phoneDigits.replace(/\D/g, "") || "919810000000";
+  const digits = phoneDigits.replace(/\D/g, "") || "917587653077";
   return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
 }
 

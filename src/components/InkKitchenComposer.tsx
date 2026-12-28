@@ -282,7 +282,7 @@ export function InkKitchenComposer({
 
   const waUrl = buildWhatsAppUrl(
     whatsappNumber,
-    `Hello Paras Ink Kitchen, I need a custom shade formulation:\nShade ref: ${shadeRef}\n${specSummary}\nSystem: ${finishType}\nSubstrate: ${substrate}\nQuantity: ${quantity}\n${message}`
+    `Hello Paras Ink Matching Centre, I need a custom shade formulation:\nShade ref: ${shadeRef}\n${specSummary}\nSystem: ${finishType}\nSubstrate: ${substrate}\nQuantity: ${quantity}\n${message}`
   );
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -334,7 +334,7 @@ export function InkKitchenComposer({
               Interactive colour wheel and multi-format studio
             </div>
             <h2 className="mt-1 text-2xl font-bold text-ink">
-              Request an Ink Kitchen formulation
+              Request an Ink Matching Centre formulation
             </h2>
           </div>
           <span className="text-[13px] font-medium text-muted">
@@ -579,7 +579,7 @@ export function InkKitchenComposer({
               <RiCheckboxCircleLine className="mx-auto h-12 w-12 text-success" />
               <h3 className="mt-4 text-xl font-semibold text-ink">Shade brief logged</h3>
               <p className="mx-auto mt-2 max-w-[46ch] text-[15px] text-ink-2">
-                Our Ink Kitchen has received your brief for <strong className="text-ink">{shadeRef}</strong> ({shadeHex}). We will follow up with drawdown timing and pricing.
+                Our Ink Matching Centre has received your brief for <strong className="text-ink">{shadeRef}</strong> ({shadeHex}). We will follow up with drawdown timing and pricing.
               </p>
               <a
                 href={waUrl}

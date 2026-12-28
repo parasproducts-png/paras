@@ -1313,10 +1313,10 @@ export function AdminDashboardClient({
           </div>
         )}
 
-        {/* SETTINGS & INK KITCHEN CONTENT */}
+        {/* SETTINGS & INK MATCHING CENTRE CONTENT */}
         {tab === "settings" && (
           <form onSubmit={saveSettings} className="max-w-3xl space-y-6">
-            <h1 className="text-2xl font-bold text-ink">Company &amp; Ink Kitchen Settings</h1>
+            <h1 className="text-2xl font-bold text-ink">Company &amp; Ink Matching Centre Settings</h1>
 
             <div className="surface-card space-y-4 p-6">
               <p className="text-[13px] font-semibold text-accent">Corporate, contact &amp; SEO details</p>
@@ -1355,7 +1355,16 @@ export function AdminDashboardClient({
                   />
                 </label>
                 <label className="text-[12.5px] font-semibold text-ink">
-                  WhatsApp digits (e.g. 9198...)
+                  GSTIN
+                  <input
+                    value={settingsForm.gstNumber || ""}
+                    onChange={(e) => setSettingsForm({ ...settingsForm, gstNumber: e.target.value })}
+                    placeholder="23ACDPV6502B1Z2"
+                    className={`${inputCls} mt-1 font-mono font-normal`}
+                  />
+                </label>
+                <label className="text-[12.5px] font-semibold text-ink">
+                  WhatsApp digits (e.g. 9175...)
                   <input
                     value={settingsForm.whatsappNumber}
                     onChange={(e) => setSettingsForm({ ...settingsForm, whatsappNumber: e.target.value })}
@@ -1425,7 +1434,7 @@ export function AdminDashboardClient({
             </div>
 
             <div className="surface-card space-y-4 p-6">
-              <p className="text-[13px] font-semibold text-accent">Ink Kitchen content</p>
+              <p className="text-[13px] font-semibold text-accent">Paras Ink Matching Centre content</p>
               <div className="grid gap-4 sm:grid-cols-3">
                 <label className="text-[12.5px] font-semibold text-ink">
                   Turnaround
@@ -1518,7 +1527,7 @@ export function AdminDashboardClient({
                 />
               </label>
               <label className="block text-[12.5px] font-semibold text-ink">
-                Extra Ink Kitchen information block
+                Extra Ink Matching Centre information block
                 <textarea
                   rows={3}
                   value={settingsForm.inkKitchen.extraSections?.[0]?.content || ""}

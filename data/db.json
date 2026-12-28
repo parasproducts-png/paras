@@ -164,38 +164,6 @@
       "featured": true
     },
     {
-      "id": "br-dic",
-      "name": "DIC India",
-      "slug": "dic-india",
-      "origin": "Japan / India",
-      "tagline": "Industrial Offset, Web & Packaging Ink Systems",
-      "description": "Global standard process inks, heatset web-offset series, and food-safe carton inks built for consistent mileage and colour stability.",
-      "specialties": [
-        "Process Sets",
-        "Carton Inks",
-        "Publication Inks"
-      ],
-      "monogram": "DC",
-      "accentColor": "#B91C1C",
-      "featured": true
-    },
-    {
-      "id": "br-flint",
-      "name": "Flint Group",
-      "slug": "flint-group",
-      "origin": "Global",
-      "tagline": "Blankets, Pressroom Chemicals & Packaging Inks",
-      "description": "High-performance compressible rubber blankets, low-VOC press washes, and specialty flexographic consumables for demanding multi-shift pressrooms.",
-      "specialties": [
-        "Offset Blankets",
-        "Varnishes",
-        "Press Washes"
-      ],
-      "monogram": "FG",
-      "accentColor": "#1E3A5F",
-      "featured": true
-    },
-    {
       "id": "br-chemline",
       "name": "Chemline Solutions",
       "slug": "chemline",
@@ -226,6 +194,73 @@
       ],
       "monogram": "OC",
       "accentColor": "#0F766E",
+      "featured": true
+    },
+    {
+      "id": "br-jivanjor",
+      "name": "Jivanjor Packaging & Adhesives",
+      "slug": "jivanjor-packaging-adhesives",
+      "origin": "India",
+      "tagline": "Industrial Packaging Adhesives, Hotmelts & Lamination",
+      "description": "Authorised channel partner for Jivanjor packaging adhesives, side-pasting emulsions, and hotmelt solutions engineered for cartons and converting lines.",
+      "specialties": [
+        "Packaging Adhesives",
+        "Hotmelt",
+        "Carton Pasting"
+      ],
+      "monogram": "JV",
+      "accentColor": "#0F766E",
+      "featured": true
+    },
+    {
+      "id": "br-unique-labels",
+      "name": "Unique Labels",
+      "slug": "unique-labels",
+      "origin": "Noida, India",
+      "tagline": "Self-Adhesive Digital Stickers & Label Stocks",
+      "description": "Authorised channel partner for Unique Labels (uniquelabels.in, Noida), supplying self-adhesive digital sticker sheets, label stocks, and allied print media.",
+      "specialties": [
+        "Digital Stickers",
+        "Label Stocks",
+        "Allied Print Media"
+      ],
+      "website": "https://uniquelabels.in/",
+      "monogram": "UL",
+      "accentColor": "#1D4ED8",
+      "featured": true
+    },
+    {
+      "id": "br-trising",
+      "name": "Trising Papers Pvt. Ltd.",
+      "slug": "trising-papers",
+      "origin": "India",
+      "tagline": "Plotter Paper Rolls, Tracing & Specialty Papers",
+      "description": "Authorised channel partner for Trising Papers Pvt. Ltd., supplying plotter paper rolls, tracing paper, coated inkjet media, and specialty papers.",
+      "specialties": [
+        "Plotter Paper Rolls",
+        "Tracing Paper",
+        "Specialty Media"
+      ],
+      "website": "https://trisingpaper.com/",
+      "monogram": "TP",
+      "accentColor": "#6D28D9",
+      "featured": true
+    },
+    {
+      "id": "br-deuco",
+      "name": "Deuco Stitch Wire",
+      "slug": "deuco-stitch-wire",
+      "origin": "India",
+      "tagline": "Round & Flat Bookbinding Stitching Wire",
+      "description": "Authorised channel partner for Deuco stitching wire spools and coils engineered for jam-free commercial saddle stitching, notebooks, and carton finishing.",
+      "specialties": [
+        "Stitching Wire",
+        "Bookbinding",
+        "Print Finishing"
+      ],
+      "website": "https://deuco.com/",
+      "monogram": "DS",
+      "accentColor": "#B45309",
       "featured": true
     }
   ],
@@ -302,11 +337,11 @@
     },
     {
       "id": "prod-02",
-      "name": "DIC Sovereign Low-Migration Carton Ink",
+      "name": "Low-Migration Carton Offset Ink",
       "slug": "dic-sovereign-low-migration-carton-ink",
       "sku": "PP-OFF-204",
       "categorySlug": "inks-and-varnish",
-      "brandSlug": "dic-india",
+      "brandSlug": "artience-toyo-ink",
       "shortDescription": "Low-odour, food-packaging compliant sheetfed offset ink formulated for pharma and FMCG secondary cartons.",
       "description": "Developed specifically for food, confectionery, and pharmaceutical carton converters requiring strict odour control and low migration profiles. Offers clean printing across long continuous press runs with consistent colour density.",
       "image": "/images/cat-offset-inks.jpg",
@@ -724,11 +759,11 @@
     },
     {
       "id": "prod-09",
-      "name": "Flint PolyComp Compressible Offset Blanket",
+      "name": "PolyComp Compressible Offset Blanket",
       "slug": "flint-polycomp-compressible-offset-blanket",
       "sku": "PP-PRS-701",
       "categorySlug": "rubber-blankets",
-      "brandSlug": "flint-group",
+      "brandSlug": "technova",
       "shortDescription": "Precision 4-ply compressible rubber offset blanket engineered for razor-sharp solids and minimal smash recovery time.",
       "description": "Ideal for mixed commercial and heavy packaging carton runs. Features a micro-ground buffing surface that minimizes dot gain, releases sheets effortlessly, and resists swelling against both conventional and UV washes.",
       "image": "/images/cat-pressroom.jpg",
@@ -960,7 +995,7 @@
       "title": "Paras Products Master B2B Catalogue 2026–27",
       "code": "PP-CAT-2026",
       "type": "Catalogue",
-      "description": "Complete product index across offset inks, liquid packaging inks, UV systems, digital media, pressroom chemicals, and Ink Kitchen capabilities.",
+      "description": "Complete product index across offset inks, liquid packaging inks, UV systems, digital media, pressroom chemicals, and Ink Matching Centre capabilities.",
       "fileSizeLabel": "Generated PDF",
       "updatedAt": "2026-12-20"
     },
@@ -1010,7 +1045,7 @@
     },
     {
       "id": "doc-06",
-      "title": "Paras Ink Kitchen — Custom Shade Matching Brochure",
+      "title": "Paras Ink Matching Centre — Custom Shade Matching Brochure",
       "code": "BR-IK-2026",
       "type": "Brochure",
       "description": "Overview of spectrophotometric shade formulation, Delta-E tolerances, minimum batch sizes, and turnaround SLAs.",
@@ -1030,7 +1065,7 @@
       "city": "Greater Noida, Delhi-NCR",
       "booth": "Exhibition Visitor & Partner Desk (Details TBC)",
       "category": "Print & Packaging Exhibition",
-      "description": "India's premier exhibition for printing, packaging, and converting technologies. Connect with the Paras Products technical team to discuss custom Ink Kitchen shade programs, toluene-free packaging systems, and annual pressroom supply contracts.",
+      "description": "India's premier exhibition for printing, packaging, and converting technologies. Connect with the Paras Products technical team to discuss custom Ink Matching Centre shade programs, toluene-free packaging systems, and annual pressroom supply contracts.",
       "status": "Upcoming"
     },
     {
@@ -1054,7 +1089,7 @@
       "dateLabel": "15 May 2027",
       "startDate": "2027-05-15",
       "endDate": "2027-05-15",
-      "venue": "Paras Ink Kitchen & Matching Centre",
+      "venue": "Paras Ink Matching Centre",
       "city": "Head Office Facility",
       "booth": "By Prior RSVP",
       "category": "Technical Workshop",
@@ -1083,18 +1118,18 @@
   ],
   "settings": {
     "companyName": "Paras Products",
-    "tagline": "Growing with the Industry. Built on Trust. Driven by Commitment.",
+    "tagline": "Where Chemistry meets creativity.",
     "foundedYear": 1996,
     "yearsExperienceLabel": "30",
     "email": "parasproducts@parasproduct.com",
-    "phoneDisplay": "+91 98100 00000",
-    "phoneRaw": "+919810000000",
-    "whatsappNumber": "919810000000",
+    "phoneDisplay": "+91 93008 82151",
+    "phoneRaw": "+919300882151",
+    "whatsappNumber": "917587653077",
     "addressLine1": "Industrial Printing Materials Hub",
     "addressLine2": "Authorised Distribution & Ink Matching Centre",
     "cityStatePin": "India",
-    "businessHours": "Mon – Sat: 9:30 AM – 6:30 PM IST",
-    "gstNote": "All indicative MRP figures shown are rough estimates excluding applicable GST & freight. Final B2B pricing is confirmed via formal quotation.",
+    "businessHours": "Mon – Sat: 10:30 AM – 8:30 PM IST",
+    "gstNote": "GSTIN: 23ACDPV6502B1Z2. Indicative MRP figures are rough estimates excluding applicable GST & freight. Final B2B pricing is confirmed via formal quotation. Government Tenders accepted. Delivery available across India.",
     "stats": [
       {
         "value": "30",
@@ -1105,8 +1140,8 @@
         "label": "Product Categories (A–K)"
       },
       {
-        "value": "7",
-        "label": "Authorised Brand Partners"
+        "value": "9",
+        "label": "Authorised Channel Partners"
       },
       {
         "value": "ΔE < 1.0",
@@ -1156,10 +1191,10 @@
       }
     ],
     "inkKitchen": {
-      "badge": "Dedicated Sub-Division · Color Lab & Ink Kitchen",
-      "headline": "Paras Ink Matching Centre & Ink Kitchen",
+      "badge": "Dedicated Sub-Division · Paras Ink Matching Centre",
+      "headline": "Paras Ink Matching Centre",
       "subheadline": "Custom Pantone, brand-standard, and substrate-specific spot ink formulations engineered with spectrophotometric accuracy.",
-      "introNote": "This dedicated Ink Kitchen micro-section is built to host Paras Products' complete custom ink blending details, lab standards, and shade library. Additional client specifications can be published anytime via the Admin Panel.",
+      "introNote": "This dedicated Ink Matching Centre micro-section is built to host Paras Products' complete custom ink blending details, lab standards, and shade library. Additional client specifications can be published anytime via the Admin Panel.",
       "turnaroundLabel": "24 – 48 Hours",
       "deltaETarget": "ΔE ≤ 1.0",
       "minBatchLabel": "From 1 kg Trial to Tonnage",
@@ -1208,7 +1243,7 @@
         {
           "step": "02",
           "title": "Lab Formulation",
-          "detail": "Our technicians calculate base pigment recipes digitally and weigh precision test batches in the Ink Kitchen."
+          "detail": "Our technicians calculate base pigment recipes digitally and weigh precision test batches in the Ink Matching Centre."
         },
         {
           "step": "03",
@@ -1223,10 +1258,11 @@
       ],
       "extraSections": [
         {
-          "heading": "Additional Ink Kitchen Information",
-          "content": "Detailed Ink Kitchen capabilities, shade charts, specialised packaging compliance notes, and custom service SLAs will be updated here directly via the Paras Products content manager."
+          "heading": "Additional Ink Matching Centre Information",
+          "content": "Detailed Ink Matching Centre capabilities, shade charts, specialised packaging compliance notes, and custom service SLAs will be updated here directly via the Paras Products content manager."
         }
       ]
-    }
+    },
+    "gstNumber": "23ACDPV6502B1Z2"
   }
 }

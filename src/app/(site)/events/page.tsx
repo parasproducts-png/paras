@@ -18,14 +18,14 @@ export const dynamic = "force-dynamic";
 export const metadata = buildPageMetadata({
   title: "Forthcoming Events & Printing Exhibitions",
   description:
-    "Upcoming print and packaging trade exhibitions, technical workshops, and Ink Kitchen demonstration sessions hosted by Paras Products.",
+    "Upcoming print and packaging trade exhibitions, technical workshops, and Paras Ink Matching Centre demonstration sessions.",
   path: "/events",
   image: "/images/hero-inks.jpg",
   imageAlt: "Printing and packaging exhibitions and Ink Kitchen workshops",
   keywords: [
     "printing exhibitions India",
     "packaging trade fairs India",
-    "Ink Kitchen workshop",
+    "Ink Matching Centre workshop",
     "Paras Products events",
   ],
 });
@@ -148,7 +148,7 @@ export default async function EventsPage() {
           <span className="luminous-cta-orb luminous-cta-orb-b" aria-hidden="true" />
           <div className="relative z-10 flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
             <div>
-              <h2 className="text-2xl font-bold text-ink">Book a pressroom or Ink Kitchen visit</h2>
+              <h2 className="text-2xl font-bold text-ink">Book a pressroom or Ink Matching Centre visit</h2>
               <p className="mt-2 max-w-[52ch] text-[15px] text-ink-2">
                 Schedule a live drawdown demonstration or substrate trial with our technical team.
               </p>

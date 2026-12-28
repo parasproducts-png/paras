@@ -12,13 +12,18 @@ export function Footer({
 
   const navLinks = [
     { href: "/products", label: "Products" },
-    { href: "/ink-kitchen", label: "Ink Kitchen" },
+    { href: "/ink-kitchen", label: "Ink Matching Centre" },
     { href: "/partners", label: "Partners" },
     { href: "/resources", label: "Catalogues" },
     { href: "/about", label: "About" },
     { href: "/events", label: "Events" },
     { href: "/contact", label: "Contact" },
   ];
+
+  const mapsQuery = encodeURIComponent(
+    `${settings.companyName}, ${settings.addressLine1}, ${settings.cityStatePin}`
+  );
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
 
   const wordmarkWords = settings.companyName.split(" ");
   const inkTones = ["cyan", "magenta", "violet", "yellow"] as const;
@@ -59,12 +64,26 @@ export function Footer({
 
         {/* Hairline divider + quiet legal & B2B note */}
         <div className="mt-8 border-t border-rule pt-7">
-          <p className="max-w-[68ch] text-[13px] leading-relaxed text-muted">
-            Indicative MRPs exclude GST. Final B2B pricing, pack sizes, and custom Ink Kitchen formulations are confirmed by formal quotation.{" "}
+          <p className="max-w-[78ch] text-[13px] leading-relaxed text-muted">
+            {settings.tagline} Delivery available across India. Government tenders accepted.{" "}
+            {settings.gstNumber ? (
+              <>
+                <span className="font-mono text-ink-2">GSTIN: {settings.gstNumber}</span>.{" "}
+              </>
+            ) : null}
+            Indicative MRPs exclude GST. Final B2B pricing is confirmed by formal quotation.{" "}
             <a href={`tel:${settings.phoneRaw}`} className="tabular-nums text-ink-2 hover:text-ink">
               {settings.phoneDisplay}
             </a>
-            . {settings.addressLine1}, {settings.cityStatePin}.
+            . {settings.businessHours}. {settings.addressLine1}, {settings.cityStatePin}.{" "}
+            <a
+              href={mapsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-glide text-ink-2 hover:text-ink"
+            >
+              Google Maps
+            </a>
           </p>
 
           <div className="mt-5 flex flex-wrap items-center justify-between gap-3 text-[13px] text-muted">

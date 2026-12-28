@@ -36,7 +36,7 @@ export function FloatingContactRail({
           phoneNumber={cleanPhone}
           accountName="Paras Products"
           avatar="/icon.svg"
-          statusMessage="Printing inks & Ink Kitchen"
+          statusMessage="Where Chemistry meets creativity."
           chatMessage="Hello! Need printing ink specifications, shade matching, or a bulk quotation? Send us a message here."
           placeholder="Type your enquiry..."
           darkMode={theme === "dark"}

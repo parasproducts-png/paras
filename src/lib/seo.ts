@@ -176,6 +176,7 @@ export function buildOrganizationGraph(db: Database) {
         image: toAbsoluteUrl("/images/hero-inks.jpg"),
         description: settings.tagline,
         foundingDate: String(settings.foundedYear),
+        ...(settings.gstNumber ? { taxID: settings.gstNumber } : {}),
         founder: {
           "@type": "Person",
           name: "Narendra Vishwakarma",
@@ -213,10 +214,12 @@ export function buildOrganizationGraph(db: Database) {
         url: baseUrl,
         image: toAbsoluteUrl("/images/ink-kitchen-lab.jpg"),
         description:
-          "Authorised B2B distributor of offset, flexo, gravure, and LED-UV printing inks, digital print media, pressroom consumables, and custom Pantone Ink Kitchen colour matching.",
+          "Authorised channel partner and B2B distributor of offset, flexo, web, digital, and UV inks, pressroom chemicals, digital media, PET/PP and paper rolls, and Paras Ink Matching Centre. Delivery available across India. Government tenders accepted.",
         telephone: settings.phoneRaw,
         email: settings.email,
         currenciesAccepted: "INR",
+        openingHours: "Mo-Sa 10:30-20:30",
+        ...(settings.gstNumber ? { taxID: settings.gstNumber } : {}),
         areaServed: "IN",
         parentOrganization: { "@id": orgId },
         address: {

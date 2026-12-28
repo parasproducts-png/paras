@@ -97,7 +97,7 @@ export function ContactFormClient({ whatsappNumber }: { whatsappNumber: string }
 
       <label className="block text-[13px] font-semibold text-ink">
         Products, SKUs, or shade details
-        <textarea required name="message" rows={4} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="List products, substrates, press details, or Ink Kitchen references" className="field-input mt-1.5" />
+        <textarea required name="message" rows={4} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="List products, substrates, press details, or Ink Matching Centre references" className="field-input mt-1.5" />
       </label>
 
       {error && <p role="alert" className="rounded-xl bg-danger-bg px-3.5 py-2.5 text-[13px] text-danger">{error}</p>}

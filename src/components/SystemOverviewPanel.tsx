@@ -64,12 +64,12 @@ export function SystemOverviewPanel({
     })),
     {
       num: "05",
-      label: "Ink Kitchen and colour lab",
+      label: "Paras Ink Matching Centre",
       description:
         "Custom Pantone spot-colour formulation, substrate drawdowns, and repeatable batch blending.",
       href: "/ink-kitchen",
       pigment: ROW_PIGMENTS[4],
-      cta: "Open Ink Kitchen",
+      cta: "Open Ink Matching Centre",
       icon: ROW_ICONS[4],
     },
     {

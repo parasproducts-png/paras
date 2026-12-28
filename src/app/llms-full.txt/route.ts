@@ -18,12 +18,14 @@ export async function GET() {
     `- Founded: ${settings.foundedYear} (${settings.yearsExperienceLabel} years in printing and industrial materials)`,
     `- Primary Market: India (B2B commercial printers, packaging converters, label printers, publication houses)`,
     `- Pricing Policy: ${settings.gstNote}`,
+    `- GSTIN: ${settings.gstNumber || "23ACDPV6502B1Z2"}`,
+    `- Coverage: Delivery available across India. Government Tenders accepted.`,
     `- Email: ${settings.email}`,
     `- Phone: ${settings.phoneDisplay}`,
     `- Address: ${settings.addressLine1}, ${settings.addressLine2}, ${settings.cityStatePin}, India`,
     `- Business Hours: ${settings.businessHours}`,
     "",
-    "## Authorised Brand Partners",
+    "## Authorised Channel Partners",
     ...brands.map(
       (b) =>
         `### ${b.name} (${b.origin})\n${b.description}\nSpecialties: ${b.specialties.join(", ")}${b.website ? `\nManufacturer website: ${b.website}` : ""}\n`
@@ -54,7 +56,7 @@ export async function GET() {
         "",
       ].join("\n");
     }),
-    "## Ink Kitchen & Custom Colour Matching Centre",
+    "## Paras Ink Matching Centre",
     `- URL: ${toAbsoluteUrl("/ink-kitchen")}`,
     `- Turnaround: ${settings.inkKitchen.turnaroundLabel}`,
     `- Colour Tolerance: ${settings.inkKitchen.deltaETarget}`,

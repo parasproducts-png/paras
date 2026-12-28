@@ -159,7 +159,7 @@ export function ShadeExplorer({ whatsappNumber }: { whatsappNumber: string }) {
         <Link href={`/ink-kitchen?shade=${encodeURIComponent(code)}&hex=${encodeURIComponent(hex)}`}
           className="btn-primary gap-2 px-5">Open 8-format studio <RiArrowRightUpLine size={18} /></Link>
         <a className="btn-secondary gap-2 px-5" target="_blank" rel="noopener noreferrer"
-          href={buildWhatsAppUrl(whatsappNumber, `Hello Paras Ink Kitchen, can you match this shade? ${name} (${code === hex ? hex : code + ", " + hex}).`)}>
+          href={buildWhatsAppUrl(whatsappNumber, `Hello Paras Ink Matching Centre, can you match this shade? ${name} (${code === hex ? hex : code + ", " + hex}).`)}>
           <WhatsAppIcon /> Send shade on WhatsApp
         </a>
       </div>

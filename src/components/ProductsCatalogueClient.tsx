@@ -194,7 +194,7 @@ export function ProductsCatalogueClient({
         <div className="surface-card mt-10 p-12 text-center">
           <h2 className="text-lg font-semibold text-ink">No matching products found</h2>
           <p className="mt-2 text-[15px] text-ink-2">
-            Clear your filters or ask our Ink Kitchen for custom formulations.
+            Clear your filters or ask Paras Ink Matching Centre for custom formulations.
           </p>
           <button type="button" onClick={clearAll} className="btn-primary mt-5 px-6 text-[14px]">
             Show all products

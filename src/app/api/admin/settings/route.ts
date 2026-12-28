@@ -20,6 +20,7 @@ export async function PATCH(req: NextRequest) {
         ...(body.addressLine2 !== undefined ? { addressLine2: String(body.addressLine2) } : {}),
         ...(body.cityStatePin !== undefined ? { cityStatePin: String(body.cityStatePin) } : {}),
         ...(body.businessHours !== undefined ? { businessHours: String(body.businessHours) } : {}),
+        ...(body.gstNumber !== undefined ? { gstNumber: String(body.gstNumber) } : {}),
         ...(body.gstNote !== undefined ? { gstNote: String(body.gstNote) } : {}),
         ...(body.yearsExperienceLabel !== undefined ? { yearsExperienceLabel: String(body.yearsExperienceLabel) } : {}),
         ...(body.inkKitchen ? { inkKitchen: { ...db.settings.inkKitchen, ...body.inkKitchen } } : {}),

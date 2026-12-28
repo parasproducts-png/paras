@@ -22,7 +22,6 @@ import { buildPageMetadata } from "@/lib/seo";
 import { PageFilm } from "@/components/PageFilm";
 import { AnswerBlocks } from "@/components/AnswerBlocks";
 import { SystemOverviewPanel } from "@/components/SystemOverviewPanel";
-import { EcosystemLogos } from "@/components/EcosystemLogos";
 import { JourneyCards, type JourneyIconName } from "@/components/JourneyCards";
 import { PigmentSpotlightCards } from "@/components/PigmentSpotlightCards";
 import { ShadeExplorer } from "@/components/ShadeExplorer";
@@ -70,9 +69,11 @@ export default async function HomePage() {
   return (
     <div className="bg-paper">
       <PageFilm scene="home">
-        <div data-hero-item className="mb-5 flex items-center">
+        <div data-hero-item className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-2">
           <span className="process-dots" aria-hidden="true" />
-          <span className="text-[13px] font-medium text-muted">CMYK and Pantone calibrated</span>
+          <span className="text-[13px] font-medium text-muted">
+            Where Chemistry meets creativity.
+          </span>
         </div>
         <h1 className="font-bold">
           <span data-print-word>Printing</span>{" "}<span data-print-word>inks.</span><br />
@@ -97,7 +98,7 @@ export default async function HomePage() {
           </span>
         </h1>
         <p data-hero-item className="mt-6 max-w-[46ch] text-base leading-relaxed text-ink-2 lg:text-lg">
-          Offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, paper rolls, and Pantone ink matching.
+          Offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, paper rolls, and Pantone ink matching. Delivery available across India.
         </p>
         <div data-hero-item className="mt-8 flex flex-wrap gap-3">
           <Link href="/products" className="btn-primary gap-2 px-5 text-sm">
@@ -125,10 +126,10 @@ export default async function HomePage() {
           <div data-draw-rule aria-hidden="true" className="mb-6 h-[1px] w-full origin-left bg-rule-strong sm:mb-8" />
           <div data-stagger-group className="grid grid-cols-2 gap-x-4 gap-y-6 sm:gap-8 lg:grid-cols-4">
             {[
-              { icon: RiShieldCheckLine, title: "Authorised supply", desc: "Direct manufacturer lines with sealed lots and batch certificates." },
-              { icon: RiFlaskLine, title: "Custom Ink Kitchen", desc: "Spectrophotometric Pantone matching verified to ΔE under 1.0." },
+              { icon: RiShieldCheckLine, title: "Authorised supply", desc: "Authorised channel partners with sealed lots and Govt Tender readiness." },
+              { icon: RiFlaskLine, title: "Ink Matching Centre", desc: "Spectrophotometric Pantone matching verified to ΔE under 1.0." },
               { icon: RiFileTextLine, title: "Indicative MRP and RFQ", desc: "Rough estimates on each SKU, paired with formal bulk quotes." },
-              { icon: RiTruckLine, title: "Fast B2B dispatch", desc: "Ready stock on core process sets to protect press schedules." },
+              { icon: RiTruckLine, title: "Delivery across India", desc: "Reliable dispatch across India on core ink sets and pressroom stock." },
             ].map((item) => (
               <div data-stagger-item key={item.title} className="ink-feature border-t border-rule pt-4 sm:pt-5">
                 <span className="pigment"><item.icon size={21} /></span>
@@ -249,15 +250,15 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Authorised brand partners */}
+      {/* Authorised Channel Partners */}
       <section className="border-t border-rule bg-paper py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div data-aos="ink-title">
             <h2 className="text-2xl font-bold tracking-[-0.025em] text-ink sm:text-[42px]">
-              Authorised brand partners
+              Authorised Channel Partners
             </h2>
             <p className="mt-2 max-w-[54ch] text-[14.5px] leading-relaxed text-ink-2 sm:mt-3 sm:text-[16px]">
-              Factory-sealed inks, digital media, blankets, and coatings backed by manufacturer support.
+              Factory-sealed inks, digital media, blankets, adhesives, papers, and stitching wire backed by manufacturer support.
             </p>
           </div>
 
@@ -291,10 +292,6 @@ export default async function HomePage() {
           <Link href="/partners" className="btn-secondary mt-5 w-full px-5 text-[13.5px] md:hidden">
             View all {brands.length} partners
           </Link>
-        </div>
-
-        <div className="mt-2 w-full">
-          <EcosystemLogos />
         </div>
       </section>
 
@@ -467,8 +464,12 @@ export default async function HomePage() {
             answer: `Paras Products operates as a B2B catalogue and quotation portal rather than an online checkout. ${settings.gstNote} Customers can request bulk slab pricing directly via WhatsApp, phone (${settings.phoneDisplay}), or email (${settings.email}).`,
           },
           {
-            question: "How does the Paras Ink Kitchen custom colour matching work?",
-            answer: `Our Ink Kitchen matches Pantone references, brand swatches, and physical press sheets using spectrophotometric calibration targeting ${settings.inkKitchen.deltaETarget}. Typical turnaround is ${settings.inkKitchen.turnaroundLabel} with batch sizes starting at ${settings.inkKitchen.minBatchLabel}.`,
+            question: "How does the Paras Ink Matching Centre work?",
+            answer: `Our Ink Matching Centre matches Pantone references, brand swatches, and physical press sheets using spectrophotometric calibration targeting ${settings.inkKitchen.deltaETarget}. Typical turnaround is ${settings.inkKitchen.turnaroundLabel} with batch sizes starting at ${settings.inkKitchen.minBatchLabel}.`,
+          },
+          {
+            question: "Do you deliver across India and accept Government Tenders?",
+            answer: `Yes. Paras Products provides delivery across India and actively supplies commercial printers, packaging converters, and Government Tenders. ${settings.gstNumber ? `GSTIN: ${settings.gstNumber}.` : ""}`,
           },
         ]}
       />

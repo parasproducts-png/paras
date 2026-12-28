@@ -3,7 +3,6 @@ import { PartnerLogo } from "@/components/PartnerLogo";
 import Link from "next/link";
 import { RiAwardLine, RiExternalLinkLine } from "@remixicon/react";
 import { readDb } from "@/lib/db";
-import { EcosystemLogos } from "@/components/EcosystemLogos";
 import {
   buildBreadcrumbJsonLd,
   buildPageMetadata,
@@ -14,19 +13,22 @@ import {
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "Authorised Brand Partners",
+  title: "Authorised Channel Partners",
   description:
-    "Global printing ink, digital media, pressroom chemical, and adhesive manufacturers represented by Paras Products across India.",
+    "Authorised Channel Partners represented by Paras Products across India, including artience Toyo Ink, TechNova, Polyplex Corporation Ltd., Chemline, Organic Coatings Ltd, Jivanjor, Unique Labels, Trising Papers Pvt. Ltd., and Deuco Stitch Wire.",
   path: "/partners",
   image: "/images/hero-inks.jpg",
-  imageAlt: "Authorised global printing ink and industrial material partners",
+  imageAlt: "Authorised Channel Partners for printing inks and pressroom materials",
   keywords: [
-    "authorised printing ink distributor India",
+    "authorised channel partners printing inks India",
     "artience Toyo Ink distributor",
     "TechNova digital media supplier",
-    "Polyplex DigiPrint",
-    "DIC India inks",
-    "Flint Group blankets",
+    "Polyplex Corporation Ltd",
+    "Organic Coatings Ltd",
+    "Jivanjor packaging adhesives",
+    "Unique Labels Noida",
+    "Trising Papers Pvt Ltd",
+    "Deuco Stitch Wire",
   ],
 });
 
@@ -35,13 +37,13 @@ export default async function PartnersPage() {
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: "Home", path: "/" },
-    { name: "Partners", path: "/partners" },
+    { name: "Authorised Channel Partners", path: "/partners" },
   ]);
 
   const partnersJsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Authorised Brand Partners — Paras Products",
+    name: "Authorised Channel Partners — Paras Products",
     url: toAbsoluteUrl("/partners"),
     mainEntity: {
       "@type": "ItemList",
@@ -72,10 +74,10 @@ export default async function PartnersPage() {
 
       <PageFilm scene="partners">
         <h1 className="text-3xl font-bold tracking-[-0.025em] text-ink sm:text-[44px]">
-          Authorised brand partners
+          Authorised Channel Partners
         </h1>
-        <p className="mt-3 max-w-[52ch] text-[16px] leading-relaxed text-ink-2">
-          Factory-sealed industrial consumables from global printing manufacturers.
+        <p className="mt-3 max-w-[54ch] text-[16px] leading-relaxed text-ink-2">
+          Factory-sealed printing inks, adhesives, media, papers, blankets, and stitching wire with delivery across India.
         </p>
       </PageFilm>
 
@@ -126,10 +128,6 @@ export default async function PartnersPage() {
             );
           })}
         </div>
-      </div>
-
-      <div className="mt-4 w-full">
-        <EcosystemLogos />
       </div>
     </div>
   );

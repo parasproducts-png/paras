@@ -26,8 +26,8 @@ const ITEMS: PinCardItem[] = [
     tone: "cyan",
     title: "Match every shade.",
     description:
-      "Spectrophotometric Pantone and sample matching calibrated to ΔE under 1.0 inside our Ink Kitchen.",
-    footer: "Ink Kitchen",
+      "Spectrophotometric Pantone and sample matching calibrated to ΔE under 1.0 at Paras Ink Matching Centre.",
+    footer: "Ink Matching Centre",
     href: "/ink-kitchen",
     icon: RiFlaskLine,
   },
@@ -47,8 +47,8 @@ const ITEMS: PinCardItem[] = [
     tone: "coral",
     title: "Genuine brand supply",
     description:
-      "Factory-sealed lots from artience Toyo Ink, TechNova, Polyplex, DIC India, Flint Group, and Chemline.",
-    footer: "Authorised partners",
+      "Factory-sealed stock from our Authorised Channel Partners with reliable delivery across India.",
+    footer: "Authorised Channel Partners",
     href: "/partners",
     icon: RiAwardLine,
   },

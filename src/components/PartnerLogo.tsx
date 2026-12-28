@@ -4,8 +4,6 @@ const marks = new Map([
   ["artience-toyo-ink", "artience-toyo-ink.png"],
   ["technova", "technova.jpg"],
   ["polyplex-digiprint", "polyplex-digiprint.png"],
-  ["dic-india", "dic-india.svg"],
-  ["flint-group", "flint-group.svg"],
   ["chemline", "chemline.jpg"],
 ]);
 

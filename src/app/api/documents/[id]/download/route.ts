@@ -75,7 +75,7 @@ export async function GET(
           ["Product Name", linkedProduct.name],
           ["SKU Code", linkedProduct.sku],
           ["Category", category?.name || linkedProduct.categorySlug],
-          ["Authorised Brand", brand?.name || linkedProduct.brandSlug],
+          ["Authorised Channel Partner", brand?.name || linkedProduct.brandSlug],
           [
             "Indicative MRP",
             linkedProduct.showMrp && linkedProduct.indicativeMrp !== null
@@ -116,7 +116,7 @@ export async function GET(
       });
     } else {
       sections.push({
-        heading: "Paras Ink Kitchen & Matching Centre",
+        heading: "Paras Ink Matching Centre",
         lines: [
           db.settings.inkKitchen.subheadline,
           `Turnaround: ${db.settings.inkKitchen.turnaroundLabel} | Tolerance: ${db.settings.inkKitchen.deltaETarget} | Batch Size: ${db.settings.inkKitchen.minBatchLabel}`,

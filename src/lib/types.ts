@@ -142,6 +142,7 @@ export interface SiteSettings {
   addressLine2: string;
   cityStatePin: string;
   businessHours: string;
+  gstNumber?: string;
   gstNote: string;
   stats: { value: string; label: string }[];
   milestones: Milestone[];

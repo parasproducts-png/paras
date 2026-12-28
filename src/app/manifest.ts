@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Paras Products — B2B Printing Inks & Industrial Materials",
     short_name: "Paras Products",
     description:
-      "Authorised B2B supplier of offset inks, flexo & gravure liquid inks, LED-UV systems, digital print media, pressroom chemicals, and custom Pantone Ink Kitchen shade matching.",
+      "Where Chemistry meets creativity. Authorised Channel Partner for offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET/PP & paper rolls, and Paras Ink Matching Centre. Delivery across India.",
     start_url: "/",
     display: "standalone",
     background_color: "#f8f9fc",

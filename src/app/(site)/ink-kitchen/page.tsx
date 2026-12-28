@@ -15,18 +15,18 @@ import {
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "Ink Matching Centre & Ink Kitchen — Pantone Ink Matching",
+  title: "Paras Ink Matching Centre — Pantone Ink Matching",
   description:
-    "Paras Products dedicated Ink Matching Centre (Ink Kitchen) for custom Pantone ink matching across offset, flexo, web, digital and UV inks, verified spectrophotometrically.",
+    "Paras Ink Matching Centre for custom Pantone ink matching across offset, flexo, web, digital and UV inks, verified spectrophotometrically. Delivery across India.",
   path: "/ink-kitchen",
   image: "/images/ink-kitchen-lab.jpg",
-  imageAlt: "Paras Products Ink Matching Centre spectrophotometric colour matching laboratory",
+  imageAlt: "Paras Ink Matching Centre spectrophotometric colour matching laboratory",
   keywords: [
+    "Paras Ink Matching Centre",
     "Ink Matching Centre",
     "Pantone ink matching",
     "custom ink matching India",
     "offset flexo UV spot ink matching",
-    "Ink Kitchen colour matching",
     "spectrophotometric ink lab",
   ],
 });
@@ -44,13 +44,13 @@ export default async function InkKitchenPage({
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: "Home", path: "/" },
-    { name: "Ink Kitchen", path: "/ink-kitchen" },
+    { name: "Ink Matching Centre", path: "/ink-kitchen" },
   ]);
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Paras Ink Kitchen — Custom Colour Matching & Spot Ink Blending",
+    name: "Paras Ink Matching Centre",
     serviceType: "Custom printing ink formulation and spectrophotometric shade matching",
     url: toAbsoluteUrl("/ink-kitchen"),
     provider: {
@@ -133,7 +133,7 @@ export default async function InkKitchenPage({
           <div className="mt-12">
             <JourneyCards
               id="ink-process-cards"
-              ariaLabel="Ink Kitchen custom shade formulation workflow"
+              ariaLabel="Paras Ink Matching Centre custom shade formulation workflow"
               steps={inkKitchen.processSteps.map((st, i) => ({
                 marker: st.step,
                 title: st.title,
@@ -195,7 +195,7 @@ export default async function InkKitchenPage({
 
       <AnswerBlocks
         id="ink-kitchen-faq"
-        heading="Ink Kitchen common questions"
+        heading="Ink Matching Centre common questions"
         items={[
           {
             question: "What colour formats can I submit for matching?",
