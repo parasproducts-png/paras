@@ -302,28 +302,37 @@ export default async function HomePage() {
       <section className="border-t border-rule bg-paper-2 py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div className="grid items-center gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-              <div data-aos="ink-photo" className="overflow-hidden rounded-2xl border border-rule bg-paper">
+            <div className="lg:col-span-5">
+              <figure
+                data-aos="ink-photo"
+                className="mx-auto max-w-xs overflow-hidden rounded-2xl border border-rule bg-paper lg:max-w-sm"
+              >
                 <img
-                  data-parallax="6"
-                  src="/images/corporate-heritage.jpg"
-                  alt="Offset printing press and stacked paper in a commercial print shop"
-                  width={960}
-                  height={600}
-                  className="photo-editorial aspect-[16/10] w-full scale-105 object-cover"
+                  src="/images/founder-narendra-vishwakarma.jpg"
+                  alt="Mr. Narendra Vishwakarma, Founder of Paras Products"
+                  width={662}
+                  height={726}
+                  className="photo-editorial aspect-[11/12] w-full object-cover object-top"
                 />
-              </div>
+                <figcaption className="border-t border-rule px-4 py-3">
+                  <p className="text-[15px] font-bold text-ink">Mr. Narendra Vishwakarma</p>
+                  <p className="text-[12.5px] text-muted">Founder, since {settings.foundedYear}</p>
+                </figcaption>
+              </figure>
             </div>
 
-            <div data-aos="ink-title" className="lg:col-span-6">
+            <div data-aos="ink-title" className="lg:col-span-7">
               <h2 className="text-3xl font-bold tracking-[-0.025em] text-ink sm:text-[42px]">
                 {settings.yearsExperienceLabel} years supplying print houses
               </h2>
-              <p className="mt-4 max-w-[54ch] text-[16px] leading-relaxed text-ink-2">
-                Consistent stock holding, verified lot traceability, and pressroom troubleshooting across offset, flexible packaging, and digital print.
+              <p className="mt-4 max-w-[56ch] text-[16px] leading-relaxed text-ink-2">
+                Founded in {settings.foundedYear} by Mr. Narendra Vishwakarma with roots in the Dainik Bhaskar Group printing ecosystem, Paras Products pairs authorised global partnerships with accountability and after-sales support.
+              </p>
+              <p className="mt-3 max-w-[56ch] text-[14.5px] font-semibold text-accent">
+                {settings.tagline}
               </p>
               <Link href="/about" className="link-glide mt-6 inline-block text-[14px] font-semibold text-ink">
-                Read company history
+                Read the full story
               </Link>
             </div>
           </div>
@@ -331,12 +340,21 @@ export default async function HomePage() {
           <div className="mt-16">
             <JourneyCards
               id="company-journey"
-              ariaLabel="Paras Products company journey milestones from 1996 to 2026"
+              ariaLabel="Paras Products company journey milestones from 1996 to 2027"
               steps={settings.milestones.map((m, i) => ({
                 marker: m.year,
                 title: m.title,
                 description: m.description,
-                icon: (["Flag", "Globe", "Layers", "Sparkles", "Beaker", "FlaskConical"] as JourneyIconName[])[i % 6],
+                icon: ([
+                  "Flag",
+                  "Globe",
+                  "Layers",
+                  "Sparkles",
+                  "Beaker",
+                  "PackageCheck",
+                  "ClipboardCheck",
+                  "FlaskConical",
+                ] as JourneyIconName[])[i % 8],
               }))}
             />
           </div>

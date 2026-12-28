@@ -68,7 +68,7 @@ export function InkCentrePopup({
 
         <div className="flex items-center gap-2 text-[12.5px] font-semibold text-accent">
           <RiFlaskLine className="h-4 w-4" aria-hidden="true" />
-          <span>New in 2026</span>
+          <span>Established 2027</span>
         </div>
 
         <h2

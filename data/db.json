@@ -118,7 +118,7 @@
       "slug": "artience-toyo-ink",
       "origin": "Japan / India",
       "tagline": "Precision Sheetfed, UV & Toluene-Free Liquid Inks",
-      "description": "Authorised supply partner since 2002 for Toyo Inks Pvt Ltd. (artience Toyo Ink) high-strength offset, web, LED-UV, and toluene-free liquid ink systems.",
+      "description": "Authorized channel partner since 2002 for Toyo Ink India Pvt. Ltd. (artience Toyo Ink) high-strength offset, web, LED-UV, and toluene-free liquid ink systems.",
       "specialties": [
         "Offset Inks",
         "Gravure & Flexo",
@@ -135,7 +135,7 @@
       "slug": "technova",
       "origin": "India",
       "tagline": "Digital Print Media & Prepress Consumables",
-      "description": "Trusted distribution line for NovaLife synthetic substrates, NovaJet wide-format media, offset chemistry, and digital press consumables.",
+      "description": "Associated since 2016 in the digital print media segment, supplying NovaLife synthetic substrates, NovaJet wide-format media, and offset chemistry.",
       "specialties": [
         "Digital Media",
         "Label Stocks",
@@ -148,11 +148,11 @@
     },
     {
       "id": "br-polyplex",
-      "name": "Polyplex Corporation Ltd. (DigiPrint)",
+      "name": "Polyplex Corporation Ltd.",
       "slug": "polyplex-digiprint",
       "origin": "India",
       "tagline": "Non-Tearable Synthetic Films & Specialty Substrates",
-      "description": "Partnered since 2010 for coated polyester (PET) and polypropylene (PP) digital print films engineered for tear resistance, crisp toner adhesion, and waterproof print.",
+      "description": "Associated since 2010 for coated polyester (PET) and polypropylene (PP) synthetic digital print films engineered for tear resistance and crisp adhesion.",
       "specialties": [
         "Saraprint PET",
         "Synthetic Media",
@@ -210,6 +210,22 @@
       "website": "https://chemlineglobal.com/",
       "monogram": "CL",
       "accentColor": "#92400E",
+      "featured": true
+    },
+    {
+      "id": "br-organic-coatings",
+      "name": "Organic Coatings Ltd",
+      "slug": "organic-coatings-ltd",
+      "origin": "India",
+      "tagline": "Industrial Printing Inks & Specialty Coatings",
+      "description": "Added in 2026 to strengthen Paras Products' portfolio of offset, packaging, and specialty coating solutions for commercial printers and converters.",
+      "specialties": [
+        "Printing Inks",
+        "Specialty Coatings",
+        "Packaging Solutions"
+      ],
+      "monogram": "OC",
+      "accentColor": "#0F766E",
       "featured": true
     }
   ],
@@ -1067,7 +1083,7 @@
   ],
   "settings": {
     "companyName": "Paras Products",
-    "tagline": "Offset, Flexo, Web, Digital & UV Inks, Pressroom Chemicals, Digital Media, PET/PP & Paper Rolls, and Pantone Ink Matching",
+    "tagline": "Growing with the Industry. Built on Trust. Driven by Commitment.",
     "foundedYear": 1996,
     "yearsExperienceLabel": "30",
     "email": "parasproducts@parasproduct.com",
@@ -1089,8 +1105,8 @@
         "label": "Product Categories (A–K)"
       },
       {
-        "value": "6+",
-        "label": "Authorised Global Partners"
+        "value": "7",
+        "label": "Authorised Brand Partners"
       },
       {
         "value": "ΔE < 1.0",
@@ -1100,33 +1116,43 @@
     "milestones": [
       {
         "year": "1996",
-        "title": "Foundation & Print Supply Roots",
-        "description": "Established Paras Products in 1996 to supply dependable offset inks and pressroom materials to commercial printers."
+        "title": "The Foundation",
+        "description": "Paras Products was established by Mr. Narendra Vishwakarma with a vision to bring reliability, accountability, and service excellence to the printing industry's raw material supply chain."
       },
       {
         "year": "2002",
-        "title": "Authorised Global Partnerships",
-        "description": "Became an authorised global partner for Toyo Inks Pvt Ltd. (artience Toyo Ink), TechNova Imaging Systems, and leading pressroom lines."
+        "title": "A Strategic Partnership",
+        "description": "Entered into an authorized channel partnership with Toyo Ink India Pvt. Ltd., strengthening the company's presence in the printing ink segment."
       },
       {
         "year": "2010",
-        "title": "Polyplex Corporation Ltd.",
-        "description": "Added authorised distribution for Polyplex Corporation Ltd. synthetic PET/PP print films and specialty substrates."
+        "title": "Expansion into Digital Solutions",
+        "description": "Expanded into the digital printing segment through an association with Polyplex Corporation Ltd., diversifying the product portfolio."
       },
       {
-        "year": "2022",
-        "title": "Digital Media Section Added",
-        "description": "Expanded into a dedicated digital media division covering plotter paper rolls, thermal lamination rolls, PET/PP films, and digital stickers."
+        "year": "2016",
+        "title": "Strengthening Digital Print Media",
+        "description": "Further strengthened the digital printing portfolio through an association with TechNova, entering the digital print media segment."
       },
       {
         "year": "2024",
-        "title": "Aqua Division",
-        "description": "Launched the Aqua division supplying water-based inks, aqueous dispersion coatings, and sustainable print solutions."
+        "title": "Introduction of Aqua Ink Division",
+        "description": "Added the Aqua Ink Division to the business, expanding capabilities and water-based ink offerings."
+      },
+      {
+        "year": "2025",
+        "title": "Expanded the Digital Media Segment",
+        "description": "Added digital stickers, thermal lamination rolls, and allied digital media products."
       },
       {
         "year": "2026",
-        "title": "Ink Matching Centre",
-        "description": "Commissioned the dedicated Paras Ink Matching Centre (Ink Kitchen) for spectrophotometric Pantone and custom spot shade formulations."
+        "title": "Addition of Organic Coatings Ltd",
+        "description": "Added Organic Coatings Ltd to the authorised partner portfolio, expanding industrial coatings and printing solutions."
+      },
+      {
+        "year": "2027",
+        "title": "Establishment of Ink Matching Centre",
+        "description": "Established a dedicated Ink Matching Centre, strengthening specialised and Pantone ink matching capabilities."
       }
     ],
     "inkKitchen": {

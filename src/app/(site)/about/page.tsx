@@ -20,18 +20,21 @@ import {
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "About Paras Products: Company History & Experience",
+  title: "About Paras Products: Our Story, Founder & Journey Since 1996",
   description:
-    "Paras Products' history supplying printing inks, industrial consumables, digital media, and Ink Kitchen colour matching services across India.",
+    "Founded in 1996 by Mr. Narendra Vishwakarma, Paras Products delivers printing inks, pressroom consumables, digital media, authorised partnerships, and Ink Matching Centre support across India.",
   path: "/about",
-  image: "/images/corporate-heritage.jpg",
-  imageAlt: "Offset printing press and commercial print shop facility",
+  image: "/images/founder-narendra-vishwakarma.jpg",
+  imageAlt: "Mr. Narendra Vishwakarma, Founder of Paras Products",
   keywords: [
     "about Paras Products",
+    "Narendra Vishwakarma Paras Products",
     "printing ink supplier since 1996",
-    "industrial printing materials India",
-    "Toyo Inks Pvt Ltd distributor",
-    "Polyplex Corporation Ltd distributor",
+    "Toyo Ink India Pvt Ltd partner",
+    "Polyplex Corporation Ltd",
+    "TechNova digital print media",
+    "Organic Coatings Ltd",
+    "Ink Matching Centre 2027",
   ],
 });
 
@@ -67,15 +70,67 @@ export default async function AboutPage() {
 
       <PageFilm scene="about">
         <h1 className="max-w-[26ch] text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-[46px]">
-          Supplying printing inks and pressroom materials since {settings.foundedYear}
+          A legacy built on trust. A vision driven by progress.
         </h1>
         <p className="mt-4 max-w-[56ch] text-[16px] leading-relaxed text-ink-2">
-          Long-term pressroom partnerships built on genuine manufacturer lines and colour lab support.
+          Founded in {settings.foundedYear} by Mr. Narendra Vishwakarma. Growing with the industry, built on trust, driven by commitment.
         </p>
       </PageFilm>
 
       <div className="mx-auto max-w-[1440px] px-4 pt-14 sm:px-6 lg:px-8">
-        <div className="grid items-center gap-12 lg:grid-cols-12">
+        {/* The Vision Behind Paras Products */}
+        <div className="grid items-start gap-6 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-4">
+          <h2
+            data-aos="ink-title"
+            className="text-2xl font-bold text-ink sm:text-[34px] lg:col-span-7 lg:col-start-1"
+          >
+            The vision behind Paras Products
+          </h2>
+
+          <div className="lg:col-span-5 lg:col-start-8 lg:row-span-2 lg:row-start-1">
+            <figure
+              data-aos="ink-photo"
+              className="mx-auto max-w-sm overflow-hidden rounded-2xl border border-rule bg-paper-2 lg:max-w-none"
+            >
+              <img
+                src="/images/founder-narendra-vishwakarma.jpg"
+                alt="Mr. Narendra Vishwakarma, Founder of Paras Products"
+                width={662}
+                height={726}
+                className="photo-editorial aspect-[11/12] w-full object-cover object-top"
+              />
+              <figcaption className="border-t border-rule px-5 py-4">
+                <p className="text-[16px] font-bold text-ink">Mr. Narendra Vishwakarma</p>
+                <p className="mt-0.5 text-[13px] text-muted">
+                  Founder, Paras Products (Established {settings.foundedYear})
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div className="space-y-4 text-[15px] leading-relaxed text-ink-2 lg:col-span-7 lg:col-start-1">
+            <p>
+              The roots of Paras Products trace back to an early understanding of the printing and newspaper industry. Before establishing Paras Products in 1996,{" "}
+              <strong className="font-semibold text-ink">Mr. Narendra Vishwakarma</strong>{" "}
+              gained close exposure to the industry through his father&apos;s professional association as Personal Assistant to the founder of the{" "}
+              <strong className="font-semibold text-ink">Dainik Bhaskar Group</strong>.
+            </p>
+            <p>
+              This unique exposure offered valuable insights into the functioning of the newspaper and printing industry, its operational requirements, and the importance of a reliable supply chain. During this journey, he identified a significant gap in the B2B printing and packaging sector: the lack of dependable raw material suppliers who offered not just quality products, but also accountability and consistent after-sales support.
+            </p>
+
+            <blockquote className="rounded-xl border border-rule bg-paper-2 p-5 text-[15.5px] font-semibold leading-relaxed text-ink">
+              &ldquo;A supplier&apos;s responsibility should not end with the delivery of a product. It should extend to the customer&apos;s satisfaction and long-term success.&rdquo;
+            </blockquote>
+
+            <p>
+              Beginning with water-based and deep-penetration printing inks, he gradually built the business through customer trust, technical understanding, and strategic associations with leading manufacturers. What started as an initiative to bring greater reliability to the industry has since evolved into a diversified portfolio anchored by strong industry partnerships.
+            </p>
+          </div>
+        </div>
+
+        {/* Core pillars & Growing Through Partnerships */}
+        <div className="mt-20 grid items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-2xl border border-rule bg-paper-2">
               <img
@@ -89,18 +144,22 @@ export default async function AboutPage() {
             </div>
           </div>
           <div className="lg:col-span-6">
-            <h2 data-aos="ink-title" className="text-2xl font-bold text-ink sm:text-[34px]">
-              Built around pressroom continuity
+            <h2 data-aos="ink-title" className="text-2xl font-bold text-ink sm:text-[32px]">
+              Growing through partnerships
             </h2>
             <p className="mt-4 max-w-[60ch] text-[15px] leading-relaxed text-ink-2">
-              Commercial printers, folding-carton converters, flexible packaging plants, and publication houses rely on Paras Products for over {settings.yearsExperienceLabel} years, pairing authorised global lines with custom matching inside our Ink Kitchen.
+              A significant milestone came in 2002 when Paras Products became an authorised channel partner of{" "}
+              <strong className="font-semibold text-ink">Toyo Ink India Pvt. Ltd.</strong>, followed by digital print associations with{" "}
+              <strong className="font-semibold text-ink">Polyplex Corporation Ltd.</strong> (2010) and{" "}
+              <strong className="font-semibold text-ink">TechNova</strong> (2016), and{" "}
+              <strong className="font-semibold text-ink">Organic Coatings Ltd</strong> (2026).
             </p>
             <dl className="mt-8 grid grid-cols-1 gap-4 border-t border-rule pt-6 sm:grid-cols-2">
               {[
                 { icon: RiShieldCheckLine, title: "Batch traceability", desc: "Factory-sealed lots with documentation.", tone: "cyan" },
                 { icon: RiAwardLine, title: "Authorised supply", desc: "Direct partner brands across print segments.", tone: "lime" },
                 { icon: RiTruckLine, title: "Reliable inventory", desc: "Dispatch aligned to press runs.", tone: "coral" },
-                { icon: RiGroupLine, title: "Technical support", desc: "On-press and colour-lab guidance.", tone: "violet" },
+                { icon: RiGroupLine, title: "After-sales support", desc: "Accountability beyond product delivery.", tone: "violet" },
               ].map((item) => (
                 <div key={item.title} className={`about-pillar about-pillar-${item.tone}`}>
                   <item.icon className="about-pillar-icon h-5 w-5" />
@@ -112,26 +171,60 @@ export default async function AboutPage() {
           </div>
         </div>
 
+        {/* Full Official Journey (1996-2027) */}
         <div className="mt-20">
-          <h2 data-aos="ink-title" className="text-3xl font-bold tracking-[-0.02em] text-ink">Milestones</h2>
+          <h2 data-aos="ink-title" className="text-3xl font-bold tracking-[-0.02em] text-ink">
+            Our journey through the years
+          </h2>
           <p className="mt-2 max-w-[54ch] text-[15px] text-ink-2">
-            Three decades of building dependable print supply across India.
+            From our beginnings in {settings.foundedYear} to the establishment of our Ink Matching Centre in 2027.
           </p>
           <div className="mt-12">
             <JourneyCards
               id="about-journey"
-              ariaLabel="Paras Products milestones from 1996 to 2026"
+              ariaLabel="Paras Products milestones from 1996 to 2027"
               steps={settings.milestones.map((m, i) => ({
                 marker: m.year,
                 title: m.title,
                 description: m.description,
-                icon: (["Flag", "Globe", "Layers", "Sparkles", "Beaker", "FlaskConical"] as JourneyIconName[])[i % 6],
+                icon: ([
+                  "Flag",
+                  "Globe",
+                  "Layers",
+                  "Sparkles",
+                  "Beaker",
+                  "PackageCheck",
+                  "ClipboardCheck",
+                  "FlaskConical",
+                ] as JourneyIconName[])[i % 8],
               }))}
             />
           </div>
         </div>
 
-        <div className="luminous-cta mt-20 rounded-2xl border border-rule p-8 sm:p-12">
+        {/* Philosophy & Looking Ahead */}
+        <div className="mt-20 grid gap-8 lg:grid-cols-2">
+          <div className="surface-card p-7 sm:p-9">
+            <h2 className="text-2xl font-bold text-ink">The philosophy that drives us</h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-ink-2">
+              At Paras Products, a business relationship extends far beyond a transaction. It is built on consistency, transparency, technical understanding, and the confidence customers place in their supply partner.
+            </p>
+            <p className="mt-4 text-[15px] font-semibold text-accent">
+              To deliver more than products: to deliver reliability, responsibility, and lasting partnerships.
+            </p>
+          </div>
+          <div className="surface-card p-7 sm:p-9">
+            <h2 className="text-2xl font-bold text-ink">Looking ahead</h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-ink-2">
+              From our beginnings in 1996 to our continued expansion into new product divisions and technical capabilities, our journey reflects a constant commitment to progress and stronger customer partnerships.
+            </p>
+            <p className="mt-4 text-[15px] font-semibold text-ink">
+              Paras Products: Growing with the Industry. Built on Trust. Driven by Commitment.
+            </p>
+          </div>
+        </div>
+
+        <div className="luminous-cta mt-16 rounded-2xl border border-rule p-8 sm:p-12">
           <span className="luminous-cta-orb luminous-cta-orb-a" aria-hidden="true" />
           <span className="luminous-cta-orb luminous-cta-orb-b" aria-hidden="true" />
           <div className="relative z-10 grid items-center gap-8 lg:grid-cols-12">
@@ -141,8 +234,8 @@ export default async function AboutPage() {
               </h2>
               <ul className="mt-5 grid gap-3 text-[15px] text-ink-2 sm:grid-cols-2">
                 {[
-                  "Offset, flexo, gravure and LED-UV expertise",
-                  "Custom Ink Kitchen Pantone matching",
+                  "Offset, flexo, web, digital and LED-UV expertise",
+                  "Custom Ink Matching Centre (Pantone®)",
                   "Indicative MRPs paired with contract rates",
                   "Downloadable TDS and safety sheets",
                 ].map((pt) => (

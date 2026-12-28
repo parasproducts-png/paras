@@ -12,7 +12,7 @@ export async function GET() {
   const lines: string[] = [
     `# ${settings.companyName}`,
     "",
-    `> ${settings.tagline}. Founded in ${settings.foundedYear} (${settings.yearsExperienceLabel} years of experience). B2B catalogue and quotation portal for printing inks, pressroom consumables, digital print media, and custom Pantone Ink Kitchen colour matching in India.`,
+    `> ${settings.tagline}. Founded in ${settings.foundedYear} by Mr. Narendra Vishwakarma (${settings.yearsExperienceLabel} years of experience). B2B catalogue and quotation portal for printing inks, pressroom consumables, digital print media, and custom Pantone Ink Matching Centre in India.`,
     "",
     "Note: This is a B2B catalogue and enquiry website, not an e-commerce checkout. Indicative MRPs are rough estimates excluding GST; final pricing is confirmed via formal quotation.",
     "",

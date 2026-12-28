@@ -28,6 +28,7 @@ const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }> = {
   "/images/cat-pressroom.jpg": { width: 1200, height: 800 },
   "/images/ink-kitchen-lab.jpg": { width: 1200, height: 800 },
   "/images/corporate-heritage.jpg": { width: 1200, height: 800 },
+  "/images/founder-narendra-vishwakarma.jpg": { width: 662, height: 726 },
 };
 
 function getImageMeta(pathOrUrl: string): { width: number; height: number; type: string } {
@@ -175,6 +176,11 @@ export function buildOrganizationGraph(db: Database) {
         image: toAbsoluteUrl("/images/hero-inks.jpg"),
         description: settings.tagline,
         foundingDate: String(settings.foundedYear),
+        founder: {
+          "@type": "Person",
+          name: "Narendra Vishwakarma",
+          jobTitle: "Founder",
+        },
         email: settings.email,
         telephone: settings.phoneRaw,
         areaServed: {
