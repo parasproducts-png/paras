@@ -60,6 +60,7 @@
   --ps-violet-deep: oklch(38.0% 0.185 278);
   --ps-violet-rim: oklch(76.0% 0.210 328);
 
+  --font-display: var(--font-bricolage-grotesque), "Bricolage Grotesque", var(--font-plus-jakarta), system-ui, sans-serif;
   --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
 
@@ -168,10 +169,19 @@ body {
 }
 
 h1, h2, h3 {
+  font-family: var(--font-display);
   text-wrap: balance;
   overflow-wrap: break-word;
   min-width: 0;
   font-synthesis: none;
+}
+
+h1, h2 {
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  letter-spacing: -0.015em;
 }
 
 p {
@@ -1033,6 +1043,7 @@ html:has(.mobile-menu[open]) { overflow: hidden; }
 }
 
 .tl-marker {
+  font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.2vw, 1.85rem);
   font-weight: 700;
   line-height: 1;
@@ -1245,6 +1256,7 @@ html:has(.mobile-menu[open]) { overflow: hidden; }
 }
 
 .footer-wordmark {
+  font-family: var(--font-display);
   position: relative;
   z-index: 1;
   width: 100%;
@@ -1487,6 +1499,10 @@ html:has(.mobile-menu[open]) { overflow: hidden; }
 .pin-link-text,
 .pin-arrow {
   color: var(--pin-accent);
+}
+
+.pin-num {
+  font-family: var(--font-display);
 }
 
 .pin-icon-tile {

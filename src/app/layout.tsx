@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { ThemeProvider } from "@/components/Theme";
 import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { readDb } from "@/lib/db";
 import {
@@ -10,6 +10,13 @@ import {
   safeJsonLd,
   toAbsoluteUrl,
 } from "@/lib/seo";
+
+const bricolageDisplay = Bricolage_Grotesque({
+  subsets: ["latin"],
+  variable: "--font-bricolage-grotesque",
+  weight: ["500", "600", "700", "800"],
+  display: "swap",
+});
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -129,7 +136,7 @@ export default async function RootLayout({
       lang="en-IN"
       data-theme={theme}
       suppressHydrationWarning
-      className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}
+      className={`${bricolageDisplay.variable} ${plusJakarta.variable} ${jetbrainsMono.variable}`}
     >
       <body className="min-h-screen bg-paper text-ink antialiased">
         <script
