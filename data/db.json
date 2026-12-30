@@ -11,16 +11,6 @@
       "order": 1
     },
     {
-      "id": "cat-offset-uv-chem",
-      "name": "Offset / UV Chemicals",
-      "slug": "offset-uv-chemicals",
-      "shortDescription": "Fountain solutions, FOGRA-aligned blanket washes, and pressroom maintenance chemistry.",
-      "description": "High-performance pressroom chemicals for offset and UV presses engineered to protect rollers, balance ink-water transfer, and reduce wash-up downtime.",
-      "image": "/images/cat-pressroom.jpg",
-      "icon": "FlaskConical",
-      "order": 2
-    },
-    {
       "id": "cat-rubber-blankets",
       "name": "Rubber Blankets",
       "slug": "rubber-blankets",
@@ -28,7 +18,7 @@
       "description": "Multi-ply compressible rubber blankets built for consistent ink transfer, smash resistance, and stability across Heidelberg, Komori, Roland, and KBA presses.",
       "image": "/images/cat-pressroom.jpg",
       "icon": "ShieldCheck",
-      "order": 3
+      "order": 2
     },
     {
       "id": "cat-ctp-plates",
@@ -38,17 +28,17 @@
       "description": "Precision aluminium CTP offset printing plates delivering high resolution, clean run-length durability, and consistent dot stability on press.",
       "image": "/images/cat-uv-inks.jpg",
       "icon": "Sparkles",
-      "order": 4
+      "order": 3
     },
     {
       "id": "cat-adhesives-hotmelt",
-      "name": "Packaging Adhesives & Hotmelt",
+      "name": "Packaging Adhesives, Hotmelts & Tapes",
       "slug": "packaging-adhesives-hotmelt",
-      "shortDescription": "Solventless lamination adhesives, side-pasting emulsions, and industrial hotmelts.",
-      "description": "High-bond packaging adhesives, carton pasting emulsions, and hotmelt formulations supporting food-safe flexible lamination and rigid folding cartons.",
+      "shortDescription": "Packaging adhesives, hotmelts, lamination & food barrier coatings, and industrial tapes.",
+      "description": "Water-based and hotmelt packaging adhesives, lamination & food barrier coatings, hardeners, bookbinding & jelly glues, and industrial tapes (Masking, BOPP, Double-Sided Tissue, Heat Seal Corner, and Paper/Kraft tapes).",
       "image": "/images/cat-liquid-inks.jpg",
       "icon": "Droplets",
-      "order": 5
+      "order": 4
     },
     {
       "id": "cat-stitching-wire",
@@ -58,7 +48,7 @@
       "description": "Uniformly coated stitching wire designed for jam-free high-speed binding across books, magazines, catalogues, and commercial print finishing lines.",
       "image": "/images/cat-pressroom.jpg",
       "icon": "Layers",
-      "order": 6
+      "order": 5
     },
     {
       "id": "cat-plotter-roll",
@@ -68,7 +58,7 @@
       "description": "Smooth-feed plotter paper rolls engineered for crisp architectural drawings, engineering plans, proofing layouts, and wide-format digital print output.",
       "image": "/images/cat-print-media.jpg",
       "icon": "ScrollText",
-      "order": 7
+      "order": 6
     },
     {
       "id": "cat-thermal-lamination",
@@ -78,7 +68,7 @@
       "description": "Reliable BOPP thermal lamination films providing strong adhesion, scuff resistance, and clean post-press finishing on offset and digital sheets.",
       "image": "/images/cat-print-media.jpg",
       "icon": "ScrollText",
-      "order": 8
+      "order": 7
     },
     {
       "id": "cat-pet-pp-films",
@@ -88,7 +78,7 @@
       "description": "Waterproof, tear-resistant PET and PP films from Polyplex Corporation Ltd. and partner lines suited for digital presses, menus, tags, ID cards, and industrial labels.",
       "image": "/images/cat-print-media.jpg",
       "icon": "Layers",
-      "order": 9
+      "order": 8
     },
     {
       "id": "cat-digital-stickers",
@@ -98,6 +88,16 @@
       "description": "Application-ready digital sticker sheets, self-adhesive label rolls, and allied commercial print consumables engineered for sharp toner and inkjet output.",
       "image": "/images/hero-inks.jpg",
       "icon": "Palette",
+      "order": 9
+    },
+    {
+      "id": "cat-backlit-laser-inkjet-label",
+      "name": "Backlit / Laser / Inkjet / Label Face Films",
+      "slug": "backlit-laser-inkjet-label-face-films",
+      "shortDescription": "Polyester backlit films, laser printer films, inkjet films, and label face films from Polyplex Saraprint and TechNova.",
+      "description": "Specialty coated polyester (PET) digital imaging media spanning backlit display films, laser printer positive films, inkjet films, and ready-to-print label face stocks from Polyplex (Saraprint) and TechNova (NovaLife & NovaJet).",
+      "image": "/images/cat-print-media.jpg",
+      "icon": "Layers",
       "order": 10
     },
     {
@@ -333,7 +333,8 @@
       "inStock": true,
       "seoTitle": "Toyo UltraGloss CMYK Offset Ink | Paras Products B2B Supplier",
       "seoDescription": "Buy bulk Toyo UltraGloss sheetfed offset process CMYK inks with technical datasheets, indicative MRP, and fast pan-India B2B dispatch from Paras Products.",
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "Conventional Inks"
     },
     {
       "id": "prod-02",
@@ -396,7 +397,8 @@
       "leadTime": "2–3 working days",
       "featured": true,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "Conventional Inks"
     },
     {
       "id": "prod-03",
@@ -460,7 +462,8 @@
       "leadTime": "Ready Stock — Standard shades",
       "featured": true,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "Water-Based Flexo Inks"
     },
     {
       "id": "prod-04",
@@ -468,7 +471,7 @@
       "slug": "hydroflex-water-based-corrugated-ink",
       "sku": "PP-LIQ-318",
       "categorySlug": "inks-and-varnish",
-      "brandSlug": "dic-india",
+      "brandSlug": "artience-toyo-ink",
       "shortDescription": "Low-VOC water-based flexographic ink tailored for kraft liners, master cartons, and e-commerce shippers.",
       "description": "Delivers bold solid coverage and crisp barcode readability on recycled kraft, bleached white-top liners, and corrugated boards. Fast drying with excellent wet-rub resistance and clean anilox release.",
       "image": "/images/cat-liquid-inks.jpg",
@@ -519,7 +522,8 @@
       "leadTime": "24–48 hrs dispatch",
       "featured": false,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "Water-Based Flexo Inks"
     },
     {
       "id": "prod-05",
@@ -578,7 +582,8 @@
       "leadTime": "2–4 working days",
       "featured": true,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "LED-UV Flexo Inks"
     },
     {
       "id": "prod-06",
@@ -593,7 +598,7 @@
       "indicativeMrp": 2150,
       "mrpUnit": "per kg",
       "showMrp": true,
-      "mrpNote": "Rough estimate for Rich Gold / Silver (excl. GST). Custom metallic Pantone blends via Ink Kitchen.",
+      "mrpNote": "Rough estimate for Rich Gold / Silver (excl. GST). Custom metallic Pantone blends via Ink Matching Centre.",
       "packSizes": [
         "500 g Tin",
         "1 kg Can",
@@ -615,7 +620,7 @@
         "Rich bronze/gold brilliance comparable to cold-foil",
         "Smooth transfer with minimal plate piling",
         "Available in Pantone 871–877 references",
-        "Custom matched tones available via Paras Ink Kitchen"
+        "Custom matched tones available via Paras Ink Matching Centre"
       ],
       "specs": [
         {
@@ -638,7 +643,8 @@
       "leadTime": "Ready Stock / Custom mix in 48 hrs",
       "featured": true,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "UV Inks & Coatings"
     },
     {
       "id": "prod-07",
@@ -817,7 +823,7 @@
       "name": "NovaWash Pro FOGRA-Approved Blanket Wash",
       "slug": "novawash-pro-fogra-approved-blanket-wash",
       "sku": "PP-PRS-714",
-      "categorySlug": "offset-uv-chemicals",
+      "categorySlug": "inks-and-varnish",
       "brandSlug": "technova",
       "shortDescription": "High-flash-point water-miscible press wash delivering rapid ink solvency with minimal roller swelling.",
       "description": "Safe, economical manual and automatic blanket & roller wash engineered for high-volume commercial pressrooms. Cleans stubborn dried ink pigments rapidly while protecting rubber elastomers and extending blanket life.",
@@ -867,7 +873,8 @@
       "leadTime": "Ready Stock — Daily dispatch",
       "featured": false,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "UV Inks & Coatings"
     },
     {
       "id": "prod-11",
@@ -927,7 +934,8 @@
       "leadTime": "Ready Stock",
       "featured": false,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "UV Inks & Coatings"
     },
     {
       "id": "prod-12",
@@ -986,7 +994,4489 @@
       "leadTime": "2–3 working days",
       "featured": false,
       "inStock": true,
-      "updatedAt": "2026-12-20T10:00:00.000Z"
+      "updatedAt": "2026-12-20T10:00:00.000Z",
+      "subCategory": "Lamination"
+    },
+    {
+      "id": "prod-toyo-sheetfed",
+      "name": "Sheetfed Offset Ink",
+      "slug": "toyo-sheetfed-offset-ink",
+      "sku": "PP-TI-SF01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Mineral-oil-free and cobalt-free sheetfed offset inks engineered for high pigmentation, sharp dot reproduction, and lasting gloss.",
+      "description": "Conventional sheetfed offset ink range from artience Toyo Ink India formulated for modern multi-colour commercial and packaging presses. Delivers high pigmentation and mileage, quick and stable ink-water balance, strong blocking resistance, gloss retention, and high rub resistance.",
+      "image": "/images/cat-offset-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Coated Art Paper",
+        "Uncoated Paper",
+        "Carton Board"
+      ],
+      "applications": [
+        "Commercial Printing",
+        "Folding Cartons",
+        "Brochures & Catalogues"
+      ],
+      "features": [
+        "Mineral oil & cobalt free formulation",
+        "Excellent dot reproduction, drying, and setting",
+        "High pigmentation, mileage, and gloss retention",
+        "Quick, stable ink-water balance with strong blocking & rub resistance"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Conventional Inks — Sheetfed Ink"
+        },
+        {
+          "label": "Formulation",
+          "value": "Mineral Oil & Cobalt Free"
+        },
+        {
+          "label": "Regulatory Compliance",
+          "value": "ROHS, Phthalate Free, EN 71-3, PFOA & PFOS"
+        },
+        {
+          "label": "Chemical Standards",
+          "value": "REACH SVHC, Cobalt Free, MOAH/MOSH"
+        },
+        {
+          "label": "Industry Norms",
+          "value": "IS 15495:2020, EN 14582 Halogen Compliance, ISO 2846-1"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Sheetfed Offset Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "Mineral-oil-free and cobalt-free sheetfed offset inks from artience Toyo Ink India with IS 15495:2020 and ISO 2846-1 compliance.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-weboffset",
+      "name": "Web Offset Ink",
+      "slug": "toyo-web-offset-ink",
+      "sku": "PP-TI-WO02",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "High-mileage conventional web offset inks delivering rapid setting, clean dot sharpness, and stable ink-water balance.",
+      "description": "Conventional web offset ink series from artience Toyo Ink India designed for high-speed web presses requiring consistent colour density, clean dot reproduction, fast setting, blocking resistance, and reliable rub performance.",
+      "image": "/images/cat-offset-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Newsprint",
+        "Maplitho",
+        "Coated Web Paper"
+      ],
+      "applications": [
+        "Web Offset Publications",
+        "Magazines",
+        "Newspapers & Inserts"
+      ],
+      "features": [
+        "Mineral oil & cobalt free formulation",
+        "Quick, stable ink-water balance at press speed",
+        "High pigmentation, mileage, and dot reproduction",
+        "High rub resistance with blocking resistance"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Conventional Inks — Web Offset"
+        },
+        {
+          "label": "Formulation",
+          "value": "Mineral Oil & Cobalt Free"
+        },
+        {
+          "label": "Regulatory Compliance",
+          "value": "ROHS, Phthalate Free, EN 71-3, PFOA & PFOS"
+        },
+        {
+          "label": "Chemical Standards",
+          "value": "REACH SVHC, Cobalt Free, MOAH/MOSH"
+        },
+        {
+          "label": "Industry Norms",
+          "value": "IS 15495:2020, EN 14582 Halogen Compliance, ISO 2846-1"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Web Offset Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "Conventional web offset printing inks from artience Toyo Ink India engineered for stable ink-water balance and ISO 2846-1 colour accuracy.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-spotcolor",
+      "name": "Spot Color Ink",
+      "slug": "toyo-spot-color-ink",
+      "sku": "PP-TI-SC03",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "High-pigmentation spot color conventional offset inks for brand colours, solid coverage, and custom Pantone matching.",
+      "description": "Conventional spot color ink portfolio from artience Toyo Ink India suited for exact brand colour reproduction and solid packaging areas. Delivers strong pigmentation, gloss retention, rapid setting, and rub resistance. Custom matched shades available via Paras Ink Matching Centre.",
+      "image": "/images/cat-offset-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Coated Art Paper",
+        "Art Card",
+        "Carton Board"
+      ],
+      "applications": [
+        "Brand Identity Solids",
+        "Packaging Cartons",
+        "Pantone Shade Matching"
+      ],
+      "features": [
+        "Mineral oil & cobalt free base inks",
+        "High pigmentation for uniform solid coverage",
+        "Gloss retention and high rub resistance",
+        "Custom shade matching via Paras Ink Matching Centre"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Conventional Inks — Spot Color"
+        },
+        {
+          "label": "Formulation",
+          "value": "Mineral Oil & Cobalt Free"
+        },
+        {
+          "label": "Regulatory Compliance",
+          "value": "ROHS, Phthalate Free, EN 71-3, PFOA & PFOS"
+        },
+        {
+          "label": "Chemical Standards",
+          "value": "REACH SVHC, Cobalt Free, MOAH/MOSH"
+        },
+        {
+          "label": "Industry Norms",
+          "value": "IS 15495:2020, EN 14582 Halogen Compliance, ISO 2846-1"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Spot Color Offset Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "High-pigmentation conventional spot color offset inks with custom Pantone shade matching at Paras Ink Matching Centre.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-mild-solvent",
+      "name": "Mild Solvent Inkjet Ink",
+      "slug": "toyo-mild-solvent-inkjet-ink",
+      "sku": "PP-TI-IJ01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Inkjet Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Eco-friendly mild solvent wide-format inkjet ink with strong alcohol and scratch resistance across major print heads.",
+      "description": "Mild solvent inkjet ink series from artience Toyo Ink India formulated for reliable jetting, eco-friendly performance, and excellent alcohol and scratch resistance across industrial signage and wide-format digital printers.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per litre",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Flex & Vinyl",
+        "Frontlit / Backlit Media",
+        "One-Way Vision"
+      ],
+      "applications": [
+        "Outdoor Signage",
+        "Hoardings & Banners",
+        "Fleet Graphics"
+      ],
+      "features": [
+        "Eco-friendly inkjet formulation",
+        "Excellent alcohol and scratch resistance",
+        "Broad compatibility with industrial print heads"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Inkjet Inks — Mild Solvent"
+        },
+        {
+          "label": "Resistance",
+          "value": "Excellent alcohol & scratch resistance"
+        },
+        {
+          "label": "Compatible Print Heads",
+          "value": "KM512/512i, KM1024/1024i, XAAR 128, Seiko, Ricoh Gen 4/5"
+        },
+        {
+          "label": "Profile",
+          "value": "Eco-friendly"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Mild Solvent Inkjet Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "Eco-friendly mild solvent inkjet inks compatible with Konica Minolta, XAAR 128, Seiko, and Ricoh Gen 4/5 print heads.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-eco-solvent",
+      "name": "Eco Solvent Inkjet Ink",
+      "slug": "toyo-eco-solvent-inkjet-ink",
+      "sku": "PP-TI-IJ02",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Inkjet Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Eco-friendly eco-solvent inkjet inks engineered for indoor/outdoor signage with high scratch and alcohol resistance.",
+      "description": "Eco solvent inkjet ink line from artience Toyo Ink India delivering crisp colour output, eco-friendly chemistry, and excellent alcohol and scratch resistance for commercial signage, displays, and sticker production.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per litre",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Self-Adhesive Vinyl",
+        "SAV & Backlit Film",
+        "Canvas & Banner"
+      ],
+      "applications": [
+        "Retail Displays",
+        "Indoor/Outdoor Signage",
+        "Digital Stickers & Decals"
+      ],
+      "features": [
+        "Eco-friendly low-odour profile",
+        "Excellent alcohol and scratch resistance",
+        "Compatible with KM512/512i, KM1024/1024i, XAAR 128, Seiko & Ricoh Gen 4/5"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Inkjet Inks — Eco Solvent"
+        },
+        {
+          "label": "Resistance",
+          "value": "Excellent alcohol & scratch resistance"
+        },
+        {
+          "label": "Compatible Print Heads",
+          "value": "KM512/512i, KM1024/1024i, XAAR 128, Seiko, Ricoh Gen 4/5"
+        },
+        {
+          "label": "Profile",
+          "value": "Eco-friendly"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Eco Solvent Inkjet Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "Eco solvent inkjet inks from artience Toyo Ink India with strong scratch and alcohol resistance for wide-format printers.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-uv-inkjet",
+      "name": "UV Inkjet Ink",
+      "slug": "toyo-uv-inkjet-ink",
+      "sku": "PP-TI-IJ03",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Inkjet Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "UV-curable wide-format inkjet inks delivering eco-friendly curing with high scratch and alcohol resistance.",
+      "description": "UV inkjet ink range from artience Toyo Ink India built for rigid and roll-to-roll digital UV presses. Offers eco-friendly formulation alongside excellent alcohol and scratch resistance across industrial print heads.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per litre",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Rigid Boards",
+        "Acrylic & Foam Board",
+        "Vinyl & Coated Films"
+      ],
+      "applications": [
+        "Rigid Signage",
+        "POS Displays",
+        "Specialty Industrial Graphics"
+      ],
+      "features": [
+        "Eco-friendly UV inkjet chemistry",
+        "Excellent alcohol and scratch resistance",
+        "Compatible with KM512/512i, KM1024/1024i, XAAR 128, Seiko & Ricoh Gen 4/5"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Inkjet Inks — UV Inkjet"
+        },
+        {
+          "label": "Resistance",
+          "value": "Excellent alcohol & scratch resistance"
+        },
+        {
+          "label": "Compatible Print Heads",
+          "value": "KM512/512i, KM1024/1024i, XAAR 128, Seiko, Ricoh Gen 4/5"
+        },
+        {
+          "label": "Profile",
+          "value": "Eco-friendly"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "UV Inkjet Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "Industrial UV inkjet inks from artience Toyo Ink India compatible with major Konica Minolta, XAAR, Seiko, and Ricoh print heads.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-plastic-colorant",
+      "name": "Masterbatch & Plastic Colorants",
+      "slug": "toyo-masterbatch-plastic-colorants",
+      "sku": "PP-TI-PC01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Plastic Colorants",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Special effect and performance masterbatches manufactured in a dust-free, heavy-metal-free facility for polymers and packaging.",
+      "description": "Plastic colorants and masterbatch portfolio from artience Toyo Ink India spanning special effect MB (Pearl, Fluorescent) and performance MB (light diffuser, UV for PET/EVA/PE/PP, PPA, Antiblock, Antistatic, SMART MB). Manufactured in a dust-free, heavy-metal-free plant for rigid and flexible packaging, automotive, PC sheet, toys, and pharma sectors.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "PE",
+        "PP",
+        "PA-6 & PA-66",
+        "PET",
+        "PBT",
+        "PC",
+        "PS",
+        "PMMA"
+      ],
+      "applications": [
+        "Rigid & Flexible Packaging",
+        "Automotive Components",
+        "PC Sheet",
+        "Toys & Pharma Packaging"
+      ],
+      "features": [
+        "Special effect masterbatch: Pearl & Fluorescent",
+        "Performance masterbatch: Light diffuser, UV (PET/EVA/PE/PP), PPA, Antiblock, Antistatic, SMART MB",
+        "Dust-free & heavy-metal-free manufacturing plant",
+        "Suited for blow molding, injection molding, film & sheet extrusion"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Plastic Colorants"
+        },
+        {
+          "label": "Product Types",
+          "value": "Special Effect MB (Pearl, Fluorescent) & Performance MB"
+        },
+        {
+          "label": "Polymer Compatibility",
+          "value": "PE, PP, PA-6&66, PET, PBT, PC, PS, PMMA"
+        },
+        {
+          "label": "Processes",
+          "value": "Blow Molding, Injection Molding, Film & Sheet Extrusion"
+        },
+        {
+          "label": "Manufacturing",
+          "value": "Dust-free & Heavy-metal-free plant"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Masterbatch & Plastic Colorants (artience Toyo Ink) | Paras Products",
+      "seoDescription": "Special effect and performance plastic colorants and masterbatches for PE, PP, PET, PC, and packaging extrusion.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-uv-coatings",
+      "name": "UV Ink Coatings & Drip-Off",
+      "slug": "toyo-uv-ink-coatings-drip-off",
+      "sku": "PP-TI-UV01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "UV Inks & Coatings",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "High-transparency UV coatings, Dull Matt & High Slip finishes, non-yellowing varnishes, and Drip-Off solutions.",
+      "description": "UV ink coatings and varnishes from artience Toyo Ink India featuring high transparency, specialized Dull Matt and High Slip coatings, non-yellowing performance, Drip-Off solutions, and strong gloss and rub resistance. Compliant with ROHS, Phthalate Free, EN 71-3, ITX & BP Free, and VOC Free norms.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Coated Art Paper",
+        "Folding Carton Board",
+        "Metallised Board"
+      ],
+      "applications": [
+        "Drip-Off Packaging",
+        "Dull Matt & High Slip Finishes",
+        "Luxury Cartons"
+      ],
+      "features": [
+        "High transparency & non-yellowing formulation",
+        "Specialized Dull Matt, High Slip, and Drip-Off solutions",
+        "Strong gloss and rub resistance",
+        "ITX & BP Free, VOC Free, ROHS, Phthalate Free & EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "UV Inks & Coatings"
+        },
+        {
+          "label": "Finish Options",
+          "value": "High Gloss, Dull Matt, High Slip, Drip-Off"
+        },
+        {
+          "label": "Performance",
+          "value": "High transparency, non-yellowing, rub resistance"
+        },
+        {
+          "label": "Regulatory Compliance",
+          "value": "ROHS, Phthalate Free, EN 71-3, ITX & BP Free, VOC Free"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "UV Ink Coatings & Drip-Off Varnishes (artience Toyo Ink) | Paras Products",
+      "seoDescription": "VOC-free, ITX & BP-free UV coatings, Dull Matt, High Slip, and Drip-Off varnishes from artience Toyo Ink India.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-wbflexo",
+      "name": "Water-Based Flexo Ink & OPVs",
+      "slug": "toyo-water-based-flexo-ink-opvs",
+      "sku": "PP-TI-WF01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Water-Based Flexo Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Water-based flexo inks and functional overprint varnishes for narrow web, corrugation, preprint, paper bags, and paper cups.",
+      "description": "Water-based flexographic inks and OPVs from artience Toyo Ink India engineered for narrow web and corrugation, preprint, paper bag, and paper cup printing. Combines brilliant finish and mechanical resistance with high scuff, gloss, slip, and good re-solubility, plus functional coatings including anti-fungal, barrier, blister, and soft touch.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Corrugated Board",
+        "Kraft & Preprint Liners",
+        "Paper Bags & Cups",
+        "Narrow Web Stock"
+      ],
+      "applications": [
+        "Corrugation & Preprint",
+        "Paper Bags",
+        "Paper Cups",
+        "Narrow Web Labels"
+      ],
+      "features": [
+        "Brilliance in finish with strong mechanical & scuff resistance",
+        "High gloss, slip, and good re-solubility",
+        "Functional options: anti-fungal, barrier, blister, and soft touch",
+        "RoHS, Phthalate Free, and EN 71-3 compliant"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Water-Based Flexo Inks & OPVs"
+        },
+        {
+          "label": "Print Processes",
+          "value": "Narrow web, corrugation, preprint, paper bag & paper cup"
+        },
+        {
+          "label": "Functional Options",
+          "value": "Anti-fungal, Barrier, Blister, Soft Touch"
+        },
+        {
+          "label": "Regulatory Compliance",
+          "value": "RoHS, Phthalate Free, EN 71-3"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Water-Based Flexo Inks & OPVs (artience Toyo Ink) | Paras Products",
+      "seoDescription": "RoHS & EN 71-3 compliant water-based flexo inks and functional OPVs for corrugation, paper bags, paper cups, and narrow web.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-led-501",
+      "name": "LED 501 Series — LED-UV Offset & Flexo Ink",
+      "slug": "toyo-led-501-series-uv-ink",
+      "sku": "PP-TI-LD501",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "LED-UV Flexo Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Fast-curing LED-UV offset and flexo ink series engineered for 385 nm & 395 nm curing arrays with sharp dot reproduction.",
+      "description": "LED 501 series from artience Toyo Ink India suitable for both 385 nm and 395 nm LED-UV curing lamps. Delivers excellent adhesion, fast curing, good flow and ink-water balance, high colour strength, dot sharpness, and reliable high-speed press stability.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Coated Paper & Board",
+        "Synthetic Substrates",
+        "Specialty Packaging Stock"
+      ],
+      "applications": [
+        "LED-UV Offset Printing",
+        "LED-UV Flexo Packaging",
+        "High-Speed Commercial Runs"
+      ],
+      "features": [
+        "Suitable for 385 nm & 395 nm LED-UV curing",
+        "Excellent adhesion and fast curing speed",
+        "Good flow and ink-water balance",
+        "High colour strength, dot sharpness, and high-speed stability"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "LED-UV Flexo Inks — LED 501 Series"
+        },
+        {
+          "label": "Curing Wavelength",
+          "value": "385 nm & 395 nm LED-UV"
+        },
+        {
+          "label": "Key Properties",
+          "value": "Fast curing, high colour strength, dot sharpness"
+        },
+        {
+          "label": "Press Stability",
+          "value": "High-speed stability with good flow & ink-water balance"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "LED 501 Series LED-UV Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "LED 501 series LED-UV offset and flexo inks engineered for 385 nm & 395 nm curing with high colour strength and dot sharpness.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-toyo-fdo",
+      "name": "FDO Series — Rigid Plastic UV Ink",
+      "slug": "toyo-fdo-series-rigid-plastic-uv-ink",
+      "sku": "PP-TI-FDO",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "LED-UV Flexo Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "UV offset and flexo ink series offering strong adhesion on rigid plastic substrates including PP, PET, and PVC.",
+      "description": "FDO series from artience Toyo Ink India designed for demanding non-absorbent rigid plastic substrates such as PP, PET, and PVC. Combines excellent adhesion with fast curing, good flow, high colour strength, dot sharpness, and high-speed stability.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Rigid PP",
+        "Rigid PET",
+        "PVC Sheets"
+      ],
+      "applications": [
+        "Rigid Plastic Packaging",
+        "Plastic Cards & Displays",
+        "Non-Absorbent Labels"
+      ],
+      "features": [
+        "Good adhesion on rigid plastic PP, PET, and PVC",
+        "Fast curing and high colour strength",
+        "Dot sharpness and good flow",
+        "Stable performance at high press speeds"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "LED-UV Flexo Inks — FDO Series"
+        },
+        {
+          "label": "Primary Substrates",
+          "value": "Rigid plastic (PP, PET, PVC)"
+        },
+        {
+          "label": "Key Properties",
+          "value": "Excellent adhesion, fast curing, dot sharpness"
+        },
+        {
+          "label": "Press Stability",
+          "value": "Good flow, ink-water balance, high-speed stability"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "FDO Series Rigid Plastic UV Ink (artience Toyo Ink) | Paras Products",
+      "seoDescription": "FDO series UV inks from artience Toyo Ink India engineered for strong adhesion on rigid PP, PET, and PVC plastics.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-mrt-spectra",
+      "name": "Imprint Spectra",
+      "slug": "imprint-spectra-rubber-blanket",
+      "sku": "PP-RB-SPEC",
+      "categorySlug": "rubber-blankets",
+      "brandSlug": "mrt-global",
+      "shortDescription": "Blue 3-ply compressible sheetfed all-round rubber blanket for conventional and partial UV inks.",
+      "description": "Imprint Spectra is a high-quality sheetfed all-round compressible printing blanket with a fine ground and buffed blue surface. Built with high caliper, a high-density carcass, and strong resistance to swelling and harsh chemistry, delivering excellent sheet release, ink transfer, smash resistance, rebound, and low gauge loss.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per blanket",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Coated Art Paper",
+        "Carton Board",
+        "Uncoated Paper"
+      ],
+      "applications": [
+        "Sheetfed Commercial Printing",
+        "Packaging Presses",
+        "Conventional & Partial UV Runs"
+      ],
+      "features": [
+        "High caliper with high-density carcass",
+        "Strong resistance to swelling and harsh chemistry",
+        "Excellent sheet release and ink transfer",
+        "Good smash resistance, rebound, and low gauge loss"
+      ],
+      "specs": [
+        {
+          "label": "Colour",
+          "value": "Blue"
+        },
+        {
+          "label": "Ink Compatibility",
+          "value": "Conventional & UV (Partial)"
+        },
+        {
+          "label": "Surface Finish",
+          "value": "Fine Ground & Buffed"
+        },
+        {
+          "label": "Surface Roughness",
+          "value": "Ra: 0.5 μm | Rz: 4.5 μm"
+        },
+        {
+          "label": "Thickness",
+          "value": "1.96 mm"
+        },
+        {
+          "label": "Construction",
+          "value": "3 PLY"
+        },
+        {
+          "label": "Total Hardness",
+          "value": "79 SHORE A"
+        },
+        {
+          "label": "Compressible Layer",
+          "value": "Closed Cell"
+        },
+        {
+          "label": "Compressibility @ 180N",
+          "value": "190 μm"
+        },
+        {
+          "label": "Elongation @ 500N/50mm",
+          "value": "≤ 0.75%"
+        },
+        {
+          "label": "Tensile Strength (N/50mm)",
+          "value": "≥ 40"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Imprint Spectra Rubber Blanket (1.96 mm, 3-Ply) | Paras Products",
+      "seoDescription": "Imprint Spectra blue 3-ply compressible sheetfed rubber blanket (1.96 mm, 79 Shore A) for conventional and partial UV inks.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-mrt-print-uv",
+      "name": "Imprint Print UV",
+      "slug": "imprint-print-uv-rubber-blanket",
+      "sku": "PP-RB-PUV",
+      "categorySlug": "rubber-blankets",
+      "brandSlug": "mrt-global",
+      "shortDescription": "Red 3-ply EPDM-face compressible blanket engineered for high-quality UV printing with maximum wash & swell resistance.",
+      "description": "Imprint Print UV features a specially designed new-generation EPDM face compound built specifically for UV inks. Offers maximum resistance to swelling and embossing with UV inks and washes, faster sheet release, easy cleanup, high smash and edge-marking resistance, sharp halftone reproduction, and long service life.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per blanket",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "UV-Coated Board",
+        "Metallised PET",
+        "Synthetic Sheets",
+        "Coated Stock"
+      ],
+      "applications": [
+        "UV Sheetfed Printing",
+        "UV Packaging Presses",
+        "High-Resolution Halftones"
+      ],
+      "features": [
+        "New-generation EPDM face compound designed for UV printing",
+        "Maximum resistance to swelling and embossing with UV inks & washes",
+        "Faster sheet release and easy cleanup",
+        "High smash and edge-marking resistance with long press life"
+      ],
+      "specs": [
+        {
+          "label": "Colour",
+          "value": "Red"
+        },
+        {
+          "label": "Face Compound",
+          "value": "New-generation EPDM"
+        },
+        {
+          "label": "Ink Compatibility",
+          "value": "UV Inks"
+        },
+        {
+          "label": "Surface Finish",
+          "value": "Fine Ground & Buffed"
+        },
+        {
+          "label": "Surface Roughness",
+          "value": "Ra: 0.7 μm | Rz: 5 μm"
+        },
+        {
+          "label": "Thickness",
+          "value": "1.96 mm"
+        },
+        {
+          "label": "Construction",
+          "value": "3 PLY"
+        },
+        {
+          "label": "Total Hardness",
+          "value": "77 SHORE A"
+        },
+        {
+          "label": "Compressible Layer",
+          "value": "Closed Cell"
+        },
+        {
+          "label": "Compressibility @ 180N",
+          "value": "190 μm"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Imprint Print UV Rubber Blanket (EPDM, 1.96 mm) | Paras Products",
+      "seoDescription": "Imprint Print UV red 3-ply EPDM compressible blanket (1.96 mm, 77 Shore A) engineered for UV ink & wash resistance.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-mrt-underlay",
+      "name": "Imprint Underlay",
+      "slug": "imprint-underlay-blanket",
+      "sku": "PP-RB-ULY",
+      "categorySlug": "rubber-blankets",
+      "brandSlug": "mrt-global",
+      "shortDescription": "Black NBR-compound ground underlay blanket in 0.50–1.50 mm thicknesses for uniform packing and extended blanket life.",
+      "description": "Imprint Underlay is a conventional NBR-compound blanket precisely ground for uniform thickness with a superior grip top surface. Primarily used as under-packing/underlay blanket beneath the top printing blanket to ensure consistent gauge and enhance overall blanket life.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per blanket",
+      "showMrp": false,
+      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "packSizes": [
+        "0.50 mm",
+        "0.70 mm",
+        "1.00 mm",
+        "1.30 mm",
+        "1.50 mm"
+      ],
+      "substrates": [
+        "Offset Blanket Cylinder Under-packing"
+      ],
+      "applications": [
+        "Under-packing / Underlay",
+        "Blanket Life Extension",
+        "Sheetfed & Web Cylinders"
+      ],
+      "features": [
+        "Conventional NBR compound precision-ground for uniform thickness",
+        "Superior grip top surface",
+        "Available across five gauge thicknesses (0.50 mm to 1.50 mm)",
+        "Enhances top printing blanket life and impression stability"
+      ],
+      "specs": [
+        {
+          "label": "Colour",
+          "value": "Black"
+        },
+        {
+          "label": "Compound",
+          "value": "NBR"
+        },
+        {
+          "label": "Surface Finish",
+          "value": "Ground face finish"
+        },
+        {
+          "label": "Thickness Options",
+          "value": "0.50 mm | 0.70 mm | 1.00 mm | 1.30 mm | 1.50 mm"
+        },
+        {
+          "label": "Construction",
+          "value": "1 ply | 1 ply | 2 ply | 2 ply | 3 ply"
+        },
+        {
+          "label": "Primary Use",
+          "value": "Under-packing / underlay blanket"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Imprint Underlay Blanket (0.50–1.50 mm NBR) | Paras Products",
+      "seoDescription": "Imprint Underlay black NBR ground under-packing blanket in 0.50, 0.70, 1.00, 1.30, and 1.50 mm thicknesses.",
+      "updatedAt": "2026-12-30T15:39:10.039Z"
+    },
+    {
+      "id": "prod-tn-adonis",
+      "name": "ADONIS",
+      "slug": "technova-adonis-thermal-ctp-plate",
+      "sku": "PP-CTP-ADN",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Thermal Plates",
+      "brandSlug": "technova",
+      "shortDescription": "World's most robust negative thermal CtP plate for extra long-run commercial, packaging, and UV-ink printing.",
+      "description": "TechNova ADONIS is a negative thermal CtP plate manufactured in technical collaboration with Agfa-Gevaert N.V. Engineered for high-end, extra long-run commercial and packaging printing, UV-ink compatibility without baking, and alcohol-free 'Green' printing.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Extra Long-Run Commercial Printing",
+        "Packaging Printing",
+        "UV-Ink Printing (Unbaked)",
+        "Alcohol-Free Green Printing"
+      ],
+      "features": [
+        "World's most robust negative thermal CtP plate",
+        "Manufactured in technical collaboration with Agfa-Gevaert N.V.",
+        "High resolution with unmatched UV-ink run-length capability without baking",
+        "Supports alcohol-free 'Green' pressroom printing"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Thermal Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Negative Thermal CtP Plate"
+        },
+        {
+          "label": "Technical Collaboration",
+          "value": "Agfa-Gevaert N.V."
+        },
+        {
+          "label": "UV-Ink Compatibility",
+          "value": "Yes (unbaked)"
+        },
+        {
+          "label": "Primary Segments",
+          "value": "Commercial & Packaging"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "TechNova ADONIS Negative Thermal CtP Plate | Paras Products",
+      "seoDescription": "TechNova ADONIS negative thermal CtP plate for extra long-run commercial, packaging, and UV-ink printing.",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-athena",
+      "name": "Athena",
+      "slug": "technova-athena-thermal-ctp-plate",
+      "sku": "PP-CTP-ATH",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Thermal Plates",
+      "brandSlug": "technova",
+      "shortDescription": "Extra long-run positive thermal CtP plate delivering 1–99% dot resolution at 200 lpi and 300,000 unbaked impressions.",
+      "description": "TechNova Athena is a thermally exposed, positive-acting digital CtP plate designed for demanding extra long-run sheetfed and web offset jobs, including stochastic screening. Rated for 300,000 impressions without baking (longer when baked).",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Long-Run Commercial Sheetfed",
+        "Web Offset Applications",
+        "Stochastic Screening Jobs"
+      ],
+      "features": [
+        "Extra long-run positive-acting thermal CtP plate",
+        "1% – 99% dot resolution at 200 lpi",
+        "Up to 300,000 impressions without baking (longer when baked)",
+        "Office-light handling (avoid direct sunlight)"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Thermal Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Positive-Acting Thermal CtP Plate"
+        },
+        {
+          "label": "Gauge",
+          "value": "0.28 mm & 0.30 mm"
+        },
+        {
+          "label": "Spectral Sensitivity",
+          "value": "830 nm"
+        },
+        {
+          "label": "Exposure Energy",
+          "value": "120 – 130 mJ/cm²"
+        },
+        {
+          "label": "Resolution",
+          "value": "1% – 99% dot @ 200 lpi"
+        },
+        {
+          "label": "Image Colour",
+          "value": "Blue"
+        },
+        {
+          "label": "Run-Length",
+          "value": "300,000 impressions unbaked (bakeable)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "TechNova Athena Thermal CtP Plate (0.28 / 0.30 mm) | Paras Products",
+      "seoDescription": "TechNova Athena extra long-run positive thermal CtP plate (830 nm, 300,000 impressions unbaked).",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-elite",
+      "name": "Elite",
+      "slug": "technova-elite-thermal-ctp-plate",
+      "sku": "PP-CTP-ELT",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Thermal Plates",
+      "brandSlug": "technova",
+      "shortDescription": "World's most robust double-layer thermal CtP plate with UV-ink compatibility and extra long unbaked runs.",
+      "description": "TechNova Elite is a double-layer thermal CtP plate manufactured in technical collaboration with Agfa-Gevaert N.V. Engineered for high-resolution commercial and packaging presses needing extra long runs without baking, UV-ink endurance, and alcohol-free 'Green' printing.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "High-End Long-Run Printing",
+        "Commercial & Packaging",
+        "UV-Ink Press Runs",
+        "Alcohol-Free Green Printing"
+      ],
+      "features": [
+        "World's most robust double-layer thermal CtP plate",
+        "Technical collaboration with Agfa-Gevaert N.V.",
+        "Extra long runs without baking",
+        "Exceptional UV-ink run-length endurance"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Thermal Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Double-Layer Thermal CtP Plate"
+        },
+        {
+          "label": "Technical Collaboration",
+          "value": "Agfa-Gevaert N.V."
+        },
+        {
+          "label": "UV-Ink Compatibility",
+          "value": "Yes (high endurance)"
+        },
+        {
+          "label": "Primary Segments",
+          "value": "Commercial & Packaging"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "TechNova Elite Thermal CtP Plate | Paras Products",
+      "seoDescription": "TechNova Elite double-layer thermal CtP plate for high-resolution, UV-compatible, extra long-run printing.",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-kratos-tzp",
+      "name": "Kratos TZP",
+      "slug": "technova-kratos-tzp-zero-process-ctp-plate",
+      "sku": "PP-CTP-KRT",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Thermal Plates",
+      "brandSlug": "technova",
+      "shortDescription": "World's most robust zero-process thermal CtP plate for Direct-On-Press (DoP) with up to 200,000+ impressions.",
+      "description": "TechNova Kratos TZP is a two-layer, negative-acting infrared-sensitive zero-process thermal CtP plate for Direct-On-Press (DoP) workflow. Eliminates chemical processing completely while supporting long runs and UV inks on universal offset presses.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Direct-On-Press (DoP) Workflows",
+        "Zero-Chemical Offset Printing",
+        "Long-Run & UV-Ink Jobs"
+      ],
+      "features": [
+        "Zero-process, Direct-On-Press (DoP) workflow — eliminates chemical processing",
+        "Two-layer infrared-sensitive negative-acting high-speed coating",
+        "Up to 200,000+ impressions (50,000+ with UV inks)",
+        "1% – 99% dot resolution @ 200 lpi"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Thermal Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Zero-Process Negative Thermal CtP (DoP)"
+        },
+        {
+          "label": "Coating",
+          "value": "Two-layer, IR-sensitive, negative-acting"
+        },
+        {
+          "label": "Gauge",
+          "value": "0.28 mm"
+        },
+        {
+          "label": "Spectral Sensitivity",
+          "value": "830 nm"
+        },
+        {
+          "label": "Exposure Energy",
+          "value": "110 – 130 mJ/cm²"
+        },
+        {
+          "label": "Resolution",
+          "value": "1% – 99% dot @ 200 lpi"
+        },
+        {
+          "label": "Image Colour",
+          "value": "Grey"
+        },
+        {
+          "label": "Run-Length",
+          "value": "Up to 200,000+ (50,000+ UV inks)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "TechNova Kratos TZP Zero-Process Thermal CtP Plate | Paras Products",
+      "seoDescription": "TechNova Kratos TZP zero-process Direct-On-Press (DoP) thermal CtP plate (0.28 mm, 830 nm, 200,000+ impressions).",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-midas-tst",
+      "name": "Midas TST",
+      "slug": "technova-midas-tst-thermal-ctp-plate",
+      "sku": "PP-CTP-MDS",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Thermal Plates",
+      "brandSlug": "technova",
+      "shortDescription": "High-resolution, bakeable long-run positive thermal CtP plate with scuff and scratch resistance.",
+      "description": "TechNova Midas TST is a positive, long-run, high-resolution, bakeable thermal CtP plate engineered for high-scuff and scratch resistance across web offset and demanding print applications. Rated for 150,000+ impressions unbaked and up to 1 million baked (Midas TST News variant).",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Web Offset Printing",
+        "Newspaper Printing",
+        "High Scuff & Scratch-Resistance Runs"
+      ],
+      "features": [
+        "Positive, high-resolution, bakeable thermal CtP plate",
+        "High scuff and scratch resistance",
+        "150,000+ impressions unbaked (up to 1M baked for News variant)",
+        "Office-light safe handling"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Thermal Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Positive Bakeable Thermal CtP Plate"
+        },
+        {
+          "label": "Gauge",
+          "value": "0.28 mm"
+        },
+        {
+          "label": "Spectral Sensitivity",
+          "value": "830 nm"
+        },
+        {
+          "label": "Exposure Energy",
+          "value": "120 – 150 mJ/cm²"
+        },
+        {
+          "label": "Resolution",
+          "value": "1% – 99% dot @ 200 lpi"
+        },
+        {
+          "label": "Image Colour",
+          "value": "Blue"
+        },
+        {
+          "label": "Run-Length",
+          "value": "150,000+ unbaked (up to 1M baked, News variant)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "TechNova Midas TST Positive Thermal CtP Plate | Paras Products",
+      "seoDescription": "TechNova Midas TST high-resolution, bakeable positive thermal CtP plate (0.28 mm, 830 nm, 150,000+ unbaked).",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-vesta",
+      "name": "Vesta",
+      "slug": "technova-vesta-violet-ctp-plate",
+      "sku": "PP-CTP-VST",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Violet Plates",
+      "brandSlug": "technova",
+      "shortDescription": "Next-generation low-chem Violet photopolymer CtP plate eliminating traditional water and developers.",
+      "description": "TechNova Vesta is a next-generation low-chem / chem-free Violet photopolymer CtP plate manufactured in technical collaboration with Agfa-Graphics N.V. Designed for high-quality newspaper and commercial printing with high speed, long run-lengths, and eco-friendly processing.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "High-Quality Newspaper Printing",
+        "Commercial Offset Printing"
+      ],
+      "features": [
+        "Next-generation low-chem Violet photopolymer CtP plate",
+        "Technical collaboration with Agfa-Graphics N.V.",
+        "Eliminates traditional water washing and harsh developers",
+        "High imaging speed with long run-lengths"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Violet Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Low-Chem Violet Photopolymer CtP Plate"
+        },
+        {
+          "label": "Technical Collaboration",
+          "value": "Agfa-Graphics N.V."
+        },
+        {
+          "label": "Primary Segments",
+          "value": "Newspaper & Commercial"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "TechNova Vesta Low-Chem Violet CtP Plate | Paras Products",
+      "seoDescription": "TechNova Vesta next-generation low-chem violet photopolymer CtP plate for newspaper and commercial printing.",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-viogreen-plus",
+      "name": "VioGreen Plus",
+      "slug": "technova-viogreen-plus-violet-ctp-plate",
+      "sku": "PP-CTP-VGP",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Violet Plates",
+      "brandSlug": "technova",
+      "shortDescription": "Chem-free high-speed negative-working Violet CtP plate designed for sustainable performance (200,000+ impressions).",
+      "description": "TechNova VioGreen Plus is a chem-free, high-speed negative-working violet photopolymer CtP plate manufactured in technical collaboration with Agfa-Graphics N.V. Simple expose → pre-heat → clean-out workflow eliminates traditional water washing and harsh developers.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Newspaper Printing",
+        "Sustainable Commercial Offset"
+      ],
+      "features": [
+        "Chem-free violet photopolymer CtP plate (expose → pre-heat → clean-out)",
+        "Technical collaboration with Agfa-Graphics N.V.",
+        "1% – 99% dots; 200 lpi AM, 240 lpi Hybrid",
+        "Over 200,000 impressions under recommended press conditions"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Violet Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Chem-Free Negative Violet Photopolymer CtP"
+        },
+        {
+          "label": "Gauge",
+          "value": "0.28 mm"
+        },
+        {
+          "label": "Spectral Sensitivity",
+          "value": "405 nm Violet diode"
+        },
+        {
+          "label": "Resolution",
+          "value": "1% – 99% (200 lpi AM, 240 lpi Hybrid)"
+        },
+        {
+          "label": "Image Colour",
+          "value": "Blue"
+        },
+        {
+          "label": "Processing",
+          "value": "Expose → Pre-heat → Clean-out"
+        },
+        {
+          "label": "Run-Length",
+          "value": "Over 200,000 impressions"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "TechNova VioGreen Plus Chem-Free Violet CtP Plate | Paras Products",
+      "seoDescription": "TechNova VioGreen Plus chem-free violet CtP plate (0.28 mm, 405 nm, 200,000+ impressions).",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-viostar-plus",
+      "name": "VioStar Plus",
+      "slug": "technova-viostar-plus-violet-ctp-plate",
+      "sku": "PP-CTP-VSP",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Violet Plates",
+      "brandSlug": "technova",
+      "shortDescription": "High-resolution Violet photopolymer CtP plate delivering up to 400,000 unbaked impressions (150,000 with UV inks).",
+      "description": "TechNova VioStar Plus is a second-generation high-resolution violet photopolymer CtP plate manufactured in technical collaboration with Agfa-Gevaert N.V. Delivers print quality matching thermal plates for demanding commercial and offset printing runs.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Electro-chemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Commercial Offset Printing",
+        "Long-Run Sheetfed",
+        "UV-Ink Jobs"
+      ],
+      "features": [
+        "Second-generation high-resolution violet photopolymer plate",
+        "Technical collaboration with Agfa-Gevaert N.V.",
+        "Up to 400,000 impressions unbaked (bakeable for longer runs)",
+        "Up to 150,000 impressions unbaked with UV inks"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Violet Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "Violet Photopolymer CtP Plate"
+        },
+        {
+          "label": "Gauges",
+          "value": "0.15 mm, 0.20 mm, 0.28 mm"
+        },
+        {
+          "label": "Spectral Sensitivity",
+          "value": "405 nm Violet diode"
+        },
+        {
+          "label": "Resolution",
+          "value": "1% – 99% (200 lpi AM, 240 lpi Hybrid)"
+        },
+        {
+          "label": "Image Colour",
+          "value": "Blue"
+        },
+        {
+          "label": "Processing",
+          "value": "Pre-heat, pre-wash, wet processing"
+        },
+        {
+          "label": "Run-Length",
+          "value": "Up to 400,000 unbaked (150,000 UV unbaked)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "TechNova VioStar Plus Violet CtP Plate | Paras Products",
+      "seoDescription": "TechNova VioStar Plus high-resolution violet photopolymer CtP plate (405 nm, up to 400,000 unbaked impressions).",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-eros",
+      "name": "Eros",
+      "slug": "technova-eros-uv-ctp-plate",
+      "sku": "PP-CTP-ERS",
+      "categorySlug": "ctp-plates",
+      "subCategory": "UV Plates",
+      "brandSlug": "technova",
+      "shortDescription": "Third-generation positive-working UV CtP plate for consistent, long-run printing (405 nm, FM capable).",
+      "description": "TechNova Eros is a third-generation positive-working UV CtP plate coated on electrochemically grained and anodised litho-grade aluminium. Built for consistent, long-run printing with 2%–98% dot reproduction at 200 lpi and FM screening capability.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Litho-Grade Electrochemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Consistent Long-Run UV CtP Printing",
+        "Commercial Offset",
+        "FM Screening"
+      ],
+      "features": [
+        "Third-generation positive-working UV CtP plate",
+        "2% – 98% dot reproduction at 200 lpi; FM screening capable",
+        "Up to 100,000 impressions unbaked",
+        "Compatible with baking (Thermotect/RC510) for extended run-lengths"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "UV Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "3rd-Gen Positive-Working UV CtP Plate"
+        },
+        {
+          "label": "Gauges",
+          "value": "0.15 mm, 0.28 mm, 0.30 mm"
+        },
+        {
+          "label": "Spectral Sensitivity",
+          "value": "405 nm UV laser diode"
+        },
+        {
+          "label": "Resolution",
+          "value": "2% – 98% @ 200 lpi (FM capable)"
+        },
+        {
+          "label": "Run-Length",
+          "value": "Up to 100,000 unbaked (bakeable)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "TechNova Eros UV CtP Plate (405 nm) | Paras Products",
+      "seoDescription": "TechNova Eros 3rd-generation positive UV CtP plate (0.15/0.28/0.30 mm, 405 nm, FM capable).",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-tn-spartan",
+      "name": "Spartan",
+      "slug": "technova-spartan-uv-ctp-plate",
+      "sku": "PP-CTP-SPT",
+      "categorySlug": "ctp-plates",
+      "subCategory": "UV Plates",
+      "brandSlug": "technova",
+      "shortDescription": "Rugged third-generation positive-working UV CtP plate built for demanding high-resolution press runs.",
+      "description": "TechNova Spartan is a rugged third-generation positive-working UV CtP plate on electrochemically grained and anodised litho-grade aluminium. Designed for demanding press runs needing high-resolution 405 nm UV imaging up to 1230 mm plate width.",
+      "image": "/images/cat-uv-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per plate",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Litho-Grade Electrochemically Grained & Anodised Aluminium"
+      ],
+      "applications": [
+        "Demanding Commercial Runs",
+        "Wide-Format Offset Presses",
+        "FM Screening"
+      ],
+      "features": [
+        "Rugged third-generation positive-working UV CtP plate",
+        "Maximum plate width up to 1230 mm",
+        "2% – 98% dots at 200 lpi; FM screening capable",
+        "Up to 100,000 impressions unbaked (bakeable with Thermotect/RC510)"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "UV Plates"
+        },
+        {
+          "label": "Plate Type",
+          "value": "3rd-Gen Positive-Working UV CtP Plate"
+        },
+        {
+          "label": "Gauges",
+          "value": "0.15 mm & 0.28 mm"
+        },
+        {
+          "label": "Max Width",
+          "value": "1230 mm"
+        },
+        {
+          "label": "Spectral Sensitivity",
+          "value": "405 nm UV laser diode"
+        },
+        {
+          "label": "Resolution",
+          "value": "2% – 98% @ 200 lpi (FM capable)"
+        },
+        {
+          "label": "Image Colour",
+          "value": "Blue"
+        },
+        {
+          "label": "Run-Length",
+          "value": "Up to 100,000 unbaked (bakeable)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "TechNova Spartan UV CtP Plate (Max 1230 mm) | Paras Products",
+      "seoDescription": "TechNova Spartan rugged 3rd-generation UV CtP plate (0.15 & 0.28 mm, max width 1230 mm, 405 nm).",
+      "updatedAt": "2026-12-30T15:49:11.180Z"
+    },
+    {
+      "id": "prod-jv-rp11101",
+      "name": "RP 111-01 — Dry Lamination Adhesive",
+      "slug": "jivanjor-rp-111-01-lamination",
+      "sku": "PP-JV-RP11101",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Lamination",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Excellent Bond, Excellent Gloss & Excellent Heat Resistance. Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board.",
+      "description": "JIVANJOR RP 111-01 (Lamination). Excellent Bond, Excellent Gloss & Excellent Heat Resistance. Application: Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "PET",
+        "m-PET",
+        "BOPP (Clear/Matt)",
+        "Paper / Paper Board"
+      ],
+      "applications": [
+        "Dry Lamination",
+        "Folding Boxes",
+        "Rigid Boxes",
+        "Book Covers"
+      ],
+      "features": [
+        "Excellent Bond",
+        "Excellent Gloss & Excellent Heat Resistance"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 111-01"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Lamination"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "50 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "16 – 20 sec (Ford Cup B4)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 111-01 Dry Lamination Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 111-01 (Lamination): Excellent Bond, Excellent Gloss & Excellent Heat Resistance. Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11102",
+      "name": "RP 111-02 — Dry Lamination Adhesive",
+      "slug": "jivanjor-rp-111-02-lamination",
+      "sku": "PP-JV-RP11102",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Lamination",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Superior Bond Strength, Great Shine & Good Heat Resistance. Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board for robust adhesion.",
+      "description": "JIVANJOR RP 111-02 (Lamination). Superior Bond Strength, Great Shine & Good Heat Resistance. Application: Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board for robust adhesion.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "PET",
+        "m-PET",
+        "BOPP (Clear/Matt)",
+        "Paper / Paper Board"
+      ],
+      "applications": [
+        "Dry Lamination",
+        "Commercial Printing",
+        "Folding Cartons"
+      ],
+      "features": [
+        "Superior Bond Strength",
+        "Great Shine & Good Heat Resistance"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 111-02"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Lamination"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "50 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "16 – 20 sec (Ford Cup B4)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 111-02 Dry Lamination Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 111-02 (Lamination): Superior Bond Strength, Great Shine & Good Heat Resistance. Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board for robust adhesion.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11103",
+      "name": "RP 111-03 — Dry Lamination Adhesive",
+      "slug": "jivanjor-rp-111-03-lamination",
+      "sku": "PP-JV-RP11103",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Lamination",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "High Bond Strength & High Gloss. Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board for versatile needs.",
+      "description": "JIVANJOR RP 111-03 (Lamination). High Bond Strength & High Gloss. Application: Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board for versatile needs.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "PET",
+        "m-PET",
+        "BOPP (Clear/Matt)",
+        "Paper / Paper Board"
+      ],
+      "applications": [
+        "Dry Lamination",
+        "Paper Plates",
+        "Book Covers",
+        "Rigid Boxes"
+      ],
+      "features": [
+        "High Bond Strength & High Gloss"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 111-03"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Lamination"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "48 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "15 – 20 sec (Ford Cup B4)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 111-03 Dry Lamination Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 111-03 (Lamination): High Bond Strength & High Gloss. Dry lamination for PET / m-PET / BOPP (Clear/Matt) to printed / unprinted Paper / Paper board for versatile needs.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11201",
+      "name": "RP 112-01 — Wet Lamination Adhesive",
+      "slug": "jivanjor-rp-112-01-lamination",
+      "sku": "PP-JV-RP11201",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Lamination",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "High bond strength, High heat resistance & Excellent Gloss. Wet lamination for PET / m-PET / BOPP films (Clear/Matt) to printed / unprinted Paper / Paper board.",
+      "description": "JIVANJOR RP 112-01 (Lamination). High bond strength, High heat resistance & Excellent Gloss. Application: Wet lamination for PET / m-PET / BOPP films (Clear/Matt) to printed / unprinted Paper / Paper board.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "PET",
+        "m-PET",
+        "BOPP (Clear/Matt)",
+        "Paper / Paper Board"
+      ],
+      "applications": [
+        "Wet Lamination",
+        "Folding Boxes",
+        "Commercial Prints"
+      ],
+      "features": [
+        "High bond strength",
+        "High heat resistance & Excellent Gloss"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 112-01"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Lamination"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "52.5 ± 1.5"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "1200 – 2000 cPs (Brookfield RVT#2 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 112-01 Wet Lamination Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 112-01 (Lamination): High bond strength, High heat resistance & Excellent Gloss. Wet lamination for PET / m-PET / BOPP films (Clear/Matt) to printed / unprinted Paper / Paper board.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11501",
+      "name": "RP 115-01 — Mono Carton Side Gluing Adhesive",
+      "slug": "jivanjor-rp-115-01-mono-cartons",
+      "sku": "PP-JV-RP11501",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Mono Cartons",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "For laminated / aqua coated cartons, Excellent green bond, High bond strength & Low absorption on kraft papers. Side gluing and liner/window attachments by wheel / stereo applicator (also Paper Converting, E-commerce Paper Bags & Courier Bags).",
+      "description": "JIVANJOR RP 115-01 (Mono Cartons). For laminated / aqua coated cartons, Excellent green bond, High bond strength & Low absorption on kraft papers. Application: Side gluing and liner/window attachments by wheel / stereo applicator (also Paper Converting, E-commerce Paper Bags & Courier Bags).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Laminated Board",
+        "Aqua-Coated Cartons",
+        "Kraft Paper"
+      ],
+      "applications": [
+        "Mono Cartons",
+        "Paper Converting",
+        "Bags & Sacks",
+        "Paper Courier Bags"
+      ],
+      "features": [
+        "For laminated / aqua coated cartons",
+        "Excellent green bond",
+        "High bond strength & Low absorption on kraft papers"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 115-01"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Mono Cartons"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "57 ± 2"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "3000 – 4500 cPs (Brookfield RVT#3 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 115-01 Mono Carton Side Gluing Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 115-01 (Mono Cartons): For laminated / aqua coated cartons, Excellent green bond, High bond strength & Low absorption on kraft papers. Side gluing and liner/window attachments by wheel / stereo applicator (also Paper Converting, E-commerce Paper Bags & Courier Bags).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11503",
+      "name": "RP 115-03 — High-Bond Carton & Low-Dyne Adhesive",
+      "slug": "jivanjor-rp-115-03-mono-cartons",
+      "sku": "PP-JV-RP11503",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Mono Cartons",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "For Laminated / Aqua Coated Cartons, High Green Bond, Excellent Bond Strength & Heat Resistance, Excellent results on Low Dyne Surface Films. Side gluing and liner / window attachment by wheel / stereo applicator (also Paper Converting, Bags & Sacks, Courier Bags).",
+      "description": "JIVANJOR RP 115-03 (Mono Cartons). For Laminated / Aqua Coated Cartons, High Green Bond, Excellent Bond Strength & Heat Resistance, Excellent results on Low Dyne Surface Films. Application: Side gluing and liner / window attachment by wheel / stereo applicator (also Paper Converting, Bags & Sacks, Courier Bags).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Laminated Board",
+        "Aqua-Coated Cartons",
+        "Low-Dyne Surface Films"
+      ],
+      "applications": [
+        "Mono Cartons",
+        "Paper Converting",
+        "Bags & Sacks",
+        "Paper Courier Bags"
+      ],
+      "features": [
+        "For Laminated / Aqua Coated Cartons",
+        "High Green Bond",
+        "Excellent Bond Strength & Heat Resistance",
+        "Excellent results on Low Dyne Surface Films"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 115-03"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Mono Cartons"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "57 ± 2"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "3000 – 4500 cPs (Brookfield RVT#3 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 115-03 High-Bond Carton & Low-Dyne Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 115-03 (Mono Cartons): For Laminated / Aqua Coated Cartons, High Green Bond, Excellent Bond Strength & Heat Resistance, Excellent results on Low Dyne Surface Films. Side gluing and liner / window attachment by wheel / stereo applicator (also Paper Converting, Bags & Sacks, Courier Bags).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11502",
+      "name": "RP 115-02 — Nozzle Grade Side & Lock-Bottom Adhesive",
+      "slug": "jivanjor-rp-115-02-mono-cartons",
+      "sku": "PP-JV-RP11502",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Mono Cartons",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "For Laminated / Aqua Cartons, High Bond Strength & High Heat Resistance. Nozzle grade for side gluing, lock bottom, window & line attachment using stereo applicator (also Glued-Lap & E-commerce Paper Bags).",
+      "description": "JIVANJOR RP 115-02 (Mono Cartons). For Laminated / Aqua Cartons, High Bond Strength & High Heat Resistance. Application: Nozzle grade for side gluing, lock bottom, window & line attachment using stereo applicator (also Glued-Lap & E-commerce Paper Bags).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Laminated Board",
+        "Aqua-Coated Cartons"
+      ],
+      "applications": [
+        "Mono Cartons",
+        "Glued-Lap",
+        "Paper Bags for E-Commerce"
+      ],
+      "features": [
+        "For Laminated / Aqua Cartons",
+        "High Bond Strength & High Heat Resistance"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 115-02"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Mono Cartons"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "55 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "700 – 900 cPs (Brookfield RVT#2 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 115-02 Nozzle Grade Side & Lock-Bottom Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 115-02 (Mono Cartons): For Laminated / Aqua Cartons, High Bond Strength & High Heat Resistance. Nozzle grade for side gluing, lock bottom, window & line attachment using stereo applicator (also Glued-Lap & E-commerce Paper Bags).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11505",
+      "name": "RP 115-05 — High-Speed Kraft & Courier Bag Adhesive",
+      "slug": "jivanjor-rp-115-05-mono-cartons",
+      "sku": "PP-JV-RP11505",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Mono Cartons",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Excellent Green Bond, High Bond Strength & High Heat Resistance on Kraft, Fast Bonding for High-Speed machines. Side seaming for paper courier envelopes by nozzle / stereo applicator, water-based tubing & handle gluing (also Glued-Lap & Bags & Sacks).",
+      "description": "JIVANJOR RP 115-05 (Mono Cartons). Excellent Green Bond, High Bond Strength & High Heat Resistance on Kraft, Fast Bonding for High-Speed machines. Application: Side seaming for paper courier envelopes by nozzle / stereo applicator, water-based tubing & handle gluing (also Glued-Lap & Bags & Sacks).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Kraft Paper",
+        "Paper Courier Envelopes"
+      ],
+      "applications": [
+        "Mono Cartons",
+        "Glued-Lap",
+        "Bags & Sacks",
+        "Paper Courier Bags"
+      ],
+      "features": [
+        "Excellent Green Bond",
+        "High Bond Strength & High Heat Resistance on Kraft",
+        "Fast Bonding for High-Speed machines"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 115-05"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Mono Cartons"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "47 ± 2"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "1600 – 2000 cPs (Brookfield RVT#2 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 115-05 High-Speed Kraft & Courier Bag Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 115-05 (Mono Cartons): Excellent Green Bond, High Bond Strength & High Heat Resistance on Kraft, Fast Bonding for High-Speed machines. Side seaming for paper courier envelopes by nozzle / stereo applicator, water-based tubing & handle gluing (also Glued-Lap & Bags & Sacks).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11506",
+      "name": "RP 115-06 — Fine Nozzle Side & Lock-Bottom Adhesive",
+      "slug": "jivanjor-rp-115-06-mono-cartons",
+      "sku": "PP-JV-RP11506",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Mono Cartons",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Lower viscosity for Fine Nozzle Applicators, Excellent Bond for difficult surfaces. Side gluing and lock bottom using fine nozzle applicator.",
+      "description": "JIVANJOR RP 115-06 (Mono Cartons). Lower viscosity for Fine Nozzle Applicators, Excellent Bond for difficult surfaces. Application: Side gluing and lock bottom using fine nozzle applicator.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Difficult / Coated Surfaces",
+        "Carton Board"
+      ],
+      "applications": [
+        "Mono Cartons",
+        "Fine Nozzle Gluing"
+      ],
+      "features": [
+        "Lower viscosity for Fine Nozzle Applicators",
+        "Excellent Bond for difficult surfaces"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 115-06"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Mono Cartons"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "53.5 ± 1.5"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "400 – 600 cPs (Brookfield RVT#2 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 115-06 Fine Nozzle Side & Lock-Bottom Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR RP 115-06 (Mono Cartons): Lower viscosity for Fine Nozzle Applicators, Excellent Bond for difficult surfaces. Side gluing and lock bottom using fine nozzle applicator.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11203",
+      "name": "RP 112-03 — Flute Lamination Adhesive (Premium Grade)",
+      "slug": "jivanjor-rp-112-03-litho-lamination-fluting-",
+      "sku": "PP-JV-RP11203",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Litho Lamination (Fluting)",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "High Green Bond, Excellent Bond Strength. Premium-grade flute lamination, board building & side seaming of paper liner (also Glued-Lap & PP Bags).",
+      "description": "JIVANJOR RP 112-03 (Litho Lamination (Fluting)). High Green Bond, Excellent Bond Strength. Application: Premium-grade flute lamination, board building & side seaming of paper liner (also Glued-Lap & PP Bags).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Corrugated Flute",
+        "Kraft Board",
+        "Paper Liner"
+      ],
+      "applications": [
+        "Litho Lamination (Fluting)",
+        "Glued-Lap",
+        "PP Bags Liner Fixation"
+      ],
+      "features": [
+        "High Green Bond",
+        "Excellent Bond Strength"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 112-03"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Litho Lamination (Fluting)"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "37 ± 3"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "2000 – 4000 cPs (Brookfield RVT#3 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 112-03 Flute Lamination Adhesive (Premium Grade) | Paras Products",
+      "seoDescription": "JIVANJOR RP 112-03 (Litho Lamination (Fluting)): High Green Bond, Excellent Bond Strength. Premium-grade flute lamination, board building & side seaming of paper liner (also Glued-Lap & PP Bags).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-rp11204",
+      "name": "RP 112-04 — Flute Lamination Adhesive (Economical Grade)",
+      "slug": "jivanjor-rp-112-04-litho-lamination-fluting-",
+      "sku": "PP-JV-RP11204",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Litho Lamination (Fluting)",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Economical Grade with High Stiffness, Good Rheological Properties for very high-speed automatic flute lamination. E-fluting, honeycomb making & lamination, kraft-to-kraft, paper core making, flute lamination, and board building.",
+      "description": "JIVANJOR RP 112-04 (Litho Lamination (Fluting)). Economical Grade with High Stiffness, Good Rheological Properties for very high-speed automatic flute lamination. Application: E-fluting, honeycomb making & lamination, kraft-to-kraft, paper core making, flute lamination, and board building.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Kraft Paper",
+        "Corrugated Flutes",
+        "Board-to-Board"
+      ],
+      "applications": [
+        "E-Fluting",
+        "Honeycomb Making",
+        "Paper Core Making",
+        "Board Building"
+      ],
+      "features": [
+        "Economical Grade with High Stiffness",
+        "Good Rheological Properties for very high-speed automatic flute lamination"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "RP 112-04"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Litho Lamination (Fluting)"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "20 ± 2"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "1500 – 2500 cPs (Brookfield RVT#3 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR RP 112-04 Flute Lamination Adhesive (Economical Grade) | Paras Products",
+      "seoDescription": "JIVANJOR RP 112-04 (Litho Lamination (Fluting)): Economical Grade with High Stiffness, Good Rheological Properties for very high-speed automatic flute lamination. E-fluting, honeycomb making & lamination, kraft-to-kraft, paper core making, flute lamination, and board building.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-fp11602",
+      "name": "FP 116-02 — Flexible Packaging Lamination Adhesive",
+      "slug": "jivanjor-fp-116-02-dry-semi-dry-wet-laminations",
+      "sku": "PP-JV-FP11602",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Dry / Semi-Dry / Wet Laminations",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Excellent immediate Green Bond, Excellent Bond Strength, Excellent Heat Resistance. Wet / Semi-Dry / Dry lamination for paper to film (Plain PET, m-PET, Al foil, m-CPP or BOPP).",
+      "description": "JIVANJOR FP 116-02 (Dry / Semi-Dry / Wet Laminations). Excellent immediate Green Bond, Excellent Bond Strength, Excellent Heat Resistance. Application: Wet / Semi-Dry / Dry lamination for paper to film (Plain PET, m-PET, Al foil, m-CPP or BOPP).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Paper",
+        "Plain PET",
+        "m-PET",
+        "Al Foil",
+        "m-CPP",
+        "BOPP"
+      ],
+      "applications": [
+        "Dry Lamination",
+        "Semi-Dry Lamination",
+        "Wet Lamination"
+      ],
+      "features": [
+        "Excellent immediate Green Bond",
+        "Excellent Bond Strength",
+        "Excellent Heat Resistance"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "FP 116-02"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Dry / Semi-Dry / Wet Laminations"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "45 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "14 – 18 sec (Ford Cup B4)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "JIVANJOR FP 116-02 Flexible Packaging Lamination Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR FP 116-02 (Dry / Semi-Dry / Wet Laminations): Excellent immediate Green Bond, Excellent Bond Strength, Excellent Heat Resistance. Wet / Semi-Dry / Dry lamination for paper to film (Plain PET, m-PET, Al foil, m-CPP or BOPP).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-fp11604",
+      "name": "FP 116-04 — Paper-to-Film & Sandwich Lamination Adhesive",
+      "slug": "jivanjor-fp-116-04-dry-semi-dry-wet-laminations",
+      "sku": "PP-JV-FP11604",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Dry / Semi-Dry / Wet Laminations",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "High Green Bond, High Bond Strength & High Heat Resistance. Wet / Semi-Dry lamination for paper to film and paper sandwich lamination between films (Plain PET, m-PET, Al foil, m-CPP or BOPP).",
+      "description": "JIVANJOR FP 116-04 (Dry / Semi-Dry / Wet Laminations). High Green Bond, High Bond Strength & High Heat Resistance. Application: Wet / Semi-Dry lamination for paper to film and paper sandwich lamination between films (Plain PET, m-PET, Al foil, m-CPP or BOPP).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Paper",
+        "Plain PET",
+        "m-PET",
+        "Al Foil",
+        "m-CPP",
+        "BOPP"
+      ],
+      "applications": [
+        "Wet / Semi-Dry Lamination",
+        "Paper Sandwich Lamination"
+      ],
+      "features": [
+        "High Green Bond",
+        "High Bond Strength & High Heat Resistance"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "FP 116-04"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Dry / Semi-Dry / Wet Laminations"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "44 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "15 – 20 sec (Ford Cup B4)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR FP 116-04 Paper-to-Film & Sandwich Lamination Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR FP 116-04 (Dry / Semi-Dry / Wet Laminations): High Green Bond, High Bond Strength & High Heat Resistance. Wet / Semi-Dry lamination for paper to film and paper sandwich lamination between films (Plain PET, m-PET, Al foil, m-CPP or BOPP).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-fp11605",
+      "name": "FP 116-05 — Non-Curly PET-to-Paper Lamination Adhesive",
+      "slug": "jivanjor-fp-116-05-dry-semi-dry-wet-laminations",
+      "sku": "PP-JV-FP11605",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Dry / Semi-Dry / Wet Laminations",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Non-Curly Laminate properties along with Excellent Green Bond. Wet / Semi-Dry lamination for printed / plain PET to paper.",
+      "description": "JIVANJOR FP 116-05 (Dry / Semi-Dry / Wet Laminations). Non-Curly Laminate properties along with Excellent Green Bond. Application: Wet / Semi-Dry lamination for printed / plain PET to paper.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Printed / Plain PET",
+        "Paper"
+      ],
+      "applications": [
+        "Wet Lamination",
+        "Semi-Dry Lamination",
+        "Non-Curly Laminates"
+      ],
+      "features": [
+        "Non-Curly Laminate properties along with Excellent Green Bond"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "FP 116-05"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Dry / Semi-Dry / Wet Laminations"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "45 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "14 – 18 sec (Ford Cup B4)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR FP 116-05 Non-Curly PET-to-Paper Lamination Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR FP 116-05 (Dry / Semi-Dry / Wet Laminations): Non-Curly Laminate properties along with Excellent Green Bond. Wet / Semi-Dry lamination for printed / plain PET to paper.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-fp11801",
+      "name": "FP 118-01 — Wet Lamination Paper-to-Film Adhesive",
+      "slug": "jivanjor-fp-118-01-dry-semi-dry-wet-laminations",
+      "sku": "PP-JV-FP11801",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Dry / Semi-Dry / Wet Laminations",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Excellent Wet Tack and High Bond Strength. Wet lamination for paper to film (Plain PET, m-PET, Al foil, m-CPP).",
+      "description": "JIVANJOR FP 118-01 (Dry / Semi-Dry / Wet Laminations). Excellent Wet Tack and High Bond Strength. Application: Wet lamination for paper to film (Plain PET, m-PET, Al foil, m-CPP).",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Paper",
+        "Plain PET",
+        "m-PET",
+        "Al Foil",
+        "m-CPP"
+      ],
+      "applications": [
+        "Wet Lamination",
+        "Flexible Packaging"
+      ],
+      "features": [
+        "Excellent Wet Tack and High Bond Strength"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "FP 118-01"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Dry / Semi-Dry / Wet Laminations"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "42 ± 1"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "16 – 20 sec (Ford Cup B4)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR FP 118-01 Wet Lamination Paper-to-Film Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR FP 118-01 (Dry / Semi-Dry / Wet Laminations): Excellent Wet Tack and High Bond Strength. Wet lamination for paper to film (Plain PET, m-PET, Al foil, m-CPP).",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-fp11802",
+      "name": "FP 118-02 — Wet Lamination Paper-to-Al Foil Adhesive",
+      "slug": "jivanjor-fp-118-02-dry-semi-dry-wet-laminations",
+      "sku": "PP-JV-FP11802",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Dry / Semi-Dry / Wet Laminations",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Excellent Wet Tack and Excellent Bond Strength. Wet lamination for paper to aluminium foil.",
+      "description": "JIVANJOR FP 118-02 (Dry / Semi-Dry / Wet Laminations). Excellent Wet Tack and Excellent Bond Strength. Application: Wet lamination for paper to aluminium foil.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Paper",
+        "Aluminium Foil"
+      ],
+      "applications": [
+        "Wet Lamination",
+        "Paper to Al Foil"
+      ],
+      "features": [
+        "Excellent Wet Tack and Excellent Bond Strength"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "FP 118-02"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Dry / Semi-Dry / Wet Laminations"
+        },
+        {
+          "label": "%Solid @ 120°C / 2 hrs",
+          "value": "55 ± 2"
+        },
+        {
+          "label": "Viscosity @ 30°C",
+          "value": "2500 – 4500 cPs (Brookfield RVT#3 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR FP 118-02 Wet Lamination Paper-to-Al Foil Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR FP 118-02 (Dry / Semi-Dry / Wet Laminations): Excellent Wet Tack and Excellent Bond Strength. Wet lamination for paper to aluminium foil.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-jv-fph11701",
+      "name": "FPH 117-01 — Hardener for WB Adhesive",
+      "slug": "jivanjor-fph-117-01-hardener",
+      "sku": "PP-JV-FPH11701",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Hardener",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Solvent-free, water-dispersible poly-isocyanate based on HDI, improves heat resistance of laminate. Solvent-free, water-dispersible crosslinking agent for two-component waterborne flexible packaging adhesives.",
+      "description": "JIVANJOR FPH 117-01 (Hardener). Solvent-free, water-dispersible poly-isocyanate based on HDI, improves heat resistance of laminate. Application: Solvent-free, water-dispersible crosslinking agent for two-component waterborne flexible packaging adhesives.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "50 kg Drum",
+        "200 kg Drum"
+      ],
+      "substrates": [
+        "Compatible 2K Waterborne Base Adhesives"
+      ],
+      "applications": [
+        "2K Waterborne Adhesive Crosslinking",
+        "Flexible Packaging Lamination"
+      ],
+      "features": [
+        "Solvent-free",
+        "water-dispersible poly-isocyanate based on HDI",
+        "improves heat resistance of laminate"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "FPH 117-01"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Hardener"
+        },
+        {
+          "label": "%NCO Content",
+          "value": "16.8 – 17.8"
+        },
+        {
+          "label": "Viscosity @ 25°C",
+          "value": "1600 – 3000 cPs (Brookfield RVT#3 @ 20 rpm)"
+        },
+        {
+          "label": "Standard Pack Sizes",
+          "value": "50 kg & 200 kg drums"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "JIVANJOR FPH 117-01 Hardener for WB Adhesive | Paras Products",
+      "seoDescription": "JIVANJOR FPH 117-01 (Hardener): Solvent-free, water-dispersible poly-isocyanate based on HDI, improves heat resistance of laminate. Solvent-free, water-dispersible crosslinking agent for two-component waterborne flexible packaging adhesives.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-cl-quiklock-ch",
+      "name": "QUIKLOCK CH Grades — Perfect Book Binding",
+      "slug": "chemline-quiklock-ch-perfect-book-binding",
+      "sku": "PP-CL-QLCH",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Book Binding & Jelly Glues",
+      "brandSlug": "chemline",
+      "shortDescription": "Hotmelt bookbinding adhesive grades for high-speed perfect binding machines on coated and art papers.",
+      "description": "QUIKLOCK CH Grades from Chemline are suited for all kinds of high-speed Perfect Book Binding machines including Muller Martini, Kolbus, Welbound, and Wholenberg. Delivers strong performance on Coated Paper / Art Paper and other paper-to-paper bonding applications.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Coated Paper",
+        "Art Paper",
+        "Paper-to-Paper"
+      ],
+      "applications": [
+        "Perfect Book Binding",
+        "High-Speed Binders (Muller Martini, Kolbus, Welbound, Wholenberg)",
+        "Paper-to-Paper Bonding"
+      ],
+      "features": [
+        "Free flowing melt characteristics with good machinability and spreading",
+        "Flexible, higher coverage, and strong bonding",
+        "Low odor and fumes during usage",
+        "Spine maintains flexibility across extreme hot or cold environments"
+      ],
+      "specs": [
+        {
+          "label": "Series",
+          "value": "QUIKLOCK CH Grades"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Book Binding & Jelly Glues"
+        },
+        {
+          "label": "Compatible Machines",
+          "value": "Muller Martini, Kolbus, Welbound, Wholenberg"
+        },
+        {
+          "label": "Key Substrates",
+          "value": "Coated Paper / Art Paper"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Chemline QUIKLOCK CH Grades Perfect Book Binding Adhesive | Paras Products",
+      "seoDescription": "Chemline QUIKLOCK CH hotmelt grades for Muller Martini, Kolbus, Welbound, and Wholenberg perfect book binding lines.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-cl-quiklock-gc3560",
+      "name": "QUIKLOCK GC 3560 F(12) W — Jelly Glue",
+      "slug": "chemline-quiklock-gc-3560-jelly-glue",
+      "sku": "PP-CL-GC3560",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Book Binding & Jelly Glues",
+      "brandSlug": "chemline",
+      "shortDescription": "Odor-free, light-color, high-tack jelly glue for hard cover book case making and rigid box making.",
+      "description": "QUIKLOCK GC 3560 F(12) W from Chemline is suitable for hard cover book case making and rigid box making on semiautomatic and manual machines including Emichi, Kolbus, Horrouf, Memory (hard case making) and Eureka, Yoko Bobost, Zhongke, Megabound, Unison, and Unistar (box making).",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Rigid Board",
+        "Book Case Cover Stock",
+        "Specialty Papers"
+      ],
+      "applications": [
+        "Hard Cover Book Case Making",
+        "Rigid Box Making"
+      ],
+      "features": [
+        "Odor-free, light color & high tack product",
+        "Free flowing melt characteristics & good spreading",
+        "Performs well under ambient conditions of humidity and temperature",
+        "Superior bond formation, medium open time & fast drying"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "QUIKLOCK GC 3560 F(12) W"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Book Binding & Jelly Glues"
+        },
+        {
+          "label": "Hard Case Machines",
+          "value": "Emichi, Kolbus, Horrouf, Memory"
+        },
+        {
+          "label": "Box Making Machines",
+          "value": "Eureka, Yoko Bobost, Zhongke, Megabound, Unison, Unistar"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline QUIKLOCK GC 3560 F(12) W Jelly Glue | Paras Products",
+      "seoDescription": "Odor-free, high-tack Chemline QUIKLOCK GC 3560 F(12) W jelly glue for hard cover book cases and rigid box making.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-cl-chemicryl-dl",
+      "name": "CHEMICRYL DL Series — Dry Lamination Adhesive",
+      "slug": "chemline-chemicryl-dl-dry-lamination-adhesive",
+      "sku": "PP-CL-CDL",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Lamination",
+      "brandSlug": "chemline",
+      "shortDescription": "Odorless acrylic copolymer dry lamination adhesive for BOPP, PET, PVC, and Met films up to 60–80 m/min.",
+      "description": "CHEMICRYL DL Series from Chemline is an acrylic copolymer-based dry lamination adhesive for laminating Clear BOPP & PET, PVC, Met PET, Met BOPP, and Matt BOPP films to printed paper / duplex board on automatic dry lamination machines (Bilhoffer, Paper Plast, Wenchuan, Yii Lee) up to 60–80 m/min.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Clear BOPP & PET",
+        "PVC",
+        "Met PET & Met BOPP",
+        "Matt BOPP",
+        "Printed Paper / Duplex Board"
+      ],
+      "applications": [
+        "Automatic Dry Lamination",
+        "Carton Manufacturing",
+        "Book Binding"
+      ],
+      "features": [
+        "Suitable for dark prints & matt films with no tarnishing of gold prints",
+        "Better performance for creasing, embossing & guttering; printed shades unaffected",
+        "Odorless, water clean-up & high degree of non-foaming",
+        "No wrinkles on ageing up to 80°C for 2 hrs with PET film; online slitting capable"
+      ],
+      "specs": [
+        {
+          "label": "Series",
+          "value": "CHEMICRYL DL Series"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Lamination"
+        },
+        {
+          "label": "Chemistry",
+          "value": "Acrylic Copolymer (Water-based)"
+        },
+        {
+          "label": "Line Speed",
+          "value": "Up to 60 – 80 m/min"
+        },
+        {
+          "label": "Compatible Machines",
+          "value": "Bilhoffer, Paper Plast, Wenchuan, Yii Lee"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline CHEMICRYL DL Dry Lamination Adhesive | Paras Products",
+      "seoDescription": "Odorless acrylic copolymer CHEMICRYL DL Series dry lamination adhesive for automatic laminators up to 60–80 m/min.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-cl-quikbarrier",
+      "name": "QUIKBARRIER™ WPC4502HS / WPC4502NS",
+      "slug": "chemline-quikbarrier-wpc4502hs-wpc4502ns",
+      "sku": "PP-CL-WPC4502",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Food Barrier Coatings",
+      "brandSlug": "chemline",
+      "shortDescription": "PFAS-free, plastic-free, compostable & repulpable water-based barrier coatings for sustainable food packaging.",
+      "description": "Chemline QUIKBARRIER™ WPC4502HS (heat sealable) and WPC4502NS (non-sealable) are CIPET-certified water-based barrier coatings providing protection against moisture, oil, grease, and heat for paper cups, kraft & white paper pouches, pizza boxes, food wrapping papers, and paper straws.",
+      "image": "/images/cat-liquid-inks.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Food-Grade Paper & Kraft Board",
+        "Cup Stock",
+        "Wrapping Paper"
+      ],
+      "applications": [
+        "Paper Cups (WPC4502HS)",
+        "Kraft & White Paper Pouches (WPC4502HS)",
+        "Paper Straws (WPC4502HS)",
+        "Pizza Boxes & Food Wrapping (WPC4502NS)"
+      ],
+      "features": [
+        "Heat sealable (WPC4502HS) & non-sealable (WPC4502NS) variants",
+        "PFAS-free, plastic-free, compostable, and repulpable (CIPET certified)",
+        "Excellent moisture, oil, grease, and heat barrier",
+        "Solvent-free and food contact safe"
+      ],
+      "specs": [
+        {
+          "label": "Grades",
+          "value": "WPC4502HS (Heat Sealable) / WPC4502NS (Non-Sealable)"
+        },
+        {
+          "label": "Sub-category",
+          "value": "Food Barrier Coatings"
+        },
+        {
+          "label": "Certification",
+          "value": "PFAS-free, Plastic-free, Compostable, Repulpable (CIPET)"
+        },
+        {
+          "label": "Safety",
+          "value": "Solvent-free, Food Contact Safe"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Chemline QUIKBARRIER WPC4502HS / WPC4502NS Barrier Coatings | Paras Products",
+      "seoDescription": "PFAS-free, CIPET-certified compostable water-based food packaging barrier coatings for paper cups, pouches, pizza boxes, and straws.",
+      "updatedAt": "2026-12-30T15:55:58.004Z"
+    },
+    {
+      "id": "prod-cl-tape-masking",
+      "name": "Masking Tape (QUIKTACK®)",
+      "slug": "chemline-quiktack-masking-tape",
+      "sku": "PP-CL-TP01",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Industrial Tapes",
+      "brandSlug": "chemline",
+      "shortDescription": "Multi-purpose pressure-sensitive crepe paper masking tape resistant to solvents and paints with clean removal.",
+      "description": "QUIKTACK® Masking Tape from Chemline is a high-performance multi-purpose paper tape with pressure-sensitive adhesive designed for painting, surface protection, hardware, wood, and general industrial masking. Resistant to strong solvents and paints, easily tearable, and removes cleanly without tearing.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "Custom cutting sizes & log rolls on request"
+      ],
+      "substrates": [
+        "Plastic",
+        "Metal",
+        "Wood",
+        "Painted Surfaces"
+      ],
+      "applications": [
+        "Painting & Masking",
+        "Surface Protection",
+        "Hardware & Wood"
+      ],
+      "features": [
+        "No edge lifting and good holding power",
+        "Resistant to strong solvents and paints",
+        "Easily tearable and will not tear while removing",
+        "All cutting sizes and log rolls available as per requirement"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Industrial Tapes"
+        },
+        {
+          "label": "Brand Series",
+          "value": "QUIKTACK®"
+        },
+        {
+          "label": "Adhesive",
+          "value": "Pressure-Sensitive Adhesive"
+        },
+        {
+          "label": "Formats",
+          "value": "All cutting sizes & log rolls"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline QUIKTACK Masking Tape | Paras Products",
+      "seoDescription": "Solvent-resistant QUIKTACK multi-purpose masking tape with no edge lifting and clean removal.",
+      "updatedAt": "2026-12-30T16:04:42.873Z"
+    },
+    {
+      "id": "prod-cl-tape-bopp",
+      "name": "BOPP Tape (QUIKTACK®)",
+      "slug": "chemline-quiktack-bopp-tape",
+      "sku": "PP-CL-TP02",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Industrial Tapes",
+      "brandSlug": "chemline",
+      "shortDescription": "High-tack BOPP carton sealing tape in brown and transparent variants for pilfer-proof packaging in all weather.",
+      "description": "QUIKTACK® BOPP (Bi-Axially Oriented Polypropylene) tapes from Chemline feature in-house developed high-tack adhesive for secure, pilfer-proof packaging, bundling, and general industrial use across all weather conditions.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "Custom cutting sizes & log rolls on request"
+      ],
+      "substrates": [
+        "Corrugated Cartons",
+        "Shipping Boxes",
+        "Packaging Films"
+      ],
+      "applications": [
+        "Carton Sealing",
+        "Bundling",
+        "General Industrial Packaging"
+      ],
+      "features": [
+        "High-tack adhesive for secure, pilfer-proof packaging",
+        "Excellent tack and clarity",
+        "Weather resistant — performs in all conditions",
+        "Available in brown and transparent variants"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Industrial Tapes"
+        },
+        {
+          "label": "Brand Series",
+          "value": "QUIKTACK®"
+        },
+        {
+          "label": "Variants",
+          "value": "Brown & Transparent"
+        },
+        {
+          "label": "Formats",
+          "value": "All cutting sizes & log rolls"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Chemline QUIKTACK BOPP Carton Sealing Tape | Paras Products",
+      "seoDescription": "High-tack brown and transparent QUIKTACK BOPP tapes for pilfer-proof carton sealing and bundling.",
+      "updatedAt": "2026-12-30T16:04:42.873Z"
+    },
+    {
+      "id": "prod-cl-tape-ds-tissue",
+      "name": "Double Sided Tissue Tape",
+      "slug": "chemline-double-sided-tissue-tape",
+      "sku": "PP-CL-TP03",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Industrial Tapes",
+      "brandSlug": "chemline",
+      "shortDescription": "High-tack non-woven double-sided tissue tape for bonding paper, foams, felts, plastics, foils, and textiles.",
+      "description": "Chemline Double Sided Tissue Tape is made from non-woven tissue coated with solvent-based, hotmelt synthetic, or acrylic rubber adhesive laminated with release paper. Versatile across household, automotive, commercial, and industrial mounting, splicing, and laminating.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Paper",
+        "Foams",
+        "Felts",
+        "Plastics",
+        "Foils",
+        "Textiles"
+      ],
+      "applications": [
+        "Lightweight Mounting",
+        "Splicing",
+        "Laminating & Fixing"
+      ],
+      "features": [
+        "High tack on both sides for superior bonding",
+        "Suitable for paper, foams, felts, plastics, foils & textiles",
+        "Cushioning and gap-filling properties",
+        "Strong bonding even on uneven surfaces"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Industrial Tapes"
+        },
+        {
+          "label": "Backing",
+          "value": "Non-woven tissue with release paper"
+        },
+        {
+          "label": "Adhesive Options",
+          "value": "Solvent-based / Hotmelt synthetic / Acrylic rubber"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline Double Sided Tissue Tape | Paras Products",
+      "seoDescription": "High-tack double sided tissue tape for mounting, splicing, and bonding paper, foams, plastics, and textiles.",
+      "updatedAt": "2026-12-30T16:04:42.873Z"
+    },
+    {
+      "id": "prod-cl-tape-heat-seal",
+      "name": "Heat Seal Corner Tape",
+      "slug": "chemline-heat-seal-corner-tape",
+      "sku": "PP-CL-TP04",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Industrial Tapes",
+      "brandSlug": "chemline",
+      "shortDescription": "Heat-activated paper- and polyester-based corner tape for rigid boxes, cell phone boxes, food & sweet boxes.",
+      "description": "Chemline Heat Seal Corner Tape forms a strong heat-activated bond for rigid box making, direct mail, bank notes, cell phone boxes, food boxes, and sweet boxes. Available in both paper-based and polyester-based variants.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Rigid Carton Board",
+        "Kraft Board",
+        "Specialty Box Wrap"
+      ],
+      "applications": [
+        "Cell Phone & Rigid Boxes",
+        "Food & Sweet Boxes",
+        "Direct Mail & Bank Notes"
+      ],
+      "features": [
+        "Heat-activated strong bonding seal",
+        "Available in 2 types: Paper-based and Polyester-based",
+        "Purpose-built for automatic rigid box corner taping"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Industrial Tapes"
+        },
+        {
+          "label": "Activation",
+          "value": "Heat Activated"
+        },
+        {
+          "label": "Types",
+          "value": "Paper-based & Polyester-based"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline Heat Seal Corner Tape (Paper & PET) | Paras Products",
+      "seoDescription": "Paper-based and polyester-based heat seal corner tape for rigid, mobile, food, and sweet box making.",
+      "updatedAt": "2026-12-30T16:04:42.873Z"
+    },
+    {
+      "id": "prod-cl-tape-paper-sa",
+      "name": "Paper Tape (Self Adhesive)",
+      "slug": "chemline-paper-tape-self-adhesive",
+      "sku": "PP-CL-TP05",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Industrial Tapes",
+      "brandSlug": "chemline",
+      "shortDescription": "Recyclable HMPSA self-adhesive paper tape in plain and printed variants for eco-friendly box sealing.",
+      "description": "Chemline Self-Adhesive Paper Tape (HMPSA-based) applies quickly and neatly from a dispenser directly to boxes and packages. Eco-friendly and recyclable substitute for filmic tapes, offered in plain and printed paper variants across multiple widths.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "Multiple widths on request"
+      ],
+      "substrates": [
+        "Cardboard Boxes",
+        "Corrugated Cartons",
+        "Shipping Parcels"
+      ],
+      "applications": [
+        "Shipping & Transit Sealing",
+        "Eco-Friendly Box Packaging"
+      ],
+      "features": [
+        "HMPSA-based quick dispenser application",
+        "Eco-friendly and recyclable substitute for filmic tapes",
+        "Available in plain and printed variants"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Industrial Tapes"
+        },
+        {
+          "label": "Adhesive",
+          "value": "HMPSA (Self-Adhesive)"
+        },
+        {
+          "label": "Variants",
+          "value": "Plain & Printed Paper Tape"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline Self-Adhesive Paper Tape | Paras Products",
+      "seoDescription": "Recyclable HMPSA self-adhesive paper tape in plain and printed variants for carton sealing and shipping.",
+      "updatedAt": "2026-12-30T16:04:42.873Z"
+    },
+    {
+      "id": "prod-cl-tape-paper-remoist",
+      "name": "Paper Tape (Remoistenable / Water Activated)",
+      "slug": "chemline-paper-tape-remoistenable",
+      "sku": "PP-CL-TP06",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Industrial Tapes",
+      "brandSlug": "chemline",
+      "shortDescription": "Bio-degradable, tamper-evident water-activated gummed kraft paper tape for corrugated boxes and core veneer.",
+      "description": "Chemline Remoistenable (Water-Activated) Paper Tape features a paper backing with a gummed high-tack water-activated modified polymer adhesive. Forms a tamper-evident seal that shreds if pulled before delivery, ideal for corrugated boxes, recycled boxes, and core veneer.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Corrugated Boxes",
+        "Recycled Cartons",
+        "Core Veneer / Wood"
+      ],
+      "applications": [
+        "Tamper-Evident Carton Sealing",
+        "Recycled Boxes",
+        "Core Veneer"
+      ],
+      "features": [
+        "Environment-friendly, bio-degradable & recyclable",
+        "Forms a secure tamper-evident seal that shreds if opened",
+        "Moistened adhesive bonds strongly to porous surfaces & wood",
+        "Easy to open cleanly without cutting tools"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Industrial Tapes"
+        },
+        {
+          "label": "Adhesive",
+          "value": "Water-Activated Gummed Modified Polymer"
+        },
+        {
+          "label": "Eco Profile",
+          "value": "Bio-degradable & Recyclable"
+        },
+        {
+          "label": "Security",
+          "value": "Tamper-evident seal"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline Remoistenable Water-Activated Paper Tape | Paras Products",
+      "seoDescription": "Tamper-evident, bio-degradable water-activated paper tape for corrugated cartons, recycled boxes, and core veneer.",
+      "updatedAt": "2026-12-30T16:04:42.873Z"
+    },
+    {
+      "id": "prod-cl-tape-kraft-sa",
+      "name": "Kraft Paper Tape Self Adhesive",
+      "slug": "chemline-kraft-paper-tape-self-adhesive",
+      "sku": "PP-CL-TP07",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Industrial Tapes",
+      "brandSlug": "chemline",
+      "shortDescription": "Eco-friendly self-adhesive kraft paper tape for strong, recyclable carton sealing in transit and shipping.",
+      "description": "Chemline Kraft Paper Tape (Self-Adhesive HMPSA-based) combines high-grade kraft paper with strong self-adhesive performance for sealing cartons and packages across shipping, transit, and sustainable packaging workflows. Recyclable substitute to plastic/filmic tapes.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "Multiple widths on request"
+      ],
+      "substrates": [
+        "Kraft Cartons",
+        "Corrugated Boxes",
+        "E-Commerce Parcels"
+      ],
+      "applications": [
+        "Shipping & Transit Boxes",
+        "Sustainable Carton Sealing"
+      ],
+      "features": [
+        "Made from high-grade kraft paper & HMPSA adhesive",
+        "Recyclable, eco-friendly alternative to filmic tapes",
+        "Available in plain and printed options"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Industrial Tapes"
+        },
+        {
+          "label": "Backing",
+          "value": "Kraft Paper"
+        },
+        {
+          "label": "Adhesive",
+          "value": "HMPSA (Self-Adhesive)"
+        },
+        {
+          "label": "Variants",
+          "value": "Plain & Printed"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Chemline Kraft Paper Tape Self Adhesive | Paras Products",
+      "seoDescription": "Eco-friendly self-adhesive kraft paper tape for recyclable carton sealing and e-commerce shipping.",
+      "updatedAt": "2026-12-30T16:04:42.873Z"
+    },
+    {
+      "id": "prod-dsw-round",
+      "name": "Deuco Round Stitching Wire",
+      "slug": "deuco-round-stitching-wire",
+      "sku": "PP-DSW-RND",
+      "categorySlug": "stitching-wire",
+      "subCategory": "Round Wire",
+      "brandSlug": "deuco-stitch-wire",
+      "shortDescription": "Electro-galvanized & hot-dip round stitching wire (18–28 ISWG / 1.22–0.37 mm) for high-speed bookbinding and printing.",
+      "description": "Deuco Round Stitching Wire (European Standard, Indian Stitching Wire) engineered for high-speed printing and bookbinding machines with optimized surface lubrication and strong adhesive ZN / SN coating. Available from 18 ISWG (1.22 mm) to 28 ISWG (0.37 mm) on plastic spools (2–90 kg) and coils (2–50 kg).",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "2 kg",
+        "3 kg",
+        "4 kg",
+        "5 kg",
+        "10 kg",
+        "15 kg",
+        "40 kg",
+        "90 kg"
+      ],
+      "substrates": [
+        "Books & Notebooks",
+        "Magazines & Catalogues",
+        "Pamphlets"
+      ],
+      "applications": [
+        "Saddle Stitching",
+        "High-Speed Bookbinding",
+        "Commercial Print Finishing"
+      ],
+      "features": [
+        "Optimized surface lubrication for jam-free high-speed stitching",
+        "Strong adhesive ZN / SN galvanized coating",
+        "Tight dimensional tolerances (-0.02 / +0.01 mm to -0.02 / +0.00 mm)",
+        "Available in plastic spools (2–90 kg) and coils (2–50 kg)"
+      ],
+      "specs": [
+        {
+          "label": "Wire Type",
+          "value": "Round Stitching Wire (Electro-Galvanized / Hot-Dip)"
+        },
+        {
+          "label": "18–21 ISWG",
+          "value": "1.22 mm | 1.05 mm | 0.91 mm | 0.81 mm"
+        },
+        {
+          "label": "22–25 ISWG",
+          "value": "0.71 mm | 0.61 mm | 0.56 mm | 0.50 mm"
+        },
+        {
+          "label": "26 & 28 ISWG",
+          "value": "0.46 mm | 0.37 mm"
+        },
+        {
+          "label": "Spool Capacities",
+          "value": "2, 3, 4, 5, 10, 15, 40 & 90 kg"
+        },
+        {
+          "label": "Coil Capacities",
+          "value": "2, 5, 15, 20, 25, 40 & 50 kg"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Deuco Round Stitching Wire (18–28 ISWG) | Paras Products",
+      "seoDescription": "Galvanized Deuco round stitching wire from 18 ISWG (1.22 mm) to 28 ISWG (0.37 mm) on 2–90 kg spools.",
+      "updatedAt": "2026-12-30T16:09:24.009Z"
+    },
+    {
+      "id": "prod-dsw-broad-flat",
+      "name": "Deuco Broad Flat Stitching Wire",
+      "slug": "deuco-broad-flat-stitching-wire",
+      "sku": "PP-DSW-BF",
+      "categorySlug": "stitching-wire",
+      "subCategory": "Flat Wire",
+      "brandSlug": "deuco-stitch-wire",
+      "shortDescription": "Evenly spooled broad flat stitching wire (1.42×0.50 mm to 2.50×0.71 mm) for corrugated cartons and packaging boxes.",
+      "description": "Deuco Broad Flat Stitching Wire evenly spooled with controlled cast and helix to prevent overlapping, kinks, or waves. Widely used for corrugated cardboard and heavy-duty packaging box stitching.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "2 kg",
+        "3 kg",
+        "4 kg",
+        "5 kg",
+        "10 kg",
+        "15 kg",
+        "40 kg",
+        "90 kg"
+      ],
+      "substrates": [
+        "Corrugated Cartons",
+        "Heavy-Duty Shipping Boxes",
+        "Packaging Board"
+      ],
+      "applications": [
+        "Carton Box Stitching",
+        "Industrial Packaging Finishing"
+      ],
+      "features": [
+        "Controlled cast and helix prevents overlapping, kinks, or waves",
+        "Evenly spooled for smooth high-speed feeding",
+        "Multiple standard broad flat ISWG sizes"
+      ],
+      "specs": [
+        {
+          "label": "Wire Type",
+          "value": "Broad Flat Stitching Wire"
+        },
+        {
+          "label": "12 × 12 ISWG",
+          "value": "2.50 × 0.71 mm"
+        },
+        {
+          "label": "12 × 25 ISWG",
+          "value": "2.50 × 0.50 mm"
+        },
+        {
+          "label": "13 × 25 ISWG",
+          "value": "2.36 × 0.50 mm"
+        },
+        {
+          "label": "14 × 25 ISWG",
+          "value": "2.03 × 0.50 mm"
+        },
+        {
+          "label": "17 × 25 ISWG",
+          "value": "1.42 × 0.50 mm"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Deuco Broad Flat Stitching Wire | Paras Products",
+      "seoDescription": "Deuco broad flat stitching wire (2.50×0.71 mm to 1.42×0.50 mm) for corrugated carton and packaging box stitching.",
+      "updatedAt": "2026-12-30T16:09:24.009Z"
+    },
+    {
+      "id": "prod-dsw-narrow-flat",
+      "name": "Deuco Narrow Flat Stitching Wire",
+      "slug": "deuco-narrow-flat-stitching-wire",
+      "sku": "PP-DSW-NF",
+      "categorySlug": "stitching-wire",
+      "subCategory": "Flat Wire",
+      "brandSlug": "deuco-stitch-wire",
+      "shortDescription": "Precision narrow flat stitching wire (1.25×1.05 mm down to 0.75×0.45 mm, Styles VIII/18 to II/24).",
+      "description": "Deuco Narrow Flat Stitching Wire engineered for smooth, kink-free feeding on high-speed bookbinding, magazine, and light carton stitching machines. Available from Style VIII/18 (1.25 × 1.05 mm) down to Style II/24 (0.75 × 0.45 mm).",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per kg",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "2 kg",
+        "3 kg",
+        "4 kg",
+        "5 kg",
+        "10 kg",
+        "15 kg",
+        "40 kg",
+        "90 kg"
+      ],
+      "substrates": [
+        "Books & Brochures",
+        "Catalogues",
+        "Light Folding Cartons"
+      ],
+      "applications": [
+        "High-Speed Saddle Stitching",
+        "Bookbinding",
+        "Print Finishing"
+      ],
+      "features": [
+        "Controlled cast and helix to prevent overlapping, kinks, or waves",
+        "Available from Style VIII/18 down to Style II/24",
+        "Uniform galvanized surface coating"
+      ],
+      "specs": [
+        {
+          "label": "Wire Type",
+          "value": "Narrow Flat Stitching Wire"
+        },
+        {
+          "label": "Size Range",
+          "value": "1.25 × 1.05 mm (VIII/18) down to 0.75 × 0.45 mm (II/24)"
+        },
+        {
+          "label": "Spool Capacities",
+          "value": "2, 3, 4, 5, 10, 15, 40 & 90 kg"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "Deuco Narrow Flat Stitching Wire (VIII/18 to II/24) | Paras Products",
+      "seoDescription": "Deuco narrow flat stitching wire from 1.25×1.05 mm down to 0.75×0.45 mm for saddle stitching and bookbinding.",
+      "updatedAt": "2026-12-30T16:09:24.009Z"
+    },
+    {
+      "id": "prod-dsw-spool-dimensions",
+      "name": "Deuco Stitching Wire Spools (2–90 kg)",
+      "slug": "deuco-stitching-wire-spool-dimensions",
+      "sku": "PP-DSW-SPL",
+      "categorySlug": "stitching-wire",
+      "subCategory": "Spools & Reels",
+      "brandSlug": "deuco-stitch-wire",
+      "shortDescription": "Complete European Standard Deuco plastic spool dimension chart from 2 kg to 90 kg (Flange, Barrel, Traverse, Over All & Bore).",
+      "description": "Official Deuco Stitching Wire plastic spool dimension specification chart (European Standard, Indian Stitching Wire — Catalog 15, p. 9). Covers every standard winding capacity from 2 kg through 90 kg for seamless press and stitcher head compatibility.",
+      "image": "/images/cat-pressroom.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per spool",
+      "showMrp": false,
+      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "2 kg",
+        "3 kg",
+        "4 kg",
+        "5 kg",
+        "10 kg",
+        "15 kg",
+        "40 kg",
+        "90 kg"
+      ],
+      "substrates": [
+        "Compatible with European & Indian Stitching Machines"
+      ],
+      "applications": [
+        "Spool Matching & Replacement",
+        "Bulk Stitching Wire Orders"
+      ],
+      "features": [
+        "Complete 2 kg to 90 kg spool capacity range",
+        "European Standard & Indian Stitching Wire dimensions",
+        "Precision Flange, Barrel, Traverse, Overall Width & Bore specifications"
+      ],
+      "specs": [
+        {
+          "label": "2 kg Spool",
+          "value": "Flange: 138 | Barrel: 53 | Traverse: 44 | Over All: 50 | Bore: 18.5 mm"
+        },
+        {
+          "label": "3 kg Spool",
+          "value": "Flange: 138 | Barrel: 53 | Traverse: 48 | Over All: 57 | Bore: 18.5 mm"
+        },
+        {
+          "label": "4 kg Spool",
+          "value": "Flange: 154 | Barrel: 67 | Traverse: 56 | Over All: 63 | Bore: 18.5 mm"
+        },
+        {
+          "label": "5 kg Spool",
+          "value": "Flange: 171 | Barrel: 72 | Traverse: 53 | Over All: 61.5 | Bore: 68 mm"
+        },
+        {
+          "label": "10 kg Spool",
+          "value": "Flange: 225 | Barrel: 72 | Traverse: 53 | Over All: 61.5 | Bore: 52 mm"
+        },
+        {
+          "label": "15 kg Spool",
+          "value": "Flange: 300 | Barrel: 205 | Traverse: 103 | Over All: 89.8 | Bore: 52 mm"
+        },
+        {
+          "label": "40 kg Spool",
+          "value": "Flange: 355 | Barrel: 224 | Traverse: 160 | Over All: 200 | Bore: 52 mm"
+        },
+        {
+          "label": "90 kg Spool",
+          "value": "Flange: 355 | Barrel: 220 | Traverse: — | Over All: 355 | Bore: 125 mm"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "Deuco Stitching Wire Spool Dimensions (2–90 kg) | Paras Products",
+      "seoDescription": "Official Deuco stitching wire spool dimensions for 2, 3, 4, 5, 10, 15, 40, and 90 kg spools (Flange, Barrel, Traverse, Overall & Bore in mm).",
+      "updatedAt": "2026-12-30T16:09:24.009Z"
+    },
+    {
+      "id": "prod-tp-tec-plot-80-90",
+      "name": "TEC-PLOT Plotter Paper (80–90 GSM)",
+      "slug": "trising-tec-plot-plotter-paper-80-90-gsm",
+      "sku": "PP-TP-TEC80",
+      "categorySlug": "plotter-paper-roll",
+      "brandSlug": "trising-papers",
+      "shortDescription": "High-quality uncoated 80–90 GSM plotter paper for precision CAD drawings, architectural plans, and engineering designs.",
+      "description": "TEC-PLOT Plotter Paper from Trising Papers Pvt. Ltd. is a high-quality, uncoated paper specially designed for precision plotting, drafting, and printing applications. With a standard thickness of 80 – 90 GSM, it offers excellent durability and smoothness for design studios, educational institutions, and large-format printing.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Uncoated Plotter Paper (80–90 GSM)"
+      ],
+      "applications": [
+        "CAD Drawings",
+        "Architectural Plans",
+        "Engineering Designs",
+        "Graphic Outputs"
+      ],
+      "features": [
+        "Standard 80 – 90 GSM uncoated plotter paper",
+        "Excellent durability and surface smoothness",
+        "Reliable large-format output for studios, education & printing"
+      ],
+      "specs": [
+        {
+          "label": "Product Line",
+          "value": "TEC-PLOT — Plotter Paper for Digital Imaging"
+        },
+        {
+          "label": "Thickness",
+          "value": "80 – 90 GSM"
+        },
+        {
+          "label": "Paper Type",
+          "value": "Uncoated"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Trising Papers Pvt. Ltd."
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "TEC-PLOT Plotter Paper 80–90 GSM (Trising Papers) | Paras Products",
+      "seoDescription": "Trising Papers TEC-PLOT 80–90 GSM uncoated plotter paper roll for CAD drawings, architectural plans, and engineering designs.",
+      "updatedAt": "2026-12-30T16:50:55.639Z"
+    },
+    {
+      "id": "prod-tp-klaaus-80-90",
+      "name": "KLAAUS® Plotter Paper (80–90 GSM)",
+      "slug": "trising-klaaus-plotter-paper-80-90-gsm",
+      "sku": "PP-TP-KL80",
+      "categorySlug": "plotter-paper-roll",
+      "brandSlug": "trising-papers",
+      "shortDescription": "Premium large-format 80–90 GSM smooth plotter paper for sharp technical drawings, CAD designs, and blueprints.",
+      "description": "KLAAUS® Plotter Paper from Trising Papers Pvt. Ltd. is a premium-quality large-format paper designed for professional plotting, printing, and drafting needs. With a smooth 80 – 90 GSM finish, it delivers clear, sharp, and precise outputs for technical drawings, CAD designs, engineering plans, and architectural blueprints.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Smooth Plotter Paper (80–90 GSM)"
+      ],
+      "applications": [
+        "Technical Drawings",
+        "CAD Designs",
+        "Engineering Plans",
+        "Architectural Blueprints"
+      ],
+      "features": [
+        "Smooth 80 – 90 GSM finish",
+        "Clear, sharp, and precise large-format plotting outputs",
+        "Consistent precision, quality, and durability"
+      ],
+      "specs": [
+        {
+          "label": "Product Line",
+          "value": "KLAAUS® — Plotter Paper for Digital Imaging"
+        },
+        {
+          "label": "Thickness",
+          "value": "80 – 90 GSM"
+        },
+        {
+          "label": "Finish",
+          "value": "Smooth"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Trising Papers Pvt. Ltd."
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "seoTitle": "KLAAUS Plotter Paper 80–90 GSM (Trising Papers) | Paras Products",
+      "seoDescription": "Trising Papers KLAAUS 80–90 GSM large-format plotter paper for technical drawings, CAD designs, and blueprints.",
+      "updatedAt": "2026-12-30T16:50:55.639Z"
+    },
+    {
+      "id": "prod-tp-klaaus-100",
+      "name": "KLAAUS® Plotter Paper (100 GSM)",
+      "slug": "trising-klaaus-plotter-paper-100-gsm",
+      "sku": "PP-TP-KL100",
+      "categorySlug": "plotter-paper-roll",
+      "brandSlug": "trising-papers",
+      "shortDescription": "Imported opaque extra-smooth 100 GSM large-format plotter paper ('DO Paper') for precision drafting and blueprints.",
+      "description": "KLAAUS® 100 GSM Plotter Paper (Imported Opaque 'DO PAPER' — Extra Smooth) from Trising Papers Pvt. Ltd. is a premium-quality large-format paper designed for professional plotting, printing, and drafting needs. Its smooth 100 GSM finish delivers clear, sharp, and precise outputs for technical drawings, CAD designs, engineering plans, and architectural blueprints.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll sizes on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Imported Opaque Extra Smooth Paper (100 GSM)"
+      ],
+      "applications": [
+        "Technical Drawings",
+        "CAD Designs",
+        "Engineering Plans",
+        "Architectural Blueprints"
+      ],
+      "features": [
+        "Imported opaque 'DO PAPER' with extra smooth 100 GSM finish",
+        "Clear, sharp, and precise professional plotting outputs",
+        "Built for consistent, durable large-format drafting results"
+      ],
+      "specs": [
+        {
+          "label": "Product Line",
+          "value": "KLAAUS® — Imported Opaque 'DO PAPER'"
+        },
+        {
+          "label": "Thickness",
+          "value": "100 GSM"
+        },
+        {
+          "label": "Finish",
+          "value": "Extra Smooth"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Trising Papers Pvt. Ltd."
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "seoTitle": "KLAAUS Plotter Paper 100 GSM Opaque (Trising Papers) | Paras Products",
+      "seoDescription": "Trising Papers KLAAUS 100 GSM imported opaque extra-smooth plotter paper ('DO PAPER') for CAD and architectural blueprints.",
+      "updatedAt": "2026-12-30T16:50:55.639Z"
+    },
+    {
+      "id": "prod-plx-tl-gloss",
+      "name": "Polyplex Sarafil Premium Gloss Thermal Lamination Film",
+      "slug": "polyplex-sarafil-premium-gloss-thermal-lamination-film",
+      "sku": "PP-TL-GLOSS",
+      "categorySlug": "thermal-lamination-roll",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "High-clarity premium gloss thermal lamination film for commercial prints, cartons, and covers.",
+      "description": "Polyplex Sarafil Premium Gloss Thermal Lamination Film engineered for brilliant gloss enhancement, reliable adhesion, and clean post-press finishing on offset and digital prints.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper",
+        "Art Card",
+        "Carton Board"
+      ],
+      "applications": [
+        "Commercial Prints",
+        "Folding Cartons",
+        "Book Covers"
+      ],
+      "features": [
+        "Premium high-gloss finish",
+        "Clean thermal adhesion & durability"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Thermal Lamination Roll"
+        },
+        {
+          "label": "Finish",
+          "value": "Premium Gloss"
+        },
+        {
+          "label": "Brand",
+          "value": "Polyplex Sarafil"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-tl-matt",
+      "name": "Matt Thermal Lamination Film",
+      "slug": "matt-thermal-lamination-film",
+      "sku": "PP-TL-MATT",
+      "categorySlug": "thermal-lamination-roll",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Smooth non-glare matt thermal lamination film for books, brochures, and packaging cartons.",
+      "description": "Matt Thermal Lamination Film providing an understated non-reflective finish with strong thermal bond for commercial print and packaging finishing.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper",
+        "Art Card",
+        "Carton Board"
+      ],
+      "applications": [
+        "Brochures",
+        "Book Covers",
+        "Packaging Cartons"
+      ],
+      "features": [
+        "Smooth non-glare matt finish",
+        "Reliable thermal lamination bonding"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Thermal Lamination Roll"
+        },
+        {
+          "label": "Finish",
+          "value": "Matt"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-tl-silky-matt",
+      "name": "Silky Matt Thermal Lamination Film",
+      "slug": "silky-matt-thermal-lamination-film",
+      "sku": "PP-TL-SLKM",
+      "categorySlug": "thermal-lamination-roll",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Refined silky matt thermal lamination film offering soft feel and elegant visual depth.",
+      "description": "Silky Matt Thermal Lamination Film designed for premium catalogues, covers, and luxury cartons seeking a refined silky-matte surface finish.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper",
+        "Art Card",
+        "Carton Board"
+      ],
+      "applications": [
+        "Luxury Cartons",
+        "Catalogues",
+        "Premium Covers"
+      ],
+      "features": [
+        "Silky matt tactile surface",
+        "Consistent print clarity & protection"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Thermal Lamination Roll"
+        },
+        {
+          "label": "Finish",
+          "value": "Silky Matt"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-tl-velvet",
+      "name": "Velvet Thermal Lamination Film",
+      "slug": "velvet-thermal-lamination-film",
+      "sku": "PP-TL-VLVT",
+      "categorySlug": "thermal-lamination-roll",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Soft-touch velvet thermal lamination film for luxury packaging, rigid boxes, and high-end covers.",
+      "description": "Velvet Thermal Lamination Film delivering a plush soft-touch surface prized on cosmetic cartons, rigid gift boxes, and premium print collateral.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper",
+        "Art Card",
+        "Rigid Box Wraps"
+      ],
+      "applications": [
+        "Luxury Packaging",
+        "Rigid Gift Boxes",
+        "Cosmetic Cartons"
+      ],
+      "features": [
+        "Velvet soft-touch finish",
+        "Ideal for premium post-press embellishment"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Thermal Lamination Roll"
+        },
+        {
+          "label": "Finish",
+          "value": "Velvet (Soft Touch)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-tl-sparkle",
+      "name": "Sparkle Thermal Lamination Film",
+      "slug": "sparkle-thermal-lamination-film",
+      "sku": "PP-TL-SPKL",
+      "categorySlug": "thermal-lamination-roll",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Decorative sparkle-effect thermal lamination film for festive packaging, invitations, and retail cartons.",
+      "description": "Sparkle Thermal Lamination Film adding eye-catching shimmer and surface protection to festive editions, rigid boxes, and promotional packaging.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper",
+        "Art Card",
+        "Carton Board"
+      ],
+      "applications": [
+        "Festive Packaging",
+        "Invitations",
+        "Retail Display Cartons"
+      ],
+      "features": [
+        "Shimmering sparkle decorative effect",
+        "Protective thermal film layer"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Thermal Lamination Roll"
+        },
+        {
+          "label": "Finish",
+          "value": "Sparkle"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-tl-scratch-proof",
+      "name": "Scratch Proof Thermal Lamination Film",
+      "slug": "scratch-proof-thermal-lamination-film",
+      "sku": "PP-TL-SCRP",
+      "categorySlug": "thermal-lamination-roll",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Abrasion-resistant scratch-proof thermal lamination film for dark solids, luxury cartons, and heavy-handling prints.",
+      "description": "Scratch Proof Thermal Lamination Film built to resist scuffing, abrasion, and surface marking on dark solid ink areas, folding cartons, and high-touch book covers.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Dark Solid Prints",
+        "Carton Board",
+        "Book Covers"
+      ],
+      "applications": [
+        "Luxury Cartons",
+        "Books & Covers",
+        "Heavy-Handling Prints"
+      ],
+      "features": [
+        "Scratch & scuff resistant surface",
+        "Protects dark solid ink coverage"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Thermal Lamination Roll"
+        },
+        {
+          "label": "Finish",
+          "value": "Scratch Proof"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-ul-chromo-90x90",
+      "name": "Chromo Digital 90×90 (12×18)",
+      "slug": "chromo-digital-90x90-12x18",
+      "sku": "PP-DS-CH90",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "Self-adhesive Chromo Digital 90×90 sticker sheets in 12×18 inch press format for short-run digital labels.",
+      "description": "Chromo Digital 90×90 (12×18 in) self-adhesive sticker sheet stock for commercial digital label and sticker printing.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per pack",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "12×18 in sheets"
+      ],
+      "substrates": [
+        "Chromo Paper Self-Adhesive Stock"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Commercial Printing"
+      ],
+      "features": [
+        "90×90 Chromo Digital grade",
+        "Ready 12×18 in digital sheet format"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Chromo Digital 90×90"
+        },
+        {
+          "label": "Sheet Size",
+          "value": "12×18 in"
+        },
+        {
+          "label": "Category",
+          "value": "Digital Stickers and Allied Products"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-laser-film",
+      "name": "Saraprint Laser Printer Film",
+      "slug": "polyplex-saraprint-laser-printer-film",
+      "sku": "PP-BL-LSR",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Laser Printer Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "100 μm polyester laser printable film for making positives for PS plates, PCBs, and screen printing.",
+      "description": "Polyplex Saraprint Laser Printer Film is a cost-effective, daylight-operable polyester-based laser printable film for exposing PS plates, PCBs, and screen printing positives. Thermally stable base with superior top coat for better toner adhesion, density, and registration.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per pack",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "210×297 mm",
+        "297×420 mm"
+      ],
+      "substrates": [
+        "Polyester (100 μm)"
+      ],
+      "applications": [
+        "PS Plate Positives",
+        "PCB Positives",
+        "Screen Printing"
+      ],
+      "features": [
+        "Superior top coat for better toner adhesion & density",
+        "Thermally stable base polyester for accurate registration",
+        "Universal laser printer compatibility & daylight operation",
+        "Surface treatment prevents finger marks"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Laser Printer Films"
+        },
+        {
+          "label": "Base Film",
+          "value": "Polyester"
+        },
+        {
+          "label": "Thickness",
+          "value": "100 microns"
+        },
+        {
+          "label": "Coating",
+          "value": "Single / Double side"
+        },
+        {
+          "label": "Available Sizes",
+          "value": "210 × 297 mm, 297 × 420 mm"
+        },
+        {
+          "label": "Shelf Life / Storage",
+          "value": "1 year (20–25°C, 50% ± 5% RH)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-backlit-film",
+      "name": "Saraprint Backlit Films",
+      "slug": "polyplex-saraprint-backlit-films",
+      "sku": "PP-BL-BKLT",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Backlit Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Translucent matte & glossy backlit polyester films (125–150 μm) with uniform light diffusion for HP Indigo, UV Latex & inkjet.",
+      "description": "Polyplex Saraprint Backlit Films feature uniform light diffusion, specialized ink anchorage coating, enhanced lay-flat stability, and stretch/tear resistance for indoor and outdoor backlit displays.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Polyester (125 μm / 150 μm)"
+      ],
+      "applications": [
+        "Outdoor Backlit Displays",
+        "Light Boxes",
+        "LED Signage"
+      ],
+      "features": [
+        "Uniform light diffusion for vibrant backlit contrast",
+        "Specialized coating for strong ink anchorage",
+        "Stretch/tear resistant with enhanced lay-flat property"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Backlit Films"
+        },
+        {
+          "label": "BL100-1M (125 μm)",
+          "value": "Translucent Matte — HP Indigo, Dry Toner"
+        },
+        {
+          "label": "BLW101-1M (150 μm)",
+          "value": "Translucent Matte — UV Latex"
+        },
+        {
+          "label": "BLW201-1G (150 μm)",
+          "value": "Translucent Glossy — Water-Based Inkjet"
+        },
+        {
+          "label": "Shelf Life / Storage",
+          "value": "1 year (20–25°C, 50% ± 5% RH)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-label-face",
+      "name": "Saraprint Label Face Films",
+      "slug": "polyplex-saraprint-label-face-films",
+      "sku": "PP-BL-LBL",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Label Face Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Ready-to-print specialty polyester label face films (matte/glossy, 36–75 μm) for digital presses, laser & inkjet.",
+      "description": "Polyplex Saraprint Label Face Films offer superior thermal and dimensional stability, water/chemical resistance, and inline-primer-free digital printability. Clear PET variants enable 'clear on clear / no label look' applications.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Polyester (Matte / Glossy)"
+      ],
+      "applications": [
+        "Digital Press Labels",
+        "No-Label Look Clear PET Labels",
+        "Industrial Labels"
+      ],
+      "features": [
+        "Excellent water and chemical resistance with good ink adhesion",
+        "Ready-to-print; no inline primer required for digital printing",
+        "Stretch and tear resistant with smooth runnability",
+        "Clear PET supports 'clear on clear / no label look'"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Label Face Films"
+        },
+        {
+          "label": "DP100-1G Transparent",
+          "value": "36, 50, 75 μm — HP Indigo Digital Press"
+        },
+        {
+          "label": "DPW100-1G White Glossy",
+          "value": "HP Indigo & Digital Label Applications"
+        },
+        {
+          "label": "Surface Finish",
+          "value": "Matte / Glossy"
+        },
+        {
+          "label": "Shelf Life / Storage",
+          "value": "1 year (20–25°C, 50% ± 5% RH)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-inkjet-film",
+      "name": "Saraprint Inkjet Films",
+      "slug": "polyplex-saraprint-inkjet-films",
+      "sku": "PP-BL-INKJ",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Inkjet Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Single/both-side coated polyester inkjet media for positives, label face stocks, photo books, CAD & medical imaging.",
+      "description": "Polyplex Saraprint Inkjet Films deliver brilliant colours, crisp resolution, instant-drying grades, water resistance, and thermal lamination compatibility across sheet and roll formats.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "Popular sheet & roll sizes on request"
+      ],
+      "substrates": [
+        "Coated Polyester (Single / Both Side)"
+      ],
+      "applications": [
+        "Inkjet Positive Making",
+        "Label Face Stocks",
+        "Photo Books & Wedding Albums",
+        "Engineering Drawings & Medical Imaging"
+      ],
+      "features": [
+        "Brilliant colour reproduction, crisp details & strong anchorage",
+        "Instant-drying & water-resistant grades available",
+        "Excellent tear resistance & thermal lamination bond strength"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Inkjet Films"
+        },
+        {
+          "label": "Base Film",
+          "value": "Polyester (Single / Both Side Coated)"
+        },
+        {
+          "label": "Shelf Life / Storage",
+          "value": "1 year (20–25°C, 50% ± 5% RH)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-tn-novalife-backlit",
+      "name": "TechNova NovaLife Backlit PET",
+      "slug": "technova-novalife-backlit-pet",
+      "sku": "PP-BL-TNBL",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Backlit Films",
+      "brandSlug": "technova",
+      "shortDescription": "NovaLife Backlit PET 190 SS (LMB 5708) & Matte Backlit 175 SS (LMB 5607) for dry toner, UV inkjet, latex & screen printing.",
+      "description": "TechNova NovaLife Backlit PET series polyester films engineered for rich contrast, clarity, and colour depth across indoor stationary backlit light boxes in hotels, restaurants, and retail displays.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per pack",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Polyester Film (175 μm / 190 μm)"
+      ],
+      "applications": [
+        "Indoor Light Boxes",
+        "Retail Displays",
+        "Hospitality Signage"
+      ],
+      "features": [
+        "Rich contrast, clarity & vibrant colour depth",
+        "Compatible with dry toner, UV inkjet, latex & screen printing"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Backlit Films"
+        },
+        {
+          "label": "Grades",
+          "value": "NovaLife Backlit PET 190 SS (LMB 5708) / Matte Backlit 175 SS (LMB 5607)"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Electrophotography (Dry Toner), UV Inkjet, Latex, Screen"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-tn-novajet-backlit",
+      "name": "TechNova NovaJet Inkjet Backlit FrontPrint PET 125",
+      "slug": "technova-novajet-inkjet-backlit-frontprint-pet-125",
+      "sku": "PP-BL-TNIJ",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Inkjet Films",
+      "brandSlug": "technova",
+      "shortDescription": "Translucent white matte inkjet backlit front-print PET 125 (IJB 5305) for aqueous & UV inkjet LED frames.",
+      "description": "TechNova NovaJet Inkjet Backlit FrontPrint PET 125 (IJB 5305) is a polyester film top-coated with a translucent white matte ink-receptive layer engineered for aqueous (dye/pigment) and UV inkjet front-printing on backlit boxes, scrollers, LED frames, and POP/POS displays.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per roll",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Polyester (125 μm Translucent White Matte)"
+      ],
+      "applications": [
+        "Backlit Boxes",
+        "Scroller Displays",
+        "LED Frames",
+        "POP/POS Displays"
+      ],
+      "features": [
+        "Translucent white matte ink-receptive top coat",
+        "Engineered for aqueous (dye/pigment) & UV inkjet front-printing"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Inkjet Films"
+        },
+        {
+          "label": "Code",
+          "value": "IJB 5305"
+        },
+        {
+          "label": "Thickness",
+          "value": "125 μm"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Aqueous (Dye/Pigment) & UV Inkjet"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "id": "prod-plx-master-plate",
+      "name": "Saraprint Polyester Master Plate",
+      "slug": "polyplex-saraprint-polyester-master-plate",
+      "sku": "PP-PET-PMP",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Double-side coated 100 μm polyester plate for small/mini offset printing (2000+ impressions per side).",
+      "description": "Polyplex Saraprint Polyester Master Plate (100UPM100-2M) is a double-sided coated polyester plate designed for small/mini offset printing. Offers fingerprint-resistant surface coating, dimensional & thermal stability, long-lasting adhesion, and universal laser printer compatibility.",
+      "image": "/images/cat-print-media.jpg",
+      "indicativeMrp": null,
+      "mrpUnit": "per pack",
+      "showMrp": false,
+      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "packSizes": [
+        "216×368 mm",
+        "254×381 mm",
+        "260×400 mm",
+        "305×457 mm"
+      ],
+      "substrates": [
+        "Double-Side Coated Polyester (100 μm)"
+      ],
+      "applications": [
+        "Mini / Small Offset Printing",
+        "Universal Laser Imaging"
+      ],
+      "features": [
+        "Both-side coated for lower cost-in-use",
+        "Special surface coating prevents fingerprints and marks",
+        "Dimensionally stable with superior thermal stability",
+        "Compatible with most laser printers"
+      ],
+      "specs": [
+        {
+          "label": "Product Code",
+          "value": "100UPM100-2M"
+        },
+        {
+          "label": "Thickness",
+          "value": "100 microns"
+        },
+        {
+          "label": "Coating",
+          "value": "Double side"
+        },
+        {
+          "label": "Print Run",
+          "value": "2000+ impressions from each side"
+        },
+        {
+          "label": "Baking Conditions",
+          "value": "150°C for 45 seconds"
+        },
+        {
+          "label": "Available Sizes",
+          "value": "216×368, 254×381, 260×400, 305×457 mm"
+        },
+        {
+          "label": "Shelf Life / Storage",
+          "value": "1 year (20–25°C, 50% ± 5% RH)"
+        }
+      ],
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-30T16:56:55.194Z"
     }
   ],
   "documents": [
@@ -1137,7 +5627,7 @@
       },
       {
         "value": "11",
-        "label": "Product Categories (A–K)"
+        "label": "Product Categories"
       },
       {
         "value": "9",

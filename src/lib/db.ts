@@ -61,7 +61,7 @@ function getPool(): Pool | null {
       ssl: { rejectUnauthorized: true },
       max: 10,
       idleTimeoutMillis: 30_000,
-      connectionTimeoutMillis: 15_000,
+      connectionTimeoutMillis: 8_000,
     });
     if (process.env.VERCEL) {
       attachDatabasePool(pool);
@@ -130,6 +130,7 @@ function mapProduct(r: Record<string, unknown>): Product {
     slug: String(r.slug),
     sku: String(r.sku),
     categorySlug: String(r.category_slug),
+    ...(r.sub_category ? { subCategory: String(r.sub_category) } : {}),
     brandSlug: String(r.brand_slug),
     shortDescription: String(r.short_description ?? ""),
     description: String(r.description ?? ""),
@@ -223,7 +224,7 @@ async function queryAll(runner: Pool | PoolClient): Promise<Database> {
       "SELECT id, slug, name, origin, tagline, description, specialties, website, monogram, accent_color, featured, sort_order FROM brands ORDER BY sort_order ASC, id ASC"
     ),
     runner.query(
-      `SELECT id, slug, sku, name, category_slug, brand_slug, short_description, description,
+      `SELECT id, slug, sku, name, category_slug, sub_category, brand_slug, short_description, description,
               image, gallery, indicative_mrp, mrp_unit, show_mrp, mrp_note,
               pack_sizes, substrates, applications, features, specs,
               lead_time, featured, in_stock, seo_title, seo_description, updated_at, sort_order
@@ -321,19 +322,20 @@ async function syncChanges(client: PoolClient, before: Database, after: Database
   for (const { item: p, idx } of prodDiff.upserted) {
     await client.query(
       `INSERT INTO products (
-         id, slug, sku, name, category_slug, brand_slug, short_description, description,
+         id, slug, sku, name, category_slug, sub_category, brand_slug, short_description, description,
          image, gallery, indicative_mrp, mrp_unit, show_mrp, mrp_note,
          pack_sizes, substrates, applications, features, specs,
          lead_time, featured, in_stock, seo_title, seo_description, updated_at, sort_order
        ) VALUES (
-         $1,$2,$3,$4,$5,$6,$7,$8,
-         $9,$10::jsonb,$11,$12,$13,$14,
-         $15::jsonb,$16::jsonb,$17::jsonb,$18::jsonb,$19::jsonb,
-         $20,$21,$22,$23,$24,$25,$26
+         $1,$2,$3,$4,$5,$6,$7,$8,$9,
+         $10,$11::jsonb,$12,$13,$14,$15,
+         $16::jsonb,$17::jsonb,$18::jsonb,$19::jsonb,$20::jsonb,
+         $21,$22,$23,$24,$25,$26,$27
        )
        ON CONFLICT (id) DO UPDATE SET
          slug=EXCLUDED.slug, sku=EXCLUDED.sku, name=EXCLUDED.name, category_slug=EXCLUDED.category_slug,
-         brand_slug=EXCLUDED.brand_slug, short_description=EXCLUDED.short_description, description=EXCLUDED.description,
+         sub_category=EXCLUDED.sub_category, brand_slug=EXCLUDED.brand_slug,
+         short_description=EXCLUDED.short_description, description=EXCLUDED.description,
          image=EXCLUDED.image, gallery=EXCLUDED.gallery, indicative_mrp=EXCLUDED.indicative_mrp,
          mrp_unit=EXCLUDED.mrp_unit, show_mrp=EXCLUDED.show_mrp, mrp_note=EXCLUDED.mrp_note,
          pack_sizes=EXCLUDED.pack_sizes, substrates=EXCLUDED.substrates, applications=EXCLUDED.applications,
@@ -341,7 +343,7 @@ async function syncChanges(client: PoolClient, before: Database, after: Database
          featured=EXCLUDED.featured, in_stock=EXCLUDED.in_stock, seo_title=EXCLUDED.seo_title,
          seo_description=EXCLUDED.seo_description, updated_at=EXCLUDED.updated_at, sort_order=EXCLUDED.sort_order`,
       [
-        p.id, p.slug, p.sku, p.name, p.categorySlug, p.brandSlug,
+        p.id, p.slug, p.sku, p.name, p.categorySlug, p.subCategory?.trim() || null, p.brandSlug,
         p.shortDescription ?? "", p.description ?? "", p.image ?? "",
         p.gallery ? JSON.stringify(p.gallery) : null,
         p.indicativeMrp ?? null, p.mrpUnit ?? "per kg", Boolean(p.showMrp), p.mrpNote ?? null,
@@ -475,10 +477,43 @@ async function writeFileDb(db: Database): Promise<void> {
   throw lastErr;
 }
 
+const TRANSIENT_DB_CODES = new Set([
+  "ENOTFOUND",
+  "EAI_AGAIN",
+  "ETIMEDOUT",
+  "ECONNRESET",
+  "ECONNREFUSED",
+  "57P01",
+  "08006",
+]);
+
+function isTransientDbError(err: unknown): boolean {
+  if (!err || typeof err !== "object") return false;
+  const code = (err as { code?: unknown }).code;
+  return typeof code === "string" && TRANSIENT_DB_CODES.has(code);
+}
+
 export async function readDb(): Promise<Database> {
   const pool = getPool();
   if (!pool) return readFileDb();
-  return queryAll(pool);
+
+  try {
+    return await queryAll(pool);
+  } catch (err) {
+    if (!isTransientDbError(err)) throw err;
+
+    // One brief retry for transient DNS/network blips
+    try {
+      await new Promise((resolve) => setTimeout(resolve, 250));
+      return await queryAll(pool);
+    } catch (retryErr) {
+      const code = (retryErr as { code?: string }).code || "NETWORK_ERROR";
+      console.warn(
+        `[db] Neon temporarily unreachable (${code}); serving local snapshot.`
+      );
+      return readFileDb();
+    }
+  }
 }
 
 export async function mutateDb<T>(updater: (db: Database) => T | Promise<T>): Promise<T> {

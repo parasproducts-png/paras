@@ -186,6 +186,7 @@ export function AdminDashboardClient({
       name: "",
       sku: "",
       categorySlug: data.categories[0]?.slug || "",
+      subCategory: "",
       brandSlug: data.brands[0]?.slug || "",
       shortDescription: "",
       description: "",
@@ -244,6 +245,7 @@ export function AdminDashboardClient({
 
       const payload = {
         ...editingProduct,
+        subCategory: editingProduct.subCategory?.trim() || undefined,
         indicativeMrp:
           editingProduct.showMrp &&
           editingProduct.indicativeMrp !== null &&
@@ -614,7 +616,10 @@ export function AdminDashboardClient({
                           >
                             {p.name}
                           </Link>
-                          <div className="text-[12px] text-muted">{p.categorySlug}</div>
+                          <div className="text-[12px] text-muted">
+                            {p.categorySlug}
+                            {p.subCategory ? ` · ${p.subCategory}` : ""}
+                          </div>
                         </td>
                         <td className="px-4 py-3 text-[12.5px] text-ink-2">
                           {data.brands.find((b) => b.slug === p.brandSlug)?.name || p.brandSlug}
@@ -1627,6 +1632,41 @@ export function AdminDashboardClient({
                         </option>
                       ))}
                     </select>
+                  </label>
+                  <label className="text-[12.5px] font-semibold text-ink sm:col-span-2">
+                    Sub-category (optional)
+                    <input
+                      list="subcategory-options"
+                      placeholder="e.g. Conventional Inks, Inkjet Inks, UV Inks & Coatings"
+                      value={editingProduct.subCategory || ""}
+                      onChange={(e) =>
+                        setEditingProduct({ ...editingProduct, subCategory: e.target.value })
+                      }
+                      className={`${inputCls} mt-1 font-normal`}
+                    />
+                    <datalist id="subcategory-options">
+                      <option value="Conventional Inks" />
+                      <option value="Inkjet Inks" />
+                      <option value="Plastic Colorants" />
+                      <option value="UV Inks & Coatings" />
+                      <option value="Water-Based Flexo Inks" />
+                      <option value="LED-UV Flexo Inks" />
+                      <option value="Thermal Plates" />
+                      <option value="Violet Plates" />
+                      <option value="UV Plates" />
+                      <option value="Lamination" />
+                      <option value="Mono Cartons" />
+                      <option value="Litho Lamination (Fluting)" />
+                      <option value="Dry / Semi-Dry / Wet Laminations" />
+                      <option value="Hardener" />
+                      <option value="Book Binding & Jelly Glues" />
+                      <option value="Food Barrier Coatings" />
+                      <option value="Industrial Tapes" />
+                      <option value="Laser Printer Films" />
+                      <option value="Backlit Films" />
+                      <option value="Label Face Films" />
+                      <option value="Inkjet Films" />
+                    </datalist>
                   </label>
                   <label className="text-[12.5px] font-semibold text-ink">
                     Brand partner

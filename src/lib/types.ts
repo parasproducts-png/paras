@@ -48,6 +48,7 @@ export interface Product {
   slug: string;
   sku: string;
   categorySlug: string;
+  subCategory?: string;
   brandSlug: string;
   shortDescription: string;
   description: string;

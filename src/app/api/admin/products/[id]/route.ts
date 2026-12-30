@@ -9,6 +9,7 @@ const patchSchema = z.object({
   slug: z.string().trim().optional(),
   sku: z.string().trim().min(2).max(80).optional(),
   categorySlug: z.string().trim().min(1).optional(),
+  subCategory: z.string().trim().max(120).optional(),
   brandSlug: z.string().trim().min(1).optional(),
   shortDescription: z.string().trim().min(2).max(400).optional(),
   description: z.string().trim().min(2).max(4000).optional(),

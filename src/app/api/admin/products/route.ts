@@ -9,6 +9,7 @@ const productSchema = z.object({
   slug: z.string().trim().optional(),
   sku: z.string().trim().min(2).max(80),
   categorySlug: z.string().trim().min(1),
+  subCategory: z.string().trim().max(120).optional(),
   brandSlug: z.string().trim().min(1),
   shortDescription: z.string().trim().min(4).max(400),
   description: z.string().trim().min(4).max(4000),

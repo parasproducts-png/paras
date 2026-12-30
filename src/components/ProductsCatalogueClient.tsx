@@ -8,6 +8,30 @@ import { QuoteModal, type QuoteTarget } from "./QuoteModal";
 import { formatINR } from "@/lib/utils";
 import type { BrandPartner, Category, Product } from "@/lib/types";
 
+const PREFERRED_SUB_ORDER = [
+  "Conventional Inks",
+  "Inkjet Inks",
+  "Plastic Colorants",
+  "UV Inks & Coatings",
+  "Water-Based Flexo Inks",
+  "LED-UV Flexo Inks",
+  "Thermal Plates",
+  "Violet Plates",
+  "UV Plates",
+  "Lamination",
+  "Mono Cartons",
+  "Litho Lamination (Fluting)",
+  "Dry / Semi-Dry / Wet Laminations",
+  "Hardener",
+  "Book Binding & Jelly Glues",
+  "Food Barrier Coatings",
+  "Industrial Tapes",
+  "Laser Printer Films",
+  "Backlit Films",
+  "Label Face Films",
+  "Inkjet Films",
+];
+
 export function ProductsCatalogueClient({
   products,
   categories,
@@ -23,30 +47,56 @@ export function ProductsCatalogueClient({
   const router = useRouter();
 
   const initialCategory = searchParams.get("category") || "all";
+  const initialSub = searchParams.get("sub") || "all";
   const initialBrand = searchParams.get("brand") || "all";
   const initialQuery = searchParams.get("q") || "";
 
   const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState(initialCategory);
+  const [subCategory, setSubCategory] = useState(initialSub);
   const [brand, setBrand] = useState(initialBrand);
   const [sort, setSort] = useState<"featured" | "name" | "price-asc" | "price-desc">("featured");
   const [quoteTarget, setQuoteTarget] = useState<QuoteTarget | null>(null);
 
-  const updateUrl = (nextCat: string, nextBrand: string) => {
+  const updateUrl = (nextCat: string, nextBrand: string, nextSub = "all") => {
     const params = new URLSearchParams();
     if (nextCat !== "all") params.set("category", nextCat);
+    if (nextCat !== "all" && nextSub !== "all") params.set("sub", nextSub);
     if (nextBrand !== "all") params.set("brand", nextBrand);
     const qs = params.toString();
     router.replace(qs ? `/products?${qs}` : "/products", { scroll: false });
   };
 
+  const subCategories = useMemo(() => {
+    if (category === "all") return [];
+    const counts = new Map<string, number>();
+    for (const p of products) {
+      if (p.categorySlug === category && p.subCategory) {
+        counts.set(p.subCategory, (counts.get(p.subCategory) ?? 0) + 1);
+      }
+    }
+    return Array.from(counts.entries())
+      .map(([name, count]) => ({ name, count }))
+      .sort((a, b) => {
+        const ai = PREFERRED_SUB_ORDER.indexOf(a.name);
+        const bi = PREFERRED_SUB_ORDER.indexOf(b.name);
+        if (ai !== -1 && bi !== -1) return ai - bi;
+        if (ai !== -1) return -1;
+        if (bi !== -1) return 1;
+        return a.name.localeCompare(b.name);
+      });
+  }, [products, category]);
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     const list = products.filter((p) => {
       if (category !== "all" && p.categorySlug !== category) return false;
+      if (category !== "all" && subCategory !== "all" && (p.subCategory || "") !== subCategory) {
+        return false;
+      }
       if (brand !== "all" && p.brandSlug !== brand) return false;
       if (q) {
-        const hay = `${p.name} ${p.sku} ${p.shortDescription} ${p.applications.join(" ")} ${p.substrates.join(" ")}`.toLowerCase();
+        const hay = `${p.name} ${p.sku} ${p.subCategory || ""} ${p.shortDescription} ${p.applications.join(" ")} ${p.substrates.join(" ")}`.toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -58,17 +108,19 @@ export function ProductsCatalogueClient({
       if (sort === "price-asc") return (a.indicativeMrp ?? 999999) - (b.indicativeMrp ?? 999999);
       return (b.indicativeMrp ?? -1) - (a.indicativeMrp ?? -1);
     });
-  }, [products, category, brand, query, sort]);
+  }, [products, category, subCategory, brand, query, sort]);
 
   const clearAll = () => {
     setQuery("");
     setCategory("all");
+    setSubCategory("all");
     setBrand("all");
     setSort("featured");
     router.replace("/products", { scroll: false });
   };
 
   const activeCategoryObj = categories.find((c) => c.slug === category);
+  const categoryCount = products.filter((p) => p.categorySlug === category).length;
 
   return (
     <div className="mx-auto max-w-[1440px] px-4 py-12 sm:px-6 lg:px-8">
@@ -92,7 +144,8 @@ export function ProductsCatalogueClient({
               value={category}
               onChange={(e) => {
                 setCategory(e.target.value);
-                updateUrl(e.target.value, brand);
+                setSubCategory("all");
+                updateUrl(e.target.value, brand, "all");
               }}
               className="field-input"
             >
@@ -109,7 +162,7 @@ export function ProductsCatalogueClient({
               value={brand}
               onChange={(e) => {
                 setBrand(e.target.value);
-                updateUrl(category, e.target.value);
+                updateUrl(category, e.target.value, subCategory);
               }}
               className="field-input"
             >
@@ -144,7 +197,8 @@ export function ProductsCatalogueClient({
             type="button"
             onClick={() => {
               setCategory("all");
-              updateUrl("all", brand);
+              setSubCategory("all");
+              updateUrl("all", brand, "all");
             }}
             className={category === "all" ? "btn-primary min-h-[36px] px-3.5 text-[13px]" : "btn-secondary min-h-[36px] px-3.5 text-[13px]"}
           >
@@ -158,7 +212,8 @@ export function ProductsCatalogueClient({
                 type="button"
                 onClick={() => {
                   setCategory(c.slug);
-                  updateUrl(c.slug, brand);
+                  setSubCategory("all");
+                  updateUrl(c.slug, brand, "all");
                 }}
                 className={category === c.slug ? "btn-primary min-h-[36px] px-3.5 text-[13px]" : "btn-secondary min-h-[36px] px-3.5 text-[13px]"}
               >
@@ -166,7 +221,7 @@ export function ProductsCatalogueClient({
               </button>
             );
           })}
-          {(query || category !== "all" || brand !== "all") && (
+          {(query || category !== "all" || subCategory !== "all" || brand !== "all") && (
             <button
               type="button"
               onClick={clearAll}
@@ -177,6 +232,45 @@ export function ProductsCatalogueClient({
             </button>
           )}
         </div>
+
+        {subCategories.length > 0 && (
+          <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-dashed border-rule pt-3">
+            <span className="pr-1 text-[12.5px] font-medium text-muted">
+              Sub-category:
+            </span>
+            <button
+              type="button"
+              onClick={() => {
+                setSubCategory("all");
+                updateUrl(category, brand, "all");
+              }}
+              className={
+                subCategory === "all"
+                  ? "rounded-full border border-accent bg-accent px-3 py-1 text-[12.5px] font-semibold text-paper transition-colors"
+                  : "rounded-full border border-rule bg-paper-2 px-3 py-1 text-[12.5px] font-medium text-ink-2 transition-colors hover:border-accent hover:text-ink"
+              }
+            >
+              All {activeCategoryObj?.name || ""} ({categoryCount})
+            </button>
+            {subCategories.map((sub) => (
+              <button
+                key={sub.name}
+                type="button"
+                onClick={() => {
+                  setSubCategory(sub.name);
+                  updateUrl(category, brand, sub.name);
+                }}
+                className={
+                  subCategory === sub.name
+                    ? "rounded-full border border-accent bg-accent px-3 py-1 text-[12.5px] font-semibold text-paper transition-colors"
+                    : "rounded-full border border-rule bg-paper-2 px-3 py-1 text-[12.5px] font-medium text-ink-2 transition-colors hover:border-accent hover:text-ink"
+                }
+              >
+                {sub.name} ({sub.count})
+              </button>
+            ))}
+          </div>
+        )}
       </div>
 
       <div className="mt-8">
@@ -184,6 +278,7 @@ export function ProductsCatalogueClient({
           Showing <span className="font-mono tabular-nums text-accent">{filtered.length}</span>{" "}
           {filtered.length === 1 ? "product" : "products"}
           {activeCategoryObj ? ` in ${activeCategoryObj.name}` : ""}
+          {category !== "all" && subCategory !== "all" ? ` · ${subCategory}` : ""}
         </p>
         {activeCategoryObj && (
           <p className="mt-1 max-w-[65ch] text-[14px] text-ink-2">{activeCategoryObj.description}</p>

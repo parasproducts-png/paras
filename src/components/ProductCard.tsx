@@ -31,6 +31,7 @@ const CATEGORY_TONES: Record<string, string> = {
   "plotter-paper-roll": "emerald",
   "thermal-lamination-roll": "yellow",
   "pet-pp-films": "emerald",
+  "backlit-laser-inkjet-label-face-films": "cyan",
   "digital-stickers-allied-products": "magenta",
   other: "cyan",
   // Legacy fallback keys
@@ -203,6 +204,12 @@ export function ProductCard({
         <span className="ink-tag-sku font-mono text-[10px] font-semibold tabular-nums sm:text-[11px]">
           {product.sku}
         </span>
+
+        {product.subCategory && (
+          <span className="mt-1 line-clamp-1 text-[10.5px] font-medium text-muted sm:text-[11.5px]">
+            {product.subCategory}
+          </span>
+        )}
 
         <Link href={`/products/${product.slug}`} className="mt-1 sm:mt-1.5">
           <h3 className="line-clamp-2 text-[13.5px] font-semibold leading-snug text-ink transition-colors hover:text-accent sm:text-[17px]">

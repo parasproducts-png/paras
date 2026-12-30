@@ -169,6 +169,17 @@ export default async function ProductDetailPage({
               </Link>
             </>
           )}
+          {category && product.subCategory && (
+            <>
+              <RiArrowRightSLine className="h-3.5 w-3.5" />
+              <Link
+                href={`/products?category=${category.slug}&sub=${encodeURIComponent(product.subCategory)}`}
+                className="hover:text-ink"
+              >
+                {product.subCategory}
+              </Link>
+            </>
+          )}
           <RiArrowRightSLine className="h-3.5 w-3.5" />
           <span className="font-mono text-[12px] text-accent">{product.sku}</span>
         </nav>
@@ -216,6 +227,14 @@ export default async function ProductDetailPage({
               {category && (
                 <Link href={`/products?category=${category.slug}`} className="text-muted hover:text-ink">
                   {category.name}
+                </Link>
+              )}
+              {category && product.subCategory && (
+                <Link
+                  href={`/products?category=${category.slug}&sub=${encodeURIComponent(product.subCategory)}`}
+                  className="rounded-full border border-rule bg-paper-2 px-2.5 py-0.5 text-[12px] font-medium text-ink-2 hover:border-accent hover:text-ink"
+                >
+                  {product.subCategory}
                 </Link>
               )}
               <span className="font-mono text-[12px] text-muted">{product.sku}</span>

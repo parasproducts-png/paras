@@ -35,6 +35,7 @@ CREATE TABLE IF NOT EXISTS products (
   sku TEXT NOT NULL,
   name TEXT NOT NULL,
   category_slug TEXT NOT NULL,
+  sub_category TEXT,
   brand_slug TEXT NOT NULL,
   short_description TEXT NOT NULL DEFAULT '',
   description TEXT NOT NULL DEFAULT '',
@@ -59,6 +60,7 @@ CREATE TABLE IF NOT EXISTS products (
 );
 
 CREATE INDEX IF NOT EXISTS idx_products_category_slug ON products (category_slug);
+CREATE INDEX IF NOT EXISTS idx_products_sub_category ON products (sub_category);
 CREATE INDEX IF NOT EXISTS idx_products_brand_slug ON products (brand_slug);
 CREATE INDEX IF NOT EXISTS idx_products_featured ON products (featured);
 
