@@ -3,13 +3,20 @@
 import { ThemeToggle } from "@/components/Theme";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import { RiLockLine, RiLoader4Line, RiShieldCheckLine } from "@remixicon/react";
+import {
+  RiEyeLine,
+  RiEyeOffLine,
+  RiLoader4Line,
+  RiLockLine,
+  RiShieldCheckLine,
+} from "@remixicon/react";
 import { BrandMark } from "@/components/BrandMark";
 
 export default function AdminLoginPage() {
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -21,7 +28,7 @@ export default function AdminLoginPage() {
       const res = await fetch("/api/auth/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, password }),
+        body: JSON.stringify({ email: email.trim(), password: password.trim() }),
       });
       const json = await res.json();
       if (!res.ok) setError(json.error || "Invalid credentials");
@@ -38,7 +45,7 @@ export default function AdminLoginPage() {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-paper p-4">
-      <div className="surface-card w-full max-w-md p-8">
+      <div className="surface-card w-full max-w-md p-6 sm:p-8">
         <div className="flex items-center justify-between">
           <BrandMark />
           <ThemeToggle />
@@ -66,23 +73,38 @@ export default function AdminLoginPage() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="parasproducts@parasproduct.com"
-              className="field-input mt-1.5"
+              className="field-input mt-1.5 !px-3.5 text-[13.5px] sm:text-[14px]"
             />
           </label>
 
-          <label className="block text-[13px] font-semibold text-ink">
-            Password
-            <input
-              type="password"
-              name="password"
-              required
-              autoComplete="current-password"
-              value={password}
-              onChange={(e) => setPassword(e.target.value)}
-              placeholder="Enter password"
-              className="field-input mt-1.5"
-            />
-          </label>
+          <div className="block text-[13px] font-semibold text-ink">
+            <label htmlFor="admin-password">Password</label>
+            <div className="relative mt-1.5">
+              <input
+                id="admin-password"
+                type={showPassword ? "text" : "password"}
+                name="password"
+                required
+                autoComplete="current-password"
+                value={password}
+                onChange={(e) => setPassword(e.target.value)}
+                placeholder="Enter password"
+                className="field-input !px-3.5 !pr-11 text-[13.5px] sm:text-[14px]"
+              />
+              <button
+                type="button"
+                onClick={() => setShowPassword((prev) => !prev)}
+                aria-label={showPassword ? "Hide password" : "Show password"}
+                className="absolute right-2 top-1/2 -translate-y-1/2 rounded-lg p-1.5 text-muted transition-colors hover:text-ink"
+              >
+                {showPassword ? (
+                  <RiEyeOffLine className="h-4 w-4" aria-hidden="true" />
+                ) : (
+                  <RiEyeLine className="h-4 w-4" aria-hidden="true" />
+                )}
+              </button>
+            </div>
+          </div>
 
           {error && (
             <p role="alert" className="rounded-xl bg-danger-bg px-3.5 py-2.5 text-[13px] text-danger">

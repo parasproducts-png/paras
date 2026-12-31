@@ -21,7 +21,7 @@ export interface AdminTokenPayload {
 export function getExpectedAdminCredentials(): { email: string; password: string } {
   return {
     email: (process.env.ADMIN_EMAIL || "parasproducts@parasproduct.com").trim().toLowerCase(),
-    password: process.env.ADMIN_PASSWORD || "ParasAdmin@2026!",
+    password: (process.env.ADMIN_PASSWORD || "ParasAdmin@2026!").trim(),
   };
 }
 

@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { generateId, mutateDb } from "@/lib/db";
+import { notifyOwnerOfEnquiry } from "@/lib/notify";
 
 const enquirySchema = z.object({
   type: z.enum(["quote", "ink-kitchen", "general"]).default("quote"),
@@ -32,19 +33,30 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const created = await mutateDb((db) => {
-      const entry = {
+    const { entry, settings } = await mutateDb((db) => {
+      const created = {
         id: generateId("enq"),
         ...parsed.data,
         status: "New" as const,
         createdAt: new Date().toISOString(),
       };
-      db.enquiries.unshift(entry);
-      return entry;
+      db.enquiries.unshift(created);
+      return { entry: created, settings: db.settings };
     });
 
+    const notify = await notifyOwnerOfEnquiry(entry, settings);
+
     return NextResponse.json(
-      { ok: true, id: created.id, message: "Your enquiry has been logged successfully." },
+      {
+        ok: true,
+        id: entry.id,
+        whatsappUrl: notify.whatsappUrl,
+        notified: {
+          email: notify.emailSent,
+          webhook: notify.webhookSent,
+        },
+        message: "Your enquiry has been logged successfully.",
+      },
       { status: 201 }
     );
   } catch {
