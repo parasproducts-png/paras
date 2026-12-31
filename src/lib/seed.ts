@@ -276,15 +276,15 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "High-density sheetfed process ink set with rapid setting, superior gloss retention, and sharp halftone reproduction.",
       "description": "Engineered for high-speed multi-colour sheetfed presses running coated art paper, matt paper, and folding box board. Delivers balanced ink-water tolerance, minimal dot gain, and fast work-and-turn backup with exceptional rub resistance for commercial catalogues and premium cartons.",
-      "image": "/images/cat-offset-inks.jpg",
+      "image": "/images/catalogue/toyo-leoman-black.jpg",
       "indicativeMrp": 680,
       "mrpUnit": "per kg",
       "showMrp": true,
       "mrpNote": "Rough estimate (excl. GST). Final B2B rate varies by shade (K/C/M/Y), order tonnage & press contract.",
       "packSizes": [
-        "1 kg Vacuum Can",
-        "2.5 kg Can",
-        "200 kg Drum (Black)"
+        "1 kg",
+        "2 kg",
+        "5 kg"
       ],
       "substrates": [
         "Coated Art Paper",
@@ -347,7 +347,7 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "Low-odour, food-packaging compliant sheetfed offset ink formulated for pharma and FMCG secondary cartons.",
       "description": "Developed specifically for food, confectionery, and pharmaceutical carton converters requiring strict odour control and low migration profiles. Offers clean printing across long continuous press runs with consistent colour density.",
-      "image": "/images/cat-offset-inks.jpg",
+      "image": "/images/catalogue/toyo-gt-plus-magenta.jpg",
       "indicativeMrp": 940,
       "mrpUnit": "per kg",
       "showMrp": true,
@@ -411,7 +411,7 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "High-bond polyurethane toluene-free rotogravure ink series for PET, BOPP, and snack lamination pouches.",
       "description": "Formulated without toluene or ketone hazards to meet modern food packaging safety norms. Provides superb printability at high press speeds (250–350 m/min) with low solvent retention and strong extrusion & solventless lamination bond strength.",
-      "image": "/images/cat-liquid-inks.jpg",
+      "image": "/images/catalogue/toyo-lioflex-aqua-green.jpg",
       "indicativeMrp": 420,
       "mrpUnit": "per kg",
       "showMrp": true,
@@ -476,7 +476,7 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "Low-VOC water-based flexographic ink tailored for kraft liners, master cartons, and e-commerce shippers.",
       "description": "Delivers bold solid coverage and crisp barcode readability on recycled kraft, bleached white-top liners, and corrugated boards. Fast drying with excellent wet-rub resistance and clean anilox release.",
-      "image": "/images/cat-liquid-inks.jpg",
+      "image": "/images/catalogue/toyo-lioflex-aqua-green.jpg",
       "indicativeMrp": 295,
       "mrpUnit": "per kg",
       "showMrp": true,
@@ -536,7 +536,7 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "Instant-curing LED-UV (385–395 nm) ink designed for non-absorbent plastic films, metallic boards, and tight turnarounds.",
       "description": "Maximise press productivity with zero powder spray and instant dry-to-touch output. Compatible with modern LED-UV curing arrays and H-UV retrofits across commercial and packaging presses.",
-      "image": "/images/cat-uv-inks.jpg",
+      "image": "/images/catalogue/toyo-instacure-111-black.jpg",
       "indicativeMrp": 1650,
       "mrpUnit": "per kg",
       "showMrp": true,
@@ -596,7 +596,7 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "Brilliant mirror-like metallic gold (871/874) and silver (877) specialty inks for luxury packaging and festive editions.",
       "description": "Leafing-grade micro-milled metallic pigments suspended in a high-gloss carrier vehicle to achieve dramatic foil-like brilliance directly on press without hot-foil tooling costs.",
-      "image": "/images/cat-uv-inks.jpg",
+      "image": "/images/catalogue/toyo-instacure-111-white.jpg",
       "indicativeMrp": 2150,
       "mrpUnit": "per kg",
       "showMrp": true,
@@ -1009,13 +1009,15 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "Mineral-oil-free and cobalt-free sheetfed offset inks engineered for high pigmentation, sharp dot reproduction, and lasting gloss.",
       "description": "Conventional sheetfed offset ink range from artience Toyo Ink India formulated for modern multi-colour commercial and packaging presses. Delivers high pigmentation and mileage, quick and stable ink-water balance, strong blocking resistance, gloss retention, and high rub resistance.",
-      "image": "/images/cat-offset-inks.jpg",
+      "image": "/images/catalogue/toyo-intense-cyan.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
       "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
       "packSizes": [
-        "On request"
+        "1 kg",
+        "2 kg",
+        "5 kg"
       ],
       "substrates": [
         "Coated Art Paper",
@@ -1072,13 +1074,13 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "High-mileage conventional web offset inks delivering rapid setting, clean dot sharpness, and stable ink-water balance.",
       "description": "Conventional web offset ink series from artience Toyo Ink India designed for high-speed web presses requiring consistent colour density, clean dot reproduction, fast setting, blocking resistance, and reliable rub performance.",
-      "image": "/images/cat-offset-inks.jpg",
+      "image": "/images/catalogue/toyo-newsking-black.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
       "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
       "packSizes": [
-        "On request"
+        "20 kg"
       ],
       "substrates": [
         "Newsprint",
@@ -1135,7 +1137,7 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "High-pigmentation spot color conventional offset inks for brand colours, solid coverage, and custom Pantone matching.",
       "description": "Conventional spot color ink portfolio from artience Toyo Ink India suited for exact brand colour reproduction and solid packaging areas. Delivers strong pigmentation, gloss retention, rapid setting, and rub resistance. Custom matched shades available via Paras Ink Matching Centre.",
-      "image": "/images/cat-offset-inks.jpg",
+      "image": "/images/catalogue/toyo-spot-colour-shelf.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
@@ -1441,13 +1443,13 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "High-transparency UV coatings, Dull Matt & High Slip finishes, non-yellowing varnishes, and Drip-Off solutions.",
       "description": "UV ink coatings and varnishes from artience Toyo Ink India featuring high transparency, specialized Dull Matt and High Slip coatings, non-yellowing performance, Drip-Off solutions, and strong gloss and rub resistance. Compliant with ROHS, Phthalate Free, EN 71-3, ITX & BP Free, and VOC Free norms.",
-      "image": "/images/cat-uv-inks.jpg",
+      "image": "/images/catalogue/toyo-uv-111-gloss-texture.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
       "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
       "packSizes": [
-        "On request"
+        "20 kg"
       ],
       "substrates": [
         "Coated Art Paper",
@@ -1500,13 +1502,13 @@ export const initialDatabase: Database = {
       "brandSlug": "artience-toyo-ink",
       "shortDescription": "Water-based flexo inks and functional overprint varnishes for narrow web, corrugation, preprint, paper bags, and paper cups.",
       "description": "Water-based flexographic inks and OPVs from artience Toyo Ink India engineered for narrow web and corrugation, preprint, paper bag, and paper cup printing. Combines brilliant finish and mechanical resistance with high scuff, gloss, slip, and good re-solubility, plus functional coatings including anti-fungal, barrier, blister, and soft touch.",
-      "image": "/images/cat-liquid-inks.jpg",
+      "image": "/images/catalogue/toyo-lioflex-aqua-green.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
       "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
       "packSizes": [
-        "On request"
+        "20 kg"
       ],
       "substrates": [
         "Corrugated Board",
@@ -2855,14 +2857,15 @@ export const initialDatabase: Database = {
       "brandSlug": "jivanjor-packaging-adhesives",
       "shortDescription": "For laminated / aqua coated cartons, Excellent green bond, High bond strength & Low absorption on kraft papers. Side gluing and liner/window attachments by wheel / stereo applicator (also Paper Converting, E-commerce Paper Bags & Courier Bags).",
       "description": "JIVANJOR RP 115-01 (Mono Cartons). For laminated / aqua coated cartons, Excellent green bond, High bond strength & Low absorption on kraft papers. Application: Side gluing and liner/window attachments by wheel / stereo applicator (also Paper Converting, E-commerce Paper Bags & Courier Bags).",
-      "image": "/images/cat-liquid-inks.jpg",
+      "image": "/images/catalogue/jivanjor-rp-11501.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
       "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "50 kg Drum",
-        "200 kg Drum"
+        "5 kg",
+        "50 kg",
+        "200 kg"
       ],
       "substrates": [
         "Laminated Board",
@@ -3604,7 +3607,7 @@ export const initialDatabase: Database = {
       "brandSlug": "jivanjor-packaging-adhesives",
       "shortDescription": "Solvent-free, water-dispersible poly-isocyanate based on HDI, improves heat resistance of laminate. Solvent-free, water-dispersible crosslinking agent for two-component waterborne flexible packaging adhesives.",
       "description": "JIVANJOR FPH 117-01 (Hardener). Solvent-free, water-dispersible poly-isocyanate based on HDI, improves heat resistance of laminate. Application: Solvent-free, water-dispersible crosslinking agent for two-component waterborne flexible packaging adhesives.",
-      "image": "/images/cat-liquid-inks.jpg",
+      "image": "/images/catalogue/jivanjor-hardener.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
@@ -3664,7 +3667,7 @@ export const initialDatabase: Database = {
       "brandSlug": "chemline",
       "shortDescription": "Hotmelt bookbinding adhesive grades for high-speed perfect binding machines on coated and art papers.",
       "description": "QUIKLOCK CH Grades from Chemline are suited for all kinds of high-speed Perfect Book Binding machines including Muller Martini, Kolbus, Welbound, and Wholenberg. Delivers strong performance on Coated Paper / Art Paper and other paper-to-paper bonding applications.",
-      "image": "/images/cat-pressroom.jpg",
+      "image": "/images/catalogue/chemline-quiklock-bag.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
@@ -3723,7 +3726,7 @@ export const initialDatabase: Database = {
       "brandSlug": "chemline",
       "shortDescription": "Odor-free, light-color, high-tack jelly glue for hard cover book case making and rigid box making.",
       "description": "QUIKLOCK GC 3560 F(12) W from Chemline is suitable for hard cover book case making and rigid box making on semiautomatic and manual machines including Emichi, Kolbus, Horrouf, Memory (hard case making) and Eureka, Yoko Bobost, Zhongke, Megabound, Unison, and Unistar (box making).",
-      "image": "/images/cat-pressroom.jpg",
+      "image": "/images/catalogue/chemline-quiklock-gc3560-box.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
@@ -3781,7 +3784,7 @@ export const initialDatabase: Database = {
       "brandSlug": "chemline",
       "shortDescription": "Odorless acrylic copolymer dry lamination adhesive for BOPP, PET, PVC, and Met films up to 60–80 m/min.",
       "description": "CHEMICRYL DL Series from Chemline is an acrylic copolymer-based dry lamination adhesive for laminating Clear BOPP & PET, PVC, Met PET, Met BOPP, and Matt BOPP films to printed paper / duplex board on automatic dry lamination machines (Bilhoffer, Paper Plast, Wenchuan, Yii Lee) up to 60–80 m/min.",
-      "image": "/images/cat-liquid-inks.jpg",
+      "image": "/images/catalogue/chemline-chemicryl-drum.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
@@ -4306,7 +4309,7 @@ export const initialDatabase: Database = {
       "brandSlug": "deuco-stitch-wire",
       "shortDescription": "Electro-galvanized & hot-dip round stitching wire (18–28 ISWG / 1.22–0.37 mm) for high-speed bookbinding and printing.",
       "description": "Deuco Round Stitching Wire (European Standard, Indian Stitching Wire) engineered for high-speed printing and bookbinding machines with optimized surface lubrication and strong adhesive ZN / SN coating. Available from 18 ISWG (1.22 mm) to 28 ISWG (0.37 mm) on plastic spools (2–90 kg) and coils (2–50 kg).",
-      "image": "/images/cat-pressroom.jpg",
+      "image": "/images/catalogue/deuco-stitching-wire-spool.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
@@ -4513,7 +4516,7 @@ export const initialDatabase: Database = {
       "brandSlug": "deuco-stitch-wire",
       "shortDescription": "Complete European Standard Deuco plastic spool dimension chart from 2 kg to 90 kg (Flange, Barrel, Traverse, Over All & Bore).",
       "description": "Official Deuco Stitching Wire plastic spool dimension specification chart (European Standard, Indian Stitching Wire — Catalog 15, p. 9). Covers every standard winding capacity from 2 kg through 90 kg for seamless press and stitcher head compatibility.",
-      "image": "/images/cat-pressroom.jpg",
+      "image": "/images/catalogue/deuco-stitching-wire-spool.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per spool",
       "showMrp": false,
@@ -4702,13 +4705,13 @@ export const initialDatabase: Database = {
       "brandSlug": "trising-papers",
       "shortDescription": "Imported opaque extra-smooth 100 GSM large-format plotter paper ('DO Paper') for precision drafting and blueprints.",
       "description": "KLAAUS® 100 GSM Plotter Paper (Imported Opaque 'DO PAPER' — Extra Smooth) from Trising Papers Pvt. Ltd. is a premium-quality large-format paper designed for professional plotting, printing, and drafting needs. Its smooth 100 GSM finish delivers clear, sharp, and precise outputs for technical drawings, CAD designs, engineering plans, and architectural blueprints.",
-      "image": "/images/cat-print-media.jpg",
+      "image": "/images/catalogue/klaaus-do-paper-100.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
       "mrpNote": "Price and roll sizes on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "On request"
+        "610 mm × 45 mtr"
       ],
       "substrates": [
         "Imported Opaque Extra Smooth Paper (100 GSM)"
@@ -4764,7 +4767,11 @@ export const initialDatabase: Database = {
       "showMrp": false,
       "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "On request"
+        "11 in",
+        "11.5 in",
+        "12 in",
+        "12.5 in",
+        "13 in"
       ],
       "substrates": [
         "Printed Paper",
@@ -4782,16 +4789,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Category",
-          "value": "Thermal Lamination Roll"
+          "label": "Micron",
+          "value": "18 mic / 27 mic / 37 mic"
         },
         {
-          "label": "Finish",
-          "value": "Premium Gloss"
+          "label": "Width (inch)",
+          "value": "11 / 11.5 / 12 / 12.5 / 13"
         },
         {
-          "label": "Brand",
-          "value": "Polyplex Sarafil"
+          "label": "Core (inch)",
+          "value": "1 / 3"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -4814,7 +4821,11 @@ export const initialDatabase: Database = {
       "showMrp": false,
       "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "On request"
+        "11 in",
+        "11.5 in",
+        "12 in",
+        "12.5 in",
+        "13 in"
       ],
       "substrates": [
         "Printed Paper",
@@ -4832,12 +4843,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Category",
-          "value": "Thermal Lamination Roll"
+          "label": "Micron",
+          "value": "18 mic / 27 mic"
         },
         {
-          "label": "Finish",
-          "value": "Matt"
+          "label": "Width (inch)",
+          "value": "11 / 11.5 / 12 / 12.5 / 13"
+        },
+        {
+          "label": "Core (inch)",
+          "value": "1 / 3"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -4860,7 +4875,11 @@ export const initialDatabase: Database = {
       "showMrp": false,
       "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "On request"
+        "11 in",
+        "11.5 in",
+        "12 in",
+        "12.5 in",
+        "13 in"
       ],
       "substrates": [
         "Printed Paper",
@@ -4878,12 +4897,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Category",
-          "value": "Thermal Lamination Roll"
+          "label": "Micron",
+          "value": "30 mic"
         },
         {
-          "label": "Finish",
-          "value": "Silky Matt"
+          "label": "Width (inch)",
+          "value": "11 / 11.5 / 12 / 12.5 / 13"
+        },
+        {
+          "label": "Core (inch)",
+          "value": "1 / 3"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -4906,7 +4929,11 @@ export const initialDatabase: Database = {
       "showMrp": false,
       "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "On request"
+        "11 in",
+        "11.5 in",
+        "12 in",
+        "12.5 in",
+        "13 in"
       ],
       "substrates": [
         "Printed Paper",
@@ -4924,12 +4951,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Category",
-          "value": "Thermal Lamination Roll"
+          "label": "Micron",
+          "value": "32 mic"
         },
         {
-          "label": "Finish",
-          "value": "Velvet (Soft Touch)"
+          "label": "Width (inch)",
+          "value": "11 / 11.5 / 12 / 12.5 / 13"
+        },
+        {
+          "label": "Core (inch)",
+          "value": "1 / 3"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -4952,7 +4983,11 @@ export const initialDatabase: Database = {
       "showMrp": false,
       "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "On request"
+        "11 in",
+        "11.5 in",
+        "12 in",
+        "12.5 in",
+        "13 in"
       ],
       "substrates": [
         "Printed Paper",
@@ -4970,12 +5005,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Category",
-          "value": "Thermal Lamination Roll"
+          "label": "Micron",
+          "value": "30 mic"
         },
         {
-          "label": "Finish",
-          "value": "Sparkle"
+          "label": "Width (inch)",
+          "value": "11 / 11.5 / 12 / 12.5 / 13"
+        },
+        {
+          "label": "Core (inch)",
+          "value": "1 / 3"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -4998,7 +5037,11 @@ export const initialDatabase: Database = {
       "showMrp": false,
       "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "On request"
+        "11 in",
+        "11.5 in",
+        "12 in",
+        "12.5 in",
+        "13 in"
       ],
       "substrates": [
         "Dark Solid Prints",
@@ -5016,12 +5059,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Category",
-          "value": "Thermal Lamination Roll"
+          "label": "Micron",
+          "value": "30 mic"
         },
         {
-          "label": "Finish",
-          "value": "Scratch Proof"
+          "label": "Width (inch)",
+          "value": "11 / 11.5 / 12 / 12.5 / 13"
+        },
+        {
+          "label": "Core (inch)",
+          "value": "1 / 3"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -5038,13 +5085,16 @@ export const initialDatabase: Database = {
       "brandSlug": "unique-labels",
       "shortDescription": "Self-adhesive Chromo Digital 90×90 sticker sheets in 12×18 inch press format for short-run digital labels.",
       "description": "Chromo Digital 90×90 (12×18 in) self-adhesive sticker sheet stock for commercial digital label and sticker printing.",
-      "image": "/images/cat-print-media.jpg",
+      "image": "/images/catalogue/protack-pet-white.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per pack",
       "showMrp": false,
       "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
       "packSizes": [
-        "12×18 in sheets"
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
       ],
       "substrates": [
         "Chromo Paper Self-Adhesive Stock"
@@ -5087,7 +5137,7 @@ export const initialDatabase: Database = {
       "brandSlug": "polyplex-digiprint",
       "shortDescription": "100 μm polyester laser printable film for making positives for PS plates, PCBs, and screen printing.",
       "description": "Polyplex Saraprint Laser Printer Film is a cost-effective, daylight-operable polyester-based laser printable film for exposing PS plates, PCBs, and screen printing positives. Thermally stable base with superior top coat for better toner adhesion, density, and registration.",
-      "image": "/images/cat-print-media.jpg",
+      "image": "/images/catalogue/polyplex-crown-laser-film.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per pack",
       "showMrp": false,
@@ -5112,28 +5162,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Sub-category",
-          "value": "Laser Printer Films"
+          "label": "100LP-2M (Double Matt)",
+          "value": "75/100/115 mic — 914×50m / 614×50m"
         },
         {
-          "label": "Base Film",
-          "value": "Polyester"
+          "label": "100LP-1M (Single Matt)",
+          "value": "100/115 mic — 914×50m / 614×50m"
         },
         {
-          "label": "Thickness",
-          "value": "100 microns"
-        },
-        {
-          "label": "Coating",
-          "value": "Single / Double side"
-        },
-        {
-          "label": "Available Sizes",
-          "value": "210 × 297 mm, 297 × 420 mm"
-        },
-        {
-          "label": "Shelf Life / Storage",
-          "value": "1 year (20–25°C, 50% ± 5% RH)"
+          "label": "100LP-2M Sheets",
+          "value": "100 mic — 297×420 / 210×297 mm"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -5268,7 +5306,7 @@ export const initialDatabase: Database = {
       "brandSlug": "polyplex-digiprint",
       "shortDescription": "Single/both-side coated polyester inkjet media for positives, label face stocks, photo books, CAD & medical imaging.",
       "description": "Polyplex Saraprint Inkjet Films deliver brilliant colours, crisp resolution, instant-drying grades, water resistance, and thermal lamination compatibility across sheet and roll formats.",
-      "image": "/images/cat-print-media.jpg",
+      "image": "/images/catalogue/sarafil-kj100-inkjet.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
@@ -5292,16 +5330,16 @@ export const initialDatabase: Database = {
       ],
       "specs": [
         {
-          "label": "Sub-category",
-          "value": "Inkjet Films"
+          "label": "75KJ (75 mic)",
+          "value": "914×50m / 614×50m / 297×420 / 210×297"
         },
         {
-          "label": "Base Film",
-          "value": "Polyester (Single / Both Side Coated)"
+          "label": "100KJ (100 mic)",
+          "value": "914×50m / 614×50m / 297×420 / 210×297"
         },
         {
-          "label": "Shelf Life / Storage",
-          "value": "1 year (20–25°C, 50% ± 5% RH)"
+          "label": "75KJ100 (2LM)",
+          "value": "75/100 mic — Inkjet Matte CAD Film"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -5479,6 +5517,4913 @@ export const initialDatabase: Database = {
       "featured": true,
       "inStock": true,
       "updatedAt": "2026-12-30T16:56:55.194Z"
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-toyo-woven-yale-cyan",
+      "name": "Toyo King TK RD-Yale Cyan (Woven Bags)",
+      "slug": "toyo-king-tk-rd-yale-cyan-woven-bags",
+      "sku": "PP-TI-WB01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Ink for Woven Bags",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "artience Toyo King specialty ink formulated for woven bags (5 kg pack).",
+      "description": "artience Toyo King TK RD-Yale Cyan ink supplied by Paras Products for woven bag printing applications.",
+      "image": "/images/catalogue/toyo-yale-cyan-woven.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "5 kg"
+      ],
+      "substrates": [
+        "PP / HDPE Woven Bags"
+      ],
+      "applications": [
+        "Woven Bag Printing"
+      ],
+      "features": [
+        "High colour strength",
+        "Consistent ink transfer on woven substrates"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Ink for Woven Bags"
+        },
+        {
+          "label": "Brand",
+          "value": "artience Toyo King"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 kg"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-dampaflush",
+      "name": "DampaFlush",
+      "slug": "toyo-chemical-dampaflush",
+      "sku": "PP-TC-01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Damping system cleaner — Packaging: 5 Ltr.",
+      "description": "artience Toyo Ink India pressroom chemical: DampaFlush. Damping system cleaner. Available in 5 Ltr packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 Ltr"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Damping system cleaner"
+      ],
+      "features": [
+        "Damping system cleaner",
+        "Standard pack size: 5 Ltr"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Damping system cleaner"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 Ltr"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-hyclean-40-ec",
+      "name": "HyClean 40 / EC",
+      "slug": "toyo-chemical-hyclean-40-ec",
+      "sku": "PP-TC-02",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Manual wash, 40°C flash point — Packaging: 25 Ltr.",
+      "description": "artience Toyo Ink India pressroom chemical: HyClean 40 / EC. Manual wash, 40°C flash point. Available in 25 Ltr packaging.",
+      "image": "/images/catalogue/toyo-hyclean-ec.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "25 Ltr"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Manual wash, 40°C flash point"
+      ],
+      "features": [
+        "Manual wash, 40°C flash point",
+        "Standard pack size: 25 Ltr"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Manual wash, 40°C flash point"
+        },
+        {
+          "label": "Packaging",
+          "value": "25 Ltr"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-liowash-combi",
+      "name": "LioWash COMBI",
+      "slug": "toyo-chemical-liowash-combi",
+      "sku": "PP-TC-03",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "UV wash combi — Packaging: 25 Ltr.",
+      "description": "artience Toyo Ink India pressroom chemical: LioWash COMBI. UV wash combi. Available in 25 Ltr packaging.",
+      "image": "/images/catalogue/toyo-hyclean-ec.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "25 Ltr"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "UV wash combi"
+      ],
+      "features": [
+        "UV wash combi",
+        "Standard pack size: 25 Ltr"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "UV wash combi"
+        },
+        {
+          "label": "Packaging",
+          "value": "25 Ltr"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-liowash-uv-e",
+      "name": "LioWash UV E",
+      "slug": "toyo-chemical-liowash-uv-e",
+      "sku": "PP-TC-04",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "UV wash manual — Packaging: 25 Ltr.",
+      "description": "artience Toyo Ink India pressroom chemical: LioWash UV E. UV wash manual. Available in 25 Ltr packaging.",
+      "image": "/images/catalogue/toyo-hyclean-ec.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "25 Ltr"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "UV wash manual"
+      ],
+      "features": [
+        "UV wash manual",
+        "Standard pack size: 25 Ltr"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "UV wash manual"
+        },
+        {
+          "label": "Packaging",
+          "value": "25 Ltr"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-lio-iso",
+      "name": "Lio-ISO",
+      "slug": "toyo-chemical-lio-iso",
+      "sku": "PP-TC-05",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "IPA (isopropyl alcohol) — Packaging: 25 Ltr.",
+      "description": "artience Toyo Ink India pressroom chemical: Lio-ISO. IPA (isopropyl alcohol). Available in 25 Ltr packaging.",
+      "image": "/images/catalogue/toyo-hyclean-ec.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "25 Ltr"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "IPA (isopropyl alcohol)"
+      ],
+      "features": [
+        "IPA (isopropyl alcohol)",
+        "Standard pack size: 25 Ltr"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "IPA (isopropyl alcohol)"
+        },
+        {
+          "label": "Packaging",
+          "value": "25 Ltr"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-equifount",
+      "name": "Equifount",
+      "slug": "toyo-chemical-equifount",
+      "sku": "PP-TC-06",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Economy fountain solution — Packaging: 5 L.",
+      "description": "artience Toyo Ink India pressroom chemical: Equifount. Economy fountain solution. Available in 5 L packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Economy fountain solution"
+      ],
+      "features": [
+        "Economy fountain solution",
+        "Standard pack size: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Economy fountain solution"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-ballefount",
+      "name": "BalleFount",
+      "slug": "toyo-chemical-ballefount",
+      "sku": "PP-TC-07",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Fountain solution similar to Akron Gold — Packaging: 5 L.",
+      "description": "artience Toyo Ink India pressroom chemical: BalleFount. Fountain solution similar to Akron Gold. Available in 5 L packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Fountain solution similar to Akron Gold"
+      ],
+      "features": [
+        "Fountain solution similar to Akron Gold",
+        "Standard pack size: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Fountain solution similar to Akron Gold"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-dampafresh-mrc",
+      "name": "DampaFresh MRC",
+      "slug": "toyo-chemical-dampafresh-mrc",
+      "sku": "PP-TC-08",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Metering roller cleaner — Packaging: 5 L.",
+      "description": "artience Toyo Ink India pressroom chemical: DampaFresh MRC. Metering roller cleaner. Available in 5 L packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Metering roller cleaner"
+      ],
+      "features": [
+        "Metering roller cleaner",
+        "Standard pack size: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Metering roller cleaner"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-lioiso-free",
+      "name": "LioISO FREE",
+      "slug": "toyo-chemical-lioiso-free",
+      "sku": "PP-TC-09",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Alcohol substitute to be used along with BalleFount — Packaging: 5 L.",
+      "description": "artience Toyo Ink India pressroom chemical: LioISO FREE. Alcohol substitute to be used along with BalleFount. Available in 5 L packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Alcohol substitute to be used along with BalleFount"
+      ],
+      "features": [
+        "Alcohol substitute to be used along with BalleFount",
+        "Standard pack size: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Alcohol substitute to be used along with BalleFount"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-blanket-reneu-uv",
+      "name": "Blanket Reneu UV",
+      "slug": "toyo-chemical-blanket-reneu-uv",
+      "sku": "PP-TC-10",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Blanket rejuvenator for UV blankets — Packaging: 1 L.",
+      "description": "artience Toyo Ink India pressroom chemical: Blanket Reneu UV. Blanket rejuvenator for UV blankets. Available in 1 L packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "1 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Blanket rejuvenator for UV blankets"
+      ],
+      "features": [
+        "Blanket rejuvenator for UV blankets",
+        "Standard pack size: 1 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Blanket rejuvenator for UV blankets"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-blanket-reneu-plus",
+      "name": "Blanket Reneu Plus",
+      "slug": "toyo-chemical-blanket-reneu-plus",
+      "sku": "PP-TC-11",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Blanket rejuvenator for conventional blankets — Packaging: 1 L.",
+      "description": "artience Toyo Ink India pressroom chemical: Blanket Reneu Plus. Blanket rejuvenator for conventional blankets. Available in 1 L packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "1 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Blanket rejuvenator for conventional blankets"
+      ],
+      "features": [
+        "Blanket rejuvenator for conventional blankets",
+        "Standard pack size: 1 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Blanket rejuvenator for conventional blankets"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-renewfount-af",
+      "name": "RenewFount AF",
+      "slug": "toyo-chemical-renewfount-af",
+      "sku": "PP-TC-12",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Alcohol-free fountain solution — Packaging: 20 L.",
+      "description": "artience Toyo Ink India pressroom chemical: RenewFount AF. Alcohol-free fountain solution. Available in 20 L packaging.",
+      "image": "/images/catalogue/toyo-renewfount-af.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Alcohol-free fountain solution"
+      ],
+      "features": [
+        "Alcohol-free fountain solution",
+        "Standard pack size: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Alcohol-free fountain solution"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-aqualibra-web-cs",
+      "name": "AquaLibra Web CS",
+      "slug": "toyo-chemical-aqualibra-web-cs",
+      "sku": "PP-TC-13",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Coldset fountain solution — Packaging: 20 L.",
+      "description": "artience Toyo Ink India pressroom chemical: AquaLibra Web CS. Coldset fountain solution. Available in 20 L packaging.",
+      "image": "/images/catalogue/toyo-renewfount-af.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Coldset fountain solution"
+      ],
+      "features": [
+        "Coldset fountain solution",
+        "Standard pack size: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Coldset fountain solution"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-alcosolv-i",
+      "name": "AlcoSolv I",
+      "slug": "toyo-chemical-alcosolv-i",
+      "sku": "PP-TC-14",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "One-step solution, substitute of Alconil — Packaging: 20 L.",
+      "description": "artience Toyo Ink India pressroom chemical: AlcoSolv I. One-step solution, substitute of Alconil. Available in 20 L packaging.",
+      "image": "/images/catalogue/toyo-renewfount-af.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "One-step solution, substitute of Alconil"
+      ],
+      "features": [
+        "One-step solution, substitute of Alconil",
+        "Standard pack size: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "One-step solution, substitute of Alconil"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-glazeeraze",
+      "name": "GlazeEraze",
+      "slug": "toyo-chemical-glazeeraze",
+      "sku": "PP-TC-15",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Roller glaze remover — Packaging: 950 gm.",
+      "description": "artience Toyo Ink India pressroom chemical: GlazeEraze. Roller glaze remover. Available in 950 gm packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "950 gm"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Roller glaze remover"
+      ],
+      "features": [
+        "Roller glaze remover",
+        "Standard pack size: 950 gm"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Roller glaze remover"
+        },
+        {
+          "label": "Packaging",
+          "value": "950 gm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-glazeeraze-uv",
+      "name": "GlazeEraze UV",
+      "slug": "toyo-chemical-glazeeraze-uv",
+      "sku": "PP-TC-16",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "UV roller glaze remover — Packaging: 950 gm.",
+      "description": "artience Toyo Ink India pressroom chemical: GlazeEraze UV. UV roller glaze remover. Available in 950 gm packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "950 gm"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "UV roller glaze remover"
+      ],
+      "features": [
+        "UV roller glaze remover",
+        "Standard pack size: 950 gm"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "UV roller glaze remover"
+        },
+        {
+          "label": "Packaging",
+          "value": "950 gm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-caleraze",
+      "name": "CalEraze",
+      "slug": "toyo-chemical-caleraze",
+      "sku": "PP-TC-17",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Calcium glaze remover — Packaging: 1 L.",
+      "description": "artience Toyo Ink India pressroom chemical: CalEraze. Calcium glaze remover. Available in 1 L packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "1 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Calcium glaze remover"
+      ],
+      "features": [
+        "Calcium glaze remover",
+        "Standard pack size: 1 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Calcium glaze remover"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-fluence-15c-25c-35c",
+      "name": "Fluence 15C / 25C / 35C",
+      "slug": "toyo-chemical-fluence-15c-25c-35c",
+      "sku": "PP-TC-18",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Anti-set-off spray powder — Packaging: 1 kg.",
+      "description": "artience Toyo Ink India pressroom chemical: Fluence 15C / 25C / 35C. Anti-set-off spray powder. Available in 1 kg packaging.",
+      "image": "/images/catalogue/toyo-equifount.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "1 kg"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "Anti-set-off spray powder"
+      ],
+      "features": [
+        "Anti-set-off spray powder",
+        "Standard pack size: 1 kg"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "Anti-set-off spray powder"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 kg"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tc-megawash-uv-70c",
+      "name": "MEGAWASH UV 70C",
+      "slug": "toyo-chemical-megawash-uv-70c",
+      "sku": "PP-TC-19",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Toyo Chemicals",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "High-flash-point UV press wash — Packaging: 25 L.",
+      "description": "artience Toyo Ink India pressroom chemical: MEGAWASH UV 70C. High-flash-point UV press wash. Available in 25 L packaging.",
+      "image": "/images/catalogue/toyo-hyclean-ec.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "25 L"
+      ],
+      "substrates": [
+        "Offset & UV Presses"
+      ],
+      "applications": [
+        "Pressroom Maintenance",
+        "High-flash-point UV press wash"
+      ],
+      "features": [
+        "High-flash-point UV press wash",
+        "Standard pack size: 25 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Toyo Chemicals"
+        },
+        {
+          "label": "Description",
+          "value": "High-flash-point UV press wash"
+        },
+        {
+          "label": "Packaging",
+          "value": "25 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-oc-rakhi",
+      "name": "RAKHI — Sheetfed / Web Offset Ink (CMYK)",
+      "slug": "organic-coatings-rakhi-offset-ink",
+      "sku": "PP-OC-RKH",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Organic Coatings Inks",
+      "brandSlug": "organic-coatings-ltd",
+      "shortDescription": "Organic Coatings Ltd sheetfed/web CMYK process offset ink (20 kg / 7 kg).",
+      "description": "RAKHI series process CMYK (C/M/Y/K) sheetfed and web offset printing inks manufactured by Organic Coatings Ltd.",
+      "image": "/images/catalogue/organic-rakhi.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "7 kg",
+        "20 kg"
+      ],
+      "substrates": [
+        "Coated Paper",
+        "Uncoated Paper",
+        "Carton Board"
+      ],
+      "applications": [
+        "Sheetfed Offset",
+        "Web Offset"
+      ],
+      "features": [
+        "Full CMYK process set (C/M/Y/K)",
+        "Bulk 7 kg & 20 kg packaging"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Organic Coatings Inks"
+        },
+        {
+          "label": "Colours",
+          "value": "C / M / Y / K"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 kg / 7 kg"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-oc-new-superstar",
+      "name": "NEW SUPERSTAR — Sheetfed / Web Offset Ink (CMYK)",
+      "slug": "organic-coatings-new-superstar-offset-ink",
+      "sku": "PP-OC-NSS",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Organic Coatings Inks",
+      "brandSlug": "organic-coatings-ltd",
+      "shortDescription": "Organic Coatings Ltd NEW SUPERSTAR CMYK offset ink (2 kg can).",
+      "description": "NEW SUPERSTAR series process CMYK (C/M/Y/K) sheetfed and web offset printing inks manufactured by Organic Coatings Ltd in 2 kg packaging.",
+      "image": "/images/catalogue/organic-new-superstar.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg"
+      ],
+      "substrates": [
+        "Coated Paper",
+        "Uncoated Paper",
+        "Art Card"
+      ],
+      "applications": [
+        "Sheetfed Offset",
+        "Web Offset"
+      ],
+      "features": [
+        "Full CMYK process set (C/M/Y/K)",
+        "Convenient 2 kg pack size"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Organic Coatings Inks"
+        },
+        {
+          "label": "Colours",
+          "value": "C / M / Y / K"
+        },
+        {
+          "label": "Packaging",
+          "value": "2 kg"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-varnish-aquaseal",
+      "name": "Aquaseal — Over Print Varnish",
+      "slug": "chemline-varnish-aquaseal",
+      "sku": "PP-CLV-01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Chemline Varnish",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline Over print varnish.",
+      "description": "Chemline Varnish range: Aquaseal — Over Print Varnish — Over print varnish.",
+      "image": "/images/catalogue/chemline-chemicryl-drum.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper & Carton Board"
+      ],
+      "applications": [
+        "Over print varnish"
+      ],
+      "features": [
+        "Over print varnish"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Chemline Varnish"
+        },
+        {
+          "label": "Application",
+          "value": "Over print varnish"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-varnish-chemiseal",
+      "name": "Chemiseal — Over Print Varnish",
+      "slug": "chemline-varnish-chemiseal",
+      "sku": "PP-CLV-02",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Chemline Varnish",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline Over print varnish.",
+      "description": "Chemline Varnish range: Chemiseal — Over Print Varnish — Over print varnish.",
+      "image": "/images/catalogue/chemline-chemicryl-drum.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper & Carton Board"
+      ],
+      "applications": [
+        "Over print varnish"
+      ],
+      "features": [
+        "Over print varnish"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Chemline Varnish"
+        },
+        {
+          "label": "Application",
+          "value": "Over print varnish"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-varnish-aquagloss",
+      "name": "Aquagloss — Coater OPV",
+      "slug": "chemline-varnish-aquagloss",
+      "sku": "PP-CLV-03",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Chemline Varnish",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline Over print varnish for coater applications.",
+      "description": "Chemline Varnish range: Aquagloss — Coater OPV — Over print varnish for coater applications.",
+      "image": "/images/catalogue/chemline-chemicryl-drum.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper & Carton Board"
+      ],
+      "applications": [
+        "Over print varnish for coater applications"
+      ],
+      "features": [
+        "Over print varnish for coater applications"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Chemline Varnish"
+        },
+        {
+          "label": "Application",
+          "value": "Over print varnish for coater applications"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-varnish-aquamatt",
+      "name": "Aquamatt — Coater OPV",
+      "slug": "chemline-varnish-aquamatt",
+      "sku": "PP-CLV-04",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Chemline Varnish",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline Over print varnish for coater applications.",
+      "description": "Chemline Varnish range: Aquamatt — Coater OPV — Over print varnish for coater applications.",
+      "image": "/images/catalogue/chemline-chemicryl-drum.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper & Carton Board"
+      ],
+      "applications": [
+        "Over print varnish for coater applications"
+      ],
+      "features": [
+        "Over print varnish for coater applications"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Chemline Varnish"
+        },
+        {
+          "label": "Application",
+          "value": "Over print varnish for coater applications"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-varnish-pu-lamination-1k",
+      "name": "Mono-Component PU Lamination Adhesive",
+      "slug": "chemline-varnish-pu-lamination-1k",
+      "sku": "PP-CLV-05",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Chemline Varnish",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline Paper-to-film lamination (mono-component PU based).",
+      "description": "Chemline Varnish range: Mono-Component PU Lamination Adhesive — Paper-to-film lamination (mono-component PU based).",
+      "image": "/images/catalogue/chemline-chemicryl-drum.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Printed Paper & Carton Board"
+      ],
+      "applications": [
+        "Paper-to-film lamination (mono-component PU based)"
+      ],
+      "features": [
+        "Paper-to-film lamination (mono-component PU based)"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Chemline Varnish"
+        },
+        {
+          "label": "Application",
+          "value": "Paper-to-film lamination (mono-component PU based)"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-alconil",
+      "name": "AlcoNil",
+      "slug": "technova-alconil",
+      "sku": "PP-TNC-01",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova AlcoNil pressroom chemical — Packaging: 20 Ltrs.",
+      "description": "TechNova Imaging Systems offset chemical: AlcoNil. Available in 20 Ltrs packaging.",
+      "image": "/images/catalogue/technova-alconil.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 Ltrs"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 Ltrs"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 Ltrs"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-alcozap",
+      "name": "AlcoZAP",
+      "slug": "technova-alcozap",
+      "sku": "PP-TNC-02",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova AlcoZAP pressroom chemical — Packaging: 20 Ltrs.",
+      "description": "TechNova Imaging Systems offset chemical: AlcoZAP. Available in 20 Ltrs packaging.",
+      "image": "/images/catalogue/technova-alcozap.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 Ltrs"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 Ltrs"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 Ltrs"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-akron-gold",
+      "name": "Akron Gold",
+      "slug": "technova-akron-gold",
+      "sku": "PP-TNC-03",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Akron Gold pressroom chemical — Packaging: 20 Ltrs.",
+      "description": "TechNova Imaging Systems offset chemical: Akron Gold. Available in 20 Ltrs packaging.",
+      "image": "/images/catalogue/technova-akrongold.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 Ltrs"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 Ltrs"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 Ltrs"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-akron-diamond",
+      "name": "Akron Diamond",
+      "slug": "technova-akron-diamond",
+      "sku": "PP-TNC-04",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Akron Diamond pressroom chemical — Packaging: 20 Ltrs.",
+      "description": "TechNova Imaging Systems offset chemical: Akron Diamond. Available in 20 Ltrs packaging.",
+      "image": "/images/catalogue/technova-akrongold.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 Ltrs"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 Ltrs"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 Ltrs"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-artemas-wash",
+      "name": "Artemas Wash",
+      "slug": "technova-artemas-wash",
+      "sku": "PP-TNC-05",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Artemas Wash pressroom chemical — Packaging: 20 Ltrs.",
+      "description": "TechNova Imaging Systems offset chemical: Artemas Wash. Available in 20 Ltrs packaging.",
+      "image": "/images/catalogue/technova-econowash-kr.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 Ltrs"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 Ltrs"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 Ltrs"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-amber-wash",
+      "name": "Amber Wash",
+      "slug": "technova-amber-wash",
+      "sku": "PP-TNC-06",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Amber Wash pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: Amber Wash. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-econowash-kr.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-blanket-saver",
+      "name": "Blanket Saver",
+      "slug": "technova-blanket-saver",
+      "sku": "PP-TNC-07",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Blanket Saver pressroom chemical — Packaging: 250 gm.",
+      "description": "TechNova Imaging Systems offset chemical: Blanket Saver. Available in 250 gm packaging.",
+      "image": "/images/catalogue/technova-blanket-saver.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "250 gm"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 250 gm"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "250 gm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-blanket-vitaliser",
+      "name": "Blanket Vitaliser",
+      "slug": "technova-blanket-vitaliser",
+      "sku": "PP-TNC-08",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Blanket Vitaliser pressroom chemical — Packaging: 1 L.",
+      "description": "TechNova Imaging Systems offset chemical: Blanket Vitaliser. Available in 1 L packaging.",
+      "image": "/images/catalogue/technova-metkleen.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "1 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 1 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-calkleen",
+      "name": "CalKleen",
+      "slug": "technova-calkleen",
+      "sku": "PP-TNC-09",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova CalKleen pressroom chemical — Packaging: 500 ml.",
+      "description": "TechNova Imaging Systems offset chemical: CalKleen. Available in 500 ml packaging.",
+      "image": "/images/catalogue/technova-metkleen.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "500 ml"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 500 ml"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "500 ml"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-ctp-processor-cleaner-xtra",
+      "name": "CtP Processor Cleaner Xtra",
+      "slug": "technova-ctp-processor-cleaner-xtra",
+      "sku": "PP-TNC-10",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova CtP Processor Cleaner Xtra pressroom chemical — Packaging: 5 L / 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: CtP Processor Cleaner Xtra. Available in 5 L / 20 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L",
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 5 L / 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L / 20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-deepkleen-shampoo",
+      "name": "DeepKleen Shampoo",
+      "slug": "technova-deepkleen-shampoo",
+      "sku": "PP-TNC-11",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova DeepKleen Shampoo pressroom chemical — Packaging: 500 ml.",
+      "description": "TechNova Imaging Systems offset chemical: DeepKleen Shampoo. Available in 500 ml packaging.",
+      "image": "/images/catalogue/technova-metkleen.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "500 ml"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 500 ml"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "500 ml"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-domfount-powder",
+      "name": "DomFount Powder",
+      "slug": "technova-domfount-powder",
+      "sku": "PP-TNC-12",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova DomFount Powder pressroom chemical — Packaging: 300 gm.",
+      "description": "TechNova Imaging Systems offset chemical: DomFount Powder. Available in 300 gm packaging.",
+      "image": "/images/catalogue/technova-pilehi.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "300 gm"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 300 gm"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "300 gm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-econofount",
+      "name": "EconoFount",
+      "slug": "technova-econofount",
+      "sku": "PP-TNC-13",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova EconoFount pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: EconoFount. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-ultrafount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-econowash-kr",
+      "name": "EconoWash KR",
+      "slug": "technova-econowash-kr",
+      "sku": "PP-TNC-14",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova EconoWash KR pressroom chemical — Packaging: 20 L / 210 L.",
+      "description": "TechNova Imaging Systems offset chemical: EconoWash KR. Available in 20 L / 210 L packaging.",
+      "image": "/images/catalogue/technova-econowash-kr.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L",
+        "210 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L / 210 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L / 210 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-elite-ud-developer",
+      "name": "Elite UD Developer",
+      "slug": "technova-elite-ud-developer",
+      "sku": "PP-TNC-15",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Elite UD Developer pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: Elite UD Developer. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-elite-ur-replenisher",
+      "name": "Elite UR Replenisher",
+      "slug": "technova-elite-ur-replenisher",
+      "sku": "PP-TNC-16",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Elite UR Replenisher pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: Elite UR Replenisher. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-glaze-kleen",
+      "name": "Glaze Kleen",
+      "slug": "technova-glaze-kleen",
+      "sku": "PP-TNC-17",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Glaze Kleen pressroom chemical — Packaging: 250 gm.",
+      "description": "TechNova Imaging Systems offset chemical: Glaze Kleen. Available in 250 gm packaging.",
+      "image": "/images/catalogue/technova-blanket-saver.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "250 gm"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 250 gm"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "250 gm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-instakleen-uv",
+      "name": "InstaKleen UV",
+      "slug": "technova-instakleen-uv",
+      "sku": "PP-TNC-18",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova InstaKleen UV pressroom chemical — Packaging: 1 L.",
+      "description": "TechNova Imaging Systems offset chemical: InstaKleen UV. Available in 1 L packaging.",
+      "image": "/images/catalogue/technova-metkleen.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "1 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 1 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-metkleen",
+      "name": "MetKleen",
+      "slug": "technova-metkleen",
+      "sku": "PP-TNC-19",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova MetKleen pressroom chemical — Packaging: 1 L.",
+      "description": "TechNova Imaging Systems offset chemical: MetKleen. Available in 1 L packaging.",
+      "image": "/images/catalogue/technova-metkleen.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "1 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 1 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-novanol",
+      "name": "NovaNol Xtra",
+      "slug": "technova-novanol",
+      "sku": "PP-TNC-20",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova NovaNol Xtra pressroom chemical — Packaging: 5 L.",
+      "description": "TechNova Imaging Systems offset chemical: NovaNol Xtra. Available in 5 L packaging.",
+      "image": "/images/catalogue/technova-novanol-xtra.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-plate-cleaner-gp",
+      "name": "Plate Cleaner GP",
+      "slug": "technova-plate-cleaner-gp",
+      "sku": "PP-TNC-21",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Plate Cleaner GP pressroom chemical — Packaging: 5 L.",
+      "description": "TechNova Imaging Systems offset chemical: Plate Cleaner GP. Available in 5 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-starplus-u-developer",
+      "name": "StarPlus U Developer",
+      "slug": "technova-starplus-u-developer",
+      "sku": "PP-TNC-22",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova StarPlus U Developer pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: StarPlus U Developer. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-starplus-u-replenisher",
+      "name": "StarPlus U Replenisher",
+      "slug": "technova-starplus-u-replenisher",
+      "sku": "PP-TNC-23",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova StarPlus U Replenisher pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: StarPlus U Replenisher. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-superfount-plus",
+      "name": "SuperFount Plus",
+      "slug": "technova-superfount-plus",
+      "sku": "PP-TNC-24",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova SuperFount Plus pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: SuperFount Plus. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-ultrafount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-ultrafount",
+      "name": "UltraFount",
+      "slug": "technova-ultrafount",
+      "sku": "PP-TNC-25",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova UltraFount pressroom chemical — Packaging: 5 L / 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: UltraFount. Available in 5 L / 20 L packaging.",
+      "image": "/images/catalogue/technova-ultrafount.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L",
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 5 L / 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L / 20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-ultrawash",
+      "name": "UltraWash",
+      "slug": "technova-ultrawash",
+      "sku": "PP-TNC-26",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova UltraWash pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: UltraWash. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-econowash-kr.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-unifin",
+      "name": "Unifin",
+      "slug": "technova-unifin",
+      "sku": "PP-TNC-27",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Unifin pressroom chemical — Packaging: 5 L.",
+      "description": "TechNova Imaging Systems offset chemical: Unifin. Available in 5 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-uv-washes",
+      "name": "UV Washes",
+      "slug": "technova-uv-washes",
+      "sku": "PP-TNC-28",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova UV Washes pressroom chemical — Packaging: 5 L.",
+      "description": "TechNova Imaging Systems offset chemical: UV Washes. Available in 5 L packaging.",
+      "image": "/images/catalogue/technova-econowash-kr.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-uv-autowash-rf",
+      "name": "UV Autowash RF",
+      "slug": "technova-uv-autowash-rf",
+      "sku": "PP-TNC-29",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova UV Autowash RF pressroom chemical — Packaging: 5 L.",
+      "description": "TechNova Imaging Systems offset chemical: UV Autowash RF. Available in 5 L packaging.",
+      "image": "/images/catalogue/technova-econowash-kr.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "5 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 5 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-pilehi-15c-25c-35c",
+      "name": "PileHi 15C / 25C / 35C",
+      "slug": "technova-pilehi-15c-25c-35c",
+      "sku": "PP-TNC-30",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova PileHi 15C / 25C / 35C pressroom chemical — Packaging: 1 kg.",
+      "description": "TechNova Imaging Systems offset chemical: PileHi 15C / 25C / 35C. Available in 1 kg packaging.",
+      "image": "/images/catalogue/technova-pilehi.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "1 kg"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 1 kg"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 kg"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-pilehi-regular-fine",
+      "name": "PileHi Regular Fine",
+      "slug": "technova-pilehi-regular-fine",
+      "sku": "PP-TNC-31",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova PileHi Regular Fine pressroom chemical — Packaging: 1 kg.",
+      "description": "TechNova Imaging Systems offset chemical: PileHi Regular Fine. Available in 1 kg packaging.",
+      "image": "/images/catalogue/technova-pilehi.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "1 kg"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 1 kg"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "1 kg"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-developer-lsp-19",
+      "name": "Developer LSP 19",
+      "slug": "technova-developer-lsp-19",
+      "sku": "PP-TNC-32",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova Developer LSP 19 pressroom chemical — Packaging: 20 L.",
+      "description": "TechNova Imaging Systems offset chemical: Developer LSP 19. Available in 20 L packaging.",
+      "image": "/images/catalogue/technova-plate-cleaner-gp.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "20 L"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 20 L"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "20 L"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tn-chem-novadelete-p",
+      "name": "NovaDelete P",
+      "slug": "technova-novadelete-p",
+      "sku": "PP-TNC-33",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Offset Chemicals",
+      "brandSlug": "technova",
+      "shortDescription": "TechNova NovaDelete P pressroom chemical — Packaging: 100 ml.",
+      "description": "TechNova Imaging Systems offset chemical: NovaDelete P. Available in 100 ml packaging.",
+      "image": "/images/catalogue/technova-metkleen.jpg",
+      "mrpUnit": "per can",
+      "packSizes": [
+        "100 ml"
+      ],
+      "substrates": [
+        "Offset & CtP Presses"
+      ],
+      "applications": [
+        "Offset Pressroom Chemistry",
+        "Plate & Blanket Maintenance"
+      ],
+      "features": [
+        "Standard packaging: 100 ml"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Offset Chemicals"
+        },
+        {
+          "label": "Packaging",
+          "value": "100 ml"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-rb-tg",
+      "name": "TG Rubber Blanket",
+      "slug": "tg-rubber-blanket",
+      "sku": "PP-RB-TG",
+      "categorySlug": "rubber-blankets",
+      "brandSlug": "mrt-global",
+      "shortDescription": "TG compressible offset printing rubber blanket.",
+      "description": "TG rubber blanket supplied by Paras Products for commercial and packaging offset printing.",
+      "image": "/images/cat-pressroom.jpg",
+      "mrpUnit": "per blanket",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Sheetfed & Web Offset Presses"
+      ],
+      "applications": [
+        "Commercial Offset Printing",
+        "Packaging Presses"
+      ],
+      "features": [
+        "Consistent dot transfer and smash resistance"
+      ],
+      "specs": [
+        {
+          "label": "Type",
+          "value": "TG Rubber Blanket"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-rb-combi-uv",
+      "name": "COMBI UV Rubber Blanket",
+      "slug": "combi-uv-rubber-blanket",
+      "sku": "PP-RB-CUV",
+      "categorySlug": "rubber-blankets",
+      "brandSlug": "mrt-global",
+      "shortDescription": "COMBI UV rubber blanket compatible with conventional and UV ink runs.",
+      "description": "COMBI UV rubber blanket engineered for presses alternating between conventional and UV inks.",
+      "image": "/images/cat-pressroom.jpg",
+      "mrpUnit": "per blanket",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Sheetfed & Packaging Presses"
+      ],
+      "applications": [
+        "Conventional & UV Offset Printing"
+      ],
+      "features": [
+        "Combi compatibility for conventional & UV inks"
+      ],
+      "specs": [
+        {
+          "label": "Type",
+          "value": "COMBI UV Rubber Blanket"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ctp-korean",
+      "name": "Korean Offset Printing Plates",
+      "slug": "korean-offset-printing-plates",
+      "sku": "PP-CTP-KOR",
+      "categorySlug": "ctp-plates",
+      "subCategory": "Korean Plates",
+      "brandSlug": "technova",
+      "shortDescription": "Korean-grade offset printing CtP plates supplied across standard press sizes.",
+      "description": "Korean offset printing plates supplied by Paras Products for commercial sheetfed and web offset printers.",
+      "image": "/images/cat-uv-inks.jpg",
+      "mrpUnit": "per plate",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Litho-Grade Aluminium"
+      ],
+      "applications": [
+        "Commercial Offset Printing"
+      ],
+      "features": [
+        "Available across standard press formats"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Korean Plates"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-jv-hero",
+      "name": "Jubilant HERO Synthetic Resin Adhesive",
+      "slug": "jubilant-hero-synthetic-resin-adhesive",
+      "sku": "PP-JV-HERO",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Mono Cartons",
+      "brandSlug": "jivanjor-packaging-adhesives",
+      "shortDescription": "Jubilant HERO synthetic resin packaging adhesive bucket.",
+      "description": "Jubilant HERO synthetic resin adhesive for packaging and industrial paper/board bonding.",
+      "image": "/images/catalogue/jubilant-hero-adhesive.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "5 kg",
+        "50 kg",
+        "200 kg"
+      ],
+      "substrates": [
+        "Paper",
+        "Board",
+        "Cartons"
+      ],
+      "applications": [
+        "Carton Pasting",
+        "General Packaging Bonding"
+      ],
+      "features": [
+        "High-bond synthetic resin adhesive"
+      ],
+      "specs": [
+        {
+          "label": "Brand",
+          "value": "Jubilant / JIVANJOR"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-gc3560-f12-f18",
+      "name": "QUIKLOCK GC-3560F12 / F18 (Slow Speed)",
+      "slug": "chemline-quiklock-gc-3560f12-f18",
+      "sku": "PP-CL-GC1218",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Book Binding & Jelly Glues",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline jelly glue for slow-speed rigid box & hard cover book case making machines.",
+      "description": "Chemline QUIKLOCK GC-3560F12 / F18 jelly glue formulated specifically for slow-speed hard cover case making and rigid box making machines.",
+      "image": "/images/catalogue/chemline-jelly-glue.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "25 kg box"
+      ],
+      "substrates": [
+        "Rigid Board",
+        "Book Case Stock"
+      ],
+      "applications": [
+        "Slow-Speed Case Making",
+        "Rigid Box Making"
+      ],
+      "features": [
+        "Optimised open time for slow-speed machines"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "GC-3560F12 / F18"
+        },
+        {
+          "label": "Machine Speed",
+          "value": "Slow Speed"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-gc3560-f21",
+      "name": "QUIKLOCK GC-3560F21 (Medium Speed)",
+      "slug": "chemline-quiklock-gc-3560f21",
+      "sku": "PP-CL-GC21",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Book Binding & Jelly Glues",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline jelly glue for medium-speed rigid box & hard cover book case making machines.",
+      "description": "Chemline QUIKLOCK GC-3560F21 jelly glue formulated for medium-speed hard cover case making and rigid box making lines.",
+      "image": "/images/catalogue/chemline-jelly-glue.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "25 kg box"
+      ],
+      "substrates": [
+        "Rigid Board",
+        "Book Case Stock"
+      ],
+      "applications": [
+        "Medium-Speed Case Making",
+        "Rigid Box Making"
+      ],
+      "features": [
+        "Balanced setting speed for medium-speed machines"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "GC-3560F21"
+        },
+        {
+          "label": "Machine Speed",
+          "value": "Medium Speed"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-gc3560-f24",
+      "name": "QUIKLOCK GC-3560F24 (Slow Speed, 25 kg)",
+      "slug": "chemline-quiklock-gc-3560f24",
+      "sku": "PP-CL-GC24",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Book Binding & Jelly Glues",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline jelly glue GC-3560F24W6 (25 kg box) for slow-speed machines.",
+      "description": "Chemline QUIKLOCK GC-3560F24 / GC-3560F24W6 jelly glue supplied in 25 kg net weight cartons for slow-speed case making and box making.",
+      "image": "/images/catalogue/chemline-quiklock-gc3560-box.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "25 kg box"
+      ],
+      "substrates": [
+        "Rigid Board",
+        "Book Case Stock"
+      ],
+      "applications": [
+        "Slow-Speed Case Making",
+        "Rigid Box Making"
+      ],
+      "features": [
+        "25 kg sealed industrial box",
+        "Reliable tack & smooth spreading"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "GC-3560F24 / GC-3560F24W6"
+        },
+        {
+          "label": "Net Weight",
+          "value": "25.0 kg"
+        },
+        {
+          "label": "Machine Speed",
+          "value": "Slow Speed"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-cl-dl5002",
+      "name": "CHEMICRYL Lamination Adhesive DL-5002 (20X)",
+      "slug": "chemline-chemicryl-dl-5002-20x",
+      "sku": "PP-CL-DL5002",
+      "categorySlug": "packaging-adhesives-hotmelt",
+      "subCategory": "Lamination",
+      "brandSlug": "chemline",
+      "shortDescription": "Chemline CHEMICRYL DL-5002 (20X) dry lamination adhesive drum.",
+      "description": "CHEMICRYL Lamination Adhesive DL-5002 (20X) dry lamination adhesive for automatic film-to-paper/board laminating machines.",
+      "image": "/images/catalogue/chemline-chemicryl-drum.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "Drum on request"
+      ],
+      "substrates": [
+        "BOPP / PET / PVC Films",
+        "Printed Paper / Board"
+      ],
+      "applications": [
+        "Dry Lamination"
+      ],
+      "features": [
+        "DL-5002 (20X) dry lamination grade"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "DL-5002 (20X)"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-dsw-color-spiral",
+      "name": "Color Wire for Spiral",
+      "slug": "color-wire-for-spiral-binding",
+      "sku": "PP-DSW-COL",
+      "categorySlug": "stitching-wire",
+      "subCategory": "Spiral & Wire-O",
+      "brandSlug": "deuco-stitch-wire",
+      "shortDescription": "Coated colour spiral binding wire for notebooks, calendars, and diaries.",
+      "description": "Colour-coated spiral wire for commercial notebook, diary, and calendar binding.",
+      "image": "/images/catalogue/spiral-wire-o.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Notebooks, Diaries & Calendars"
+      ],
+      "applications": [
+        "Spiral Binding"
+      ],
+      "features": [
+        "Colour-coated durable finish"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Spiral & Wire-O"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-dsw-wire-o",
+      "name": "Wire-O (Double Loop Binding Wire)",
+      "slug": "wire-o-double-loop-binding-wire",
+      "sku": "PP-DSW-WO",
+      "categorySlug": "stitching-wire",
+      "subCategory": "Spiral & Wire-O",
+      "brandSlug": "deuco-stitch-wire",
+      "shortDescription": "Double-loop Wire-O binding wire for lay-flat books, diaries, and desk calendars.",
+      "description": "Wire-O double-loop binding wire supplied for commercial print finishing, calendars, and notebooks.",
+      "image": "/images/catalogue/spiral-wire-o.jpg",
+      "mrpUnit": "per box",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Calendars, Diaries, Manuals"
+      ],
+      "applications": [
+        "Wire-O Binding"
+      ],
+      "features": [
+        "Clean lay-flat binding geometry"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Spiral & Wire-O"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tp-silver-plotter",
+      "name": "Silver Plotter Paper Roll",
+      "slug": "silver-plotter-paper-roll",
+      "sku": "PP-TP-SLV",
+      "categorySlug": "plotter-paper-roll",
+      "brandSlug": "trising-papers",
+      "shortDescription": "Silver plotter paper roll for wide-format CAD and drafting plotters.",
+      "description": "Silver plotter paper roll supplied by Paras Products for commercial CAD, architecture, and drafting.",
+      "image": "/images/catalogue/klaaus-do-paper-100.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Plotter Paper"
+      ],
+      "applications": [
+        "CAD Drawings",
+        "Wide-Format Plotting"
+      ],
+      "features": [
+        "Smooth feed on wide-format plotters"
+      ],
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Silver Plotter Paper Roll"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tp-skoller-plotter",
+      "name": "Skoller Plotter Paper Roll (Trising Papers)",
+      "slug": "skoller-plotter-paper-roll-trising",
+      "sku": "PP-TP-SKL",
+      "categorySlug": "plotter-paper-roll",
+      "brandSlug": "trising-papers",
+      "shortDescription": "Skoller plotter paper roll from Trising Papers Pvt. Ltd.",
+      "description": "Skoller plotter paper roll from Trising Papers Pvt. Ltd. for engineering and architectural plotting.",
+      "image": "/images/catalogue/klaaus-do-paper-100.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Plotter Paper"
+      ],
+      "applications": [
+        "CAD Drawings",
+        "Architectural Plans"
+      ],
+      "features": [
+        "Trising Papers quality"
+      ],
+      "specs": [
+        {
+          "label": "Type",
+          "value": "Skoller Plotter Paper Roll"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-tp-photo-glossy-180",
+      "name": "KLAAUS Photo Glossy Paper Roll (180 GSM)",
+      "slug": "klaaus-photo-glossy-paper-roll-180-gsm",
+      "sku": "PP-TP-PG180",
+      "categorySlug": "plotter-paper-roll",
+      "brandSlug": "trising-papers",
+      "shortDescription": "KLAAUS 180 GSM photo glossy inkjet roll (914 mm × 30 mtr) from Trising Papers.",
+      "description": "KLAAUS Photo Glossy Paper Roll (180 GSM, 914 mm × 30 mtr) from Trising Papers Pvt. Ltd. for vivid large-format photographic prints and posters.",
+      "image": "/images/catalogue/klaaus-photo-glossy-180.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "914 mm × 30 mtr"
+      ],
+      "substrates": [
+        "Glossy Photo Paper (180 GSM)"
+      ],
+      "applications": [
+        "Photo Posters",
+        "Large-Format Graphic Prints"
+      ],
+      "features": [
+        "180 GSM high-gloss surface",
+        "914 mm × 30 mtr wide-format roll"
+      ],
+      "specs": [
+        {
+          "label": "Thickness",
+          "value": "180 GSM"
+        },
+        {
+          "label": "Roll Size",
+          "value": "914 mm × 30 mtr"
+        },
+        {
+          "label": "Brand",
+          "value": "KLAAUS (Trising Papers Pvt. Ltd.)"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-plx-tl-3d",
+      "name": "3D Thermal Lamination Film",
+      "slug": "3d-thermal-lamination-film",
+      "sku": "PP-TL-3D",
+      "categorySlug": "thermal-lamination-roll",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "30 μm 3D effect thermal lamination roll (11–13 in widths, 1/3 in core).",
+      "description": "Polyplex Sarafil 3D Thermal Lamination Film (30 micron) available in 11, 11.5, 12, 12.5, and 13 inch widths with 1/3 inch core.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "11 in",
+        "11.5 in",
+        "12 in",
+        "12.5 in",
+        "13 in"
+      ],
+      "substrates": [
+        "Printed Paper",
+        "Art Card",
+        "Carton Board"
+      ],
+      "applications": [
+        "Luxury Cartons",
+        "Covers & Decorative Packaging"
+      ],
+      "features": [
+        "30 micron 3D effect film",
+        "Core options: 1 in / 3 in"
+      ],
+      "specs": [
+        {
+          "label": "Thickness",
+          "value": "30 mic"
+        },
+        {
+          "label": "Widths (inch)",
+          "value": "11 / 11.5 / 12 / 12.5 / 13"
+        },
+        {
+          "label": "Core (inch)",
+          "value": "1 / 3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ds-chromo-90x120",
+      "name": "Chromo Digital Sticker 90×120",
+      "slug": "digital-chromo-90x120",
+      "sku": "PP-DS-02",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "Chromo Digital Sticker 90×120 — 12×18 / 13×19 in, offset sizes & roll form available.",
+      "description": "Chromo Digital Sticker 90×120 supplied by Paras Products in 12×18 in and 13×19 in digital sheets, offset sizes, and roll form.",
+      "image": "/images/catalogue/protack-pet-white.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
+      ],
+      "substrates": [
+        "Chromo Digital Sticker 90×120"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Packaging"
+      ],
+      "features": [
+        "Available in 12×18 & 13×19 in",
+        "Offset sizes & roll form available"
+      ],
+      "specs": [
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        },
+        {
+          "label": "Formats",
+          "value": "Digital sheets, offset sizes & roll form"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ds-chromo-hotmelt",
+      "name": "Chromo Sticker Hotmelt",
+      "slug": "digital-chromo-hotmelt",
+      "sku": "PP-DS-03",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "Chromo Sticker Hotmelt — 12×18 / 13×19 in, offset sizes & roll form available.",
+      "description": "Chromo Sticker Hotmelt supplied by Paras Products in 12×18 in and 13×19 in digital sheets, offset sizes, and roll form.",
+      "image": "/images/catalogue/protack-pet-white.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
+      ],
+      "substrates": [
+        "Chromo Sticker Hotmelt"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Packaging"
+      ],
+      "features": [
+        "Available in 12×18 & 13×19 in",
+        "Offset sizes & roll form available"
+      ],
+      "specs": [
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        },
+        {
+          "label": "Formats",
+          "value": "Digital sheets, offset sizes & roll form"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ds-pet-gold",
+      "name": "PET Gold Sticker",
+      "slug": "digital-pet-gold",
+      "sku": "PP-DS-04",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "PET Gold Sticker — 12×18 / 13×19 in, offset sizes & roll form available.",
+      "description": "PET Gold Sticker supplied by Paras Products in 12×18 in and 13×19 in digital sheets, offset sizes, and roll form.",
+      "image": "/images/catalogue/protack-pet-gold.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
+      ],
+      "substrates": [
+        "PET Gold Sticker"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Packaging"
+      ],
+      "features": [
+        "Available in 12×18 & 13×19 in",
+        "Offset sizes & roll form available"
+      ],
+      "specs": [
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        },
+        {
+          "label": "Formats",
+          "value": "Digital sheets, offset sizes & roll form"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ds-pet-silver-gloss",
+      "name": "PET Silver Gloss Sticker",
+      "slug": "digital-pet-silver-gloss",
+      "sku": "PP-DS-05",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "PET Silver Gloss Sticker — 12×18 / 13×19 in, offset sizes & roll form available.",
+      "description": "PET Silver Gloss Sticker supplied by Paras Products in 12×18 in and 13×19 in digital sheets, offset sizes, and roll form.",
+      "image": "/images/catalogue/protack-pet-silver.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
+      ],
+      "substrates": [
+        "PET Silver Gloss Sticker"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Packaging"
+      ],
+      "features": [
+        "Available in 12×18 & 13×19 in",
+        "Offset sizes & roll form available"
+      ],
+      "specs": [
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        },
+        {
+          "label": "Formats",
+          "value": "Digital sheets, offset sizes & roll form"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ds-pet-clear",
+      "name": "PET Clear Sticker",
+      "slug": "digital-pet-clear",
+      "sku": "PP-DS-06",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "PET Clear Sticker — 12×18 / 13×19 in, offset sizes & roll form available.",
+      "description": "PET Clear Sticker supplied by Paras Products in 12×18 in and 13×19 in digital sheets, offset sizes, and roll form.",
+      "image": "/images/catalogue/protack-pet-clear.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
+      ],
+      "substrates": [
+        "PET Clear Sticker"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Packaging"
+      ],
+      "features": [
+        "Available in 12×18 & 13×19 in",
+        "Offset sizes & roll form available"
+      ],
+      "specs": [
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        },
+        {
+          "label": "Formats",
+          "value": "Digital sheets, offset sizes & roll form"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ds-pet-white-gloss",
+      "name": "PET White Gloss Sticker",
+      "slug": "digital-pet-white-gloss",
+      "sku": "PP-DS-07",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "PET White Gloss Sticker — 12×18 / 13×19 in, offset sizes & roll form available.",
+      "description": "PET White Gloss Sticker supplied by Paras Products in 12×18 in and 13×19 in digital sheets, offset sizes, and roll form.",
+      "image": "/images/catalogue/protack-pet-white.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
+      ],
+      "substrates": [
+        "PET White Gloss Sticker"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Packaging"
+      ],
+      "features": [
+        "Available in 12×18 & 13×19 in",
+        "Offset sizes & roll form available"
+      ],
+      "specs": [
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        },
+        {
+          "label": "Formats",
+          "value": "Digital sheets, offset sizes & roll form"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-ds-kraft-sticker",
+      "name": "Kraft Sticker",
+      "slug": "digital-kraft-sticker",
+      "sku": "PP-DS-08",
+      "categorySlug": "digital-stickers-allied-products",
+      "brandSlug": "unique-labels",
+      "shortDescription": "Kraft Sticker — 12×18 / 13×19 in, offset sizes & roll form available.",
+      "description": "Kraft Sticker supplied by Paras Products in 12×18 in and 13×19 in digital sheets, offset sizes, and roll form.",
+      "image": "/images/catalogue/protack-kraft-sticker.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in",
+        "Offset sizes",
+        "Roll form"
+      ],
+      "substrates": [
+        "Kraft Sticker"
+      ],
+      "applications": [
+        "Digital Stickers",
+        "Product Labels",
+        "Short-Run Packaging"
+      ],
+      "features": [
+        "Available in 12×18 & 13×19 in",
+        "Offset sizes & roll form available"
+      ],
+      "specs": [
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        },
+        {
+          "label": "Formats",
+          "value": "Digital sheets, offset sizes & roll form"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-ohp",
+      "name": "High Transparency Film (OHP)",
+      "slug": "saraprint-high-transparency-ohp-film",
+      "sku": "PP-PET-OHP",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "75–250 mic OHP high-transparency PET film across standard sheet sizes.",
+      "description": "Polyplex Saraprint High Transparency Film (OHP) from 75 to 250 microns in 210×297, 297×420, 305×457, 330×482, and 635×914 mm. Custom sizes available for MOQ.",
+      "image": "/images/catalogue/saraprint-ohp100.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "210×297 mm",
+        "297×420 mm",
+        "305×457 mm",
+        "330×482 mm",
+        "635×914 mm"
+      ],
+      "substrates": [
+        "Transparent Polyester (OHP)"
+      ],
+      "applications": [
+        "OHP Presentations",
+        "Graphic Arts",
+        "Screen Printing"
+      ],
+      "features": [
+        "75 to 250 micron options",
+        "Customized size available for MOQ"
+      ],
+      "specs": [
+        {
+          "label": "Micron",
+          "value": "75 to 250 mic"
+        },
+        {
+          "label": "Sizes (mm)",
+          "value": "210×297 / 297×420 / 305×457 / 330×482 / 635×914"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-dlm-ntr",
+      "name": "DLM / NTR Non-Tearable PET Film",
+      "slug": "saraprint-dlm-ntr-non-tearable-pet",
+      "sku": "PP-PET-NTR",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "115 / 125 / 175 / 200 mic non-tearable digital printable PET film (12×18 / 13×19 in).",
+      "description": "DLM / NTR non-tearable digital printable PET film available in 115, 125, 175, and 200 micron gauges in 12×18 and 13×19 inch sheets. Custom sizes available for MOQ.",
+      "image": "/images/catalogue/saraprint-dlm-ntr.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in"
+      ],
+      "substrates": [
+        "Non-Tearable PET Film"
+      ],
+      "applications": [
+        "Menus",
+        "Tags",
+        "Manuals",
+        "Digital Print Jobs"
+      ],
+      "features": [
+        "115 / 125 / 175 / 200 micron",
+        "Customized size available for MOQ"
+      ],
+      "specs": [
+        {
+          "label": "Micron",
+          "value": "115 / 125 / 175 / 200 mic"
+        },
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-dove-300",
+      "name": "DOVE 300 (PP Synthetic Film)",
+      "slug": "saraprint-dove-300-pp-synthetic",
+      "sku": "PP-PET-DOVE",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "200 / 300 mic PP synthetic non-tearable digital film (12×18 / 13×19 in).",
+      "description": "DOVE 300 polypropylene synthetic non-tearable digital printable film available in 200 and 300 micron gauges (12×18 / 13×19 in).",
+      "image": "/images/catalogue/saraprint-dove.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "12×18 in",
+        "13×19 in"
+      ],
+      "substrates": [
+        "PP Synthetic Film"
+      ],
+      "applications": [
+        "Digital Printing",
+        "Cards & Tags",
+        "Menus"
+      ],
+      "features": [
+        "200 & 300 micron gauges",
+        "Customized size available for MOQ"
+      ],
+      "specs": [
+        {
+          "label": "Micron",
+          "value": "300 mic / 200 mic"
+        },
+        {
+          "label": "Size (inch)",
+          "value": "12×18 / 13×19"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-umr-master",
+      "name": "UMR / USR / ULR Polyester Master Plate",
+      "slug": "umr-usr-ulr-polyester-master-plate",
+      "sku": "PP-PET-UMR",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "100 mic double-sided polyester master plate (216×368 / 260×400 / 305×457 mm).",
+      "description": "Double-sided 100 micron polyester master plates (UMR / USR / ULR) for small and mini offset printing.",
+      "image": "/images/catalogue/saraprint-marathon-plus.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "216×368 mm",
+        "260×400 mm",
+        "305×457 mm"
+      ],
+      "substrates": [
+        "Double-Sided Polyester (100 μm)"
+      ],
+      "applications": [
+        "Small / Mini Offset Printing"
+      ],
+      "features": [
+        "Double-sided 100 micron polyester plate"
+      ],
+      "specs": [
+        {
+          "label": "Micron",
+          "value": "100 mic"
+        },
+        {
+          "label": "Sizes (mm)",
+          "value": "216×368 / 260×400 / 305×457"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-marathon-plus",
+      "name": "MARATHON PLUS Polyester Master Plate",
+      "slug": "marathon-plus-polyester-master-plate",
+      "sku": "PP-PET-MRP",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "Extra long-run 100 mic double-sided polyester master plate (up to 5000 imp.).",
+      "description": "Polyplex Saraprint MARATHON+ extra long-run double-sided polyester master plates (100 micron) for mini/small offset presses.",
+      "image": "/images/catalogue/saraprint-marathon-plus.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "216×368 mm",
+        "260×400 mm",
+        "305×457 mm"
+      ],
+      "substrates": [
+        "Double-Sided Polyester (100 μm)"
+      ],
+      "applications": [
+        "Extra Long-Run Mini Offset"
+      ],
+      "features": [
+        "100 micron double-sided extra long-run plate"
+      ],
+      "specs": [
+        {
+          "label": "Micron",
+          "value": "100 mic"
+        },
+        {
+          "label": "Sizes (mm)",
+          "value": "216×368 / 260×400 / 305×457"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-clingpro",
+      "name": "NovaLife ClingPro",
+      "slug": "technova-clingpro",
+      "sku": "PP-CLG-01",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "technova",
+      "shortDescription": "DCC / DCW / CC (Dotted Cling Clear / Cling Clear) — Size: 330 × 482 mm.",
+      "description": "TechNova NovaLife ClingPro: DCC / DCW / CC (Dotted Cling Clear / Cling Clear). Available in 330 × 482 mm.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "330 × 482 mm"
+      ],
+      "substrates": [
+        "DCC / DCW / CC (Dotted Cling Clear / Cling Clear)"
+      ],
+      "applications": [
+        "Cling Graphics",
+        "Magnetic Signage",
+        "Retail Displays"
+      ],
+      "features": [
+        "DCC / DCW / CC (Dotted Cling Clear / Cling Clear)",
+        "Size: 330 × 482 mm"
+      ],
+      "specs": [
+        {
+          "label": "Description",
+          "value": "DCC / DCW / CC (Dotted Cling Clear / Cling Clear)"
+        },
+        {
+          "label": "Size (mm)",
+          "value": "330 × 482 mm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-magnopaper",
+      "name": "NovaLife MagnoPaper",
+      "slug": "technova-magnopaper",
+      "sku": "PP-CLG-02",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "technova",
+      "shortDescription": "MAP (Magnetic Art Paper) — Size: 330 × 482 mm.",
+      "description": "TechNova NovaLife MagnoPaper: MAP (Magnetic Art Paper). Available in 330 × 482 mm.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "330 × 482 mm"
+      ],
+      "substrates": [
+        "MAP (Magnetic Art Paper)"
+      ],
+      "applications": [
+        "Cling Graphics",
+        "Magnetic Signage",
+        "Retail Displays"
+      ],
+      "features": [
+        "MAP (Magnetic Art Paper)",
+        "Size: 330 × 482 mm"
+      ],
+      "specs": [
+        {
+          "label": "Description",
+          "value": "MAP (Magnetic Art Paper)"
+        },
+        {
+          "label": "Size (mm)",
+          "value": "330 × 482 mm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-magnofilm",
+      "name": "NovaLife MagnoFilm",
+      "slug": "technova-magnofilm",
+      "sku": "PP-CLG-03",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "technova",
+      "shortDescription": "MPP (Magnetic PP Face Film) — Size: 330 × 482 mm.",
+      "description": "TechNova NovaLife MagnoFilm: MPP (Magnetic PP Face Film). Available in 330 × 482 mm.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "330 × 482 mm"
+      ],
+      "substrates": [
+        "MPP (Magnetic PP Face Film)"
+      ],
+      "applications": [
+        "Cling Graphics",
+        "Magnetic Signage",
+        "Retail Displays"
+      ],
+      "features": [
+        "MPP (Magnetic PP Face Film)",
+        "Size: 330 × 482 mm"
+      ],
+      "specs": [
+        {
+          "label": "Description",
+          "value": "MPP (Magnetic PP Face Film)"
+        },
+        {
+          "label": "Size (mm)",
+          "value": "330 × 482 mm"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pet-easycling",
+      "name": "NovaSign EasyCling",
+      "slug": "technova-easycling",
+      "sku": "PP-CLG-04",
+      "categorySlug": "pet-pp-films",
+      "brandSlug": "technova",
+      "shortDescription": "DCC / DCW / CC — Size: 1270 × 50 × 3C.",
+      "description": "TechNova NovaSign EasyCling: DCC / DCW / CC. Available in 1270 × 50 × 3C.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "1270 × 50 × 3C"
+      ],
+      "substrates": [
+        "DCC / DCW / CC"
+      ],
+      "applications": [
+        "Cling Graphics",
+        "Magnetic Signage",
+        "Retail Displays"
+      ],
+      "features": [
+        "DCC / DCW / CC",
+        "Size: 1270 × 50 × 3C"
+      ],
+      "specs": [
+        {
+          "label": "Description",
+          "value": "DCC / DCW / CC"
+        },
+        {
+          "label": "Size (mm)",
+          "value": "1270 × 50 × 3C"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-postersatin-175",
+      "name": "NS PosterSatin Paper 175",
+      "slug": "polyplex-digiprint-ns-postersatin-175",
+      "sku": "PP-PXD-01",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Poster Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS PosterSatin Paper 175 (170 gsm) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) poster media: NS PosterSatin Paper 175, thickness 170 gsm, available widths/lengths: 914×50 / 1067×50 / 1270×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "914×50",
+        "1067×50",
+        "1270×50 m"
+      ],
+      "substrates": [
+        "NS PosterSatin Paper 175"
+      ],
+      "applications": [
+        "Poster Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 170 gsm",
+        "Widths/Lengths: 914×50 / 1067×50 / 1270×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Poster Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "170 gsm"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "914×50 / 1067×50 / 1270×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-uv-latex-bannermatte-175",
+      "name": "UV Latex BannerMatte PET 175",
+      "slug": "polyplex-digiprint-uv-latex-bannermatte-175",
+      "sku": "PP-PXD-02",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Banner Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "UV Latex BannerMatte PET 175 (175 mic) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) banner media: UV Latex BannerMatte PET 175, thickness 175 mic, available widths/lengths: 914×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "914×50 m"
+      ],
+      "substrates": [
+        "UV Latex BannerMatte PET 175"
+      ],
+      "applications": [
+        "Banner Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 175 mic",
+        "Widths/Lengths: 914×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Banner Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "175 mic"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "914×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-uv-latex-bannermatte-175",
+      "name": "NS UV Latex BannerMatte PET 175",
+      "slug": "polyplex-digiprint-ns-uv-latex-bannermatte-175",
+      "sku": "PP-PXD-03",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Banner Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS UV Latex BannerMatte PET 175 (175 mic) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) banner media: NS UV Latex BannerMatte PET 175, thickness 175 mic, available widths/lengths: 1270×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "1270×50 m"
+      ],
+      "substrates": [
+        "NS UV Latex BannerMatte PET 175"
+      ],
+      "applications": [
+        "Banner Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 175 mic",
+        "Widths/Lengths: 1270×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Banner Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "175 mic"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "1270×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-uv-bannermatte-125",
+      "name": "NS UV BannerMatte PET Film 125",
+      "slug": "polyplex-digiprint-ns-uv-bannermatte-125",
+      "sku": "PP-PXD-04",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Banner Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS UV BannerMatte PET Film 125 (125 mic) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) banner media: NS UV BannerMatte PET Film 125, thickness 125 mic, available widths/lengths: 914×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "914×50 m"
+      ],
+      "substrates": [
+        "NS UV BannerMatte PET Film 125"
+      ],
+      "applications": [
+        "Banner Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 125 mic",
+        "Widths/Lengths: 914×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Banner Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "125 mic"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "914×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-ecosol-matte-190",
+      "name": "NS Eco-Sol Matte Opq PET 190 GB",
+      "slug": "polyplex-digiprint-ns-ecosol-matte-190",
+      "sku": "PP-PXD-05",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Banner Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS Eco-Sol Matte Opq PET 190 GB (190 gsm) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) banner media: NS Eco-Sol Matte Opq PET 190 GB, thickness 190 gsm, available widths/lengths: 914×50 / 1270×50 / 1370×50 / 1524×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "914×50",
+        "1270×50",
+        "1370×50",
+        "1524×50 m"
+      ],
+      "substrates": [
+        "NS Eco-Sol Matte Opq PET 190 GB"
+      ],
+      "applications": [
+        "Banner Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 190 gsm",
+        "Widths/Lengths: 914×50 / 1270×50 / 1370×50 / 1524×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Banner Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "190 gsm"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "914×50 / 1270×50 / 1370×50 / 1524×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-nj-backlit-frontprint-175",
+      "name": "NJ Backlit FrontPrint PET 175",
+      "slug": "polyplex-digiprint-nj-backlit-frontprint-175",
+      "sku": "PP-PXD-06",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Backlit Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NJ Backlit FrontPrint PET 175 (175 mic) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) backlit films: NJ Backlit FrontPrint PET 175, thickness 175 mic, available widths/lengths: 305×30 / 610×30 / 914×30 / 1270×30 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "305×30",
+        "610×30",
+        "914×30",
+        "1270×30 m"
+      ],
+      "substrates": [
+        "NJ Backlit FrontPrint PET 175"
+      ],
+      "applications": [
+        "Backlit Films",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 175 mic",
+        "Widths/Lengths: 305×30 / 610×30 / 914×30 / 1270×30 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Backlit Films"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "175 mic"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "305×30 / 610×30 / 914×30 / 1270×30 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-es-bright-white-backlit-190",
+      "name": "NS ES Bright White Backlit 190",
+      "slug": "polyplex-digiprint-ns-es-bright-white-backlit-190",
+      "sku": "PP-PXD-07",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Backlit Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS ES Bright White Backlit 190 (190 mic) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) backlit films: NS ES Bright White Backlit 190, thickness 190 mic, available widths/lengths: 940×50 / 1270×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "940×50",
+        "1270×50 m"
+      ],
+      "substrates": [
+        "NS ES Bright White Backlit 190"
+      ],
+      "applications": [
+        "Backlit Films",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 190 mic",
+        "Widths/Lengths: 940×50 / 1270×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Backlit Films"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "190 mic"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "940×50 / 1270×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-uv-latex-backlit-125",
+      "name": "NS UV Latex Backlit PET 125",
+      "slug": "polyplex-digiprint-ns-uv-latex-backlit-125",
+      "sku": "PP-PXD-08",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Backlit Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS UV Latex Backlit PET 125 (140 mic) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) backlit films: NS UV Latex Backlit PET 125, thickness 140 mic, available widths/lengths: 940×50 / 1270×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "940×50",
+        "1270×50 m"
+      ],
+      "substrates": [
+        "NS UV Latex Backlit PET 125"
+      ],
+      "applications": [
+        "Backlit Films",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 140 mic",
+        "Widths/Lengths: 940×50 / 1270×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Backlit Films"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "140 mic"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "940×50 / 1270×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-uv-latex-backlit-190",
+      "name": "NS UV Latex Backlit PET 190",
+      "slug": "polyplex-digiprint-ns-uv-latex-backlit-190",
+      "sku": "PP-PXD-09",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Backlit Films",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS UV Latex Backlit PET 190 (190 mic) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) backlit films: NS UV Latex Backlit PET 190, thickness 190 mic, available widths/lengths: 940×50 / 1270×50 / 1524×50 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "940×50",
+        "1270×50",
+        "1524×50 m"
+      ],
+      "substrates": [
+        "NS UV Latex Backlit PET 190"
+      ],
+      "applications": [
+        "Backlit Films",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 190 mic",
+        "Widths/Lengths: 940×50 / 1270×50 / 1524×50 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Backlit Films"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "190 mic"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "940×50 / 1270×50 / 1524×50 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-artistic-matte-canvas-345",
+      "name": "NS Artistic Matte Canvas 345 PC",
+      "slug": "polyplex-digiprint-ns-artistic-matte-canvas-345",
+      "sku": "PP-PXD-10",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Specialty Canvas Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS Artistic Matte Canvas 345 PC (330–360 gsm) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) specialty canvas media: NS Artistic Matte Canvas 345 PC, thickness 330–360 gsm, available widths/lengths: 914×30 / 1270×30 / 1524×30 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "914×30",
+        "1270×30",
+        "1524×30 m"
+      ],
+      "substrates": [
+        "NS Artistic Matte Canvas 345 PC"
+      ],
+      "applications": [
+        "Specialty Canvas Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 330–360 gsm",
+        "Widths/Lengths: 914×30 / 1270×30 / 1524×30 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Specialty Canvas Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "330–360 gsm"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "914×30 / 1270×30 / 1524×30 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-coated-matte-canvas-380",
+      "name": "NS Coated Matte Canvas 380 PC",
+      "slug": "polyplex-digiprint-ns-coated-matte-canvas-380",
+      "sku": "PP-PXD-11",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Specialty Canvas Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS Coated Matte Canvas 380 PC (380 gsm) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) specialty canvas media: NS Coated Matte Canvas 380 PC, thickness 380 gsm, available widths/lengths: 610 / 762 / 914 / 1067 / 1118 / 1270 / 1370 / 1524 × 30 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "610",
+        "762",
+        "914",
+        "1067",
+        "1118",
+        "1270",
+        "1370",
+        "1524 × 30 m"
+      ],
+      "substrates": [
+        "NS Coated Matte Canvas 380 PC"
+      ],
+      "applications": [
+        "Specialty Canvas Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 380 gsm",
+        "Widths/Lengths: 610 / 762 / 914 / 1067 / 1118 / 1270 / 1370 / 1524 × 30 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Specialty Canvas Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "380 gsm"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "610 / 762 / 914 / 1067 / 1118 / 1270 / 1370 / 1524 × 30 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-ns-artistic-gloss-canvas-390",
+      "name": "NS Artistic Gloss Canvas 390",
+      "slug": "polyplex-digiprint-ns-artistic-gloss-canvas-390",
+      "sku": "PP-PXD-12",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Specialty Canvas Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NS Artistic Gloss Canvas 390 (390 gsm) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) specialty canvas media: NS Artistic Gloss Canvas 390, thickness 390 gsm, available widths/lengths: 914×30 / 1270×30 / 1524×30 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "914×30",
+        "1270×30",
+        "1524×30 m"
+      ],
+      "substrates": [
+        "NS Artistic Gloss Canvas 390"
+      ],
+      "applications": [
+        "Specialty Canvas Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 390 gsm",
+        "Widths/Lengths: 914×30 / 1270×30 / 1524×30 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Specialty Canvas Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "390 gsm"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "914×30 / 1270×30 / 1524×30 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-nj-photoart-matte-canvas-400",
+      "name": "NJ PhotoArt Matte Canvas 400BW",
+      "slug": "polyplex-digiprint-nj-photoart-matte-canvas-400",
+      "sku": "PP-PXD-13",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Specialty Canvas Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NJ PhotoArt Matte Canvas 400BW (400 gsm) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) specialty canvas media: NJ PhotoArt Matte Canvas 400BW, thickness 400 gsm, available widths/lengths: 305 / 508 / 610 / 762 / 914 / 1067 / 1118 / 1270 / 1524 × 18 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "305",
+        "508",
+        "610",
+        "762",
+        "914",
+        "1067",
+        "1118",
+        "1270",
+        "1524 × 18 m"
+      ],
+      "substrates": [
+        "NJ PhotoArt Matte Canvas 400BW"
+      ],
+      "applications": [
+        "Specialty Canvas Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 400 gsm",
+        "Widths/Lengths: 305 / 508 / 610 / 762 / 914 / 1067 / 1118 / 1270 / 1524 × 18 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Specialty Canvas Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "400 gsm"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "305 / 508 / 610 / 762 / 914 / 1067 / 1118 / 1270 / 1524 × 18 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-pxd-nj-imperial-canvas-370",
+      "name": "NJ Imperial Canvas 370 PC",
+      "slug": "polyplex-digiprint-nj-imperial-canvas-370",
+      "sku": "PP-PXD-14",
+      "categorySlug": "backlit-laser-inkjet-label-face-films",
+      "subCategory": "Specialty Canvas Media",
+      "brandSlug": "polyplex-digiprint",
+      "shortDescription": "NJ Imperial Canvas 370 PC (370 gsm) — Polyplex DigiPrint (Polyplex + TechNova).",
+      "description": "Polyplex DigiPrint (Polyplex Corporation + TechNova) specialty canvas media: NJ Imperial Canvas 370 PC, thickness 370 gsm, available widths/lengths: 305 / 610 / 914 / 1118 / 1270 / 1524 × 18 m.",
+      "image": "/images/cat-print-media.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "305",
+        "610",
+        "914",
+        "1118",
+        "1270",
+        "1524 × 18 m"
+      ],
+      "substrates": [
+        "NJ Imperial Canvas 370 PC"
+      ],
+      "applications": [
+        "Specialty Canvas Media",
+        "UV / Latex / Inkjet Wide-Format"
+      ],
+      "features": [
+        "Thickness: 370 gsm",
+        "Widths/Lengths: 305 / 610 / 914 / 1118 / 1270 / 1524 × 18 m"
+      ],
+      "specs": [
+        {
+          "label": "Sub-category",
+          "value": "Specialty Canvas Media"
+        },
+        {
+          "label": "Thickness (gsm / mic)",
+          "value": "370 gsm"
+        },
+        {
+          "label": "Width(mm) × Length(m)",
+          "value": "305 / 610 / 914 / 1118 / 1270 / 1524 × 18 m"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-oth-tesamol-tape",
+      "name": "Tesamol Tape",
+      "slug": "tesamol-tape",
+      "sku": "PP-OTH-TSM",
+      "categorySlug": "other",
+      "brandSlug": "technova",
+      "shortDescription": "Tesamol tape for pressroom and print finishing applications.",
+      "description": "Tesamol industrial tape supplied by Paras Products for pressroom and commercial print operations.",
+      "image": "/images/cat-pressroom.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Pressroom Use"
+      ],
+      "applications": [
+        "Print Finishing",
+        "Pressroom Maintenance"
+      ],
+      "features": [
+        "Standard industrial pressroom roll"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-oth-protective-tape",
+      "name": "Protective Film Tape",
+      "slug": "protective-film-tape",
+      "sku": "PP-OTH-PFT",
+      "categorySlug": "other",
+      "brandSlug": "chemline",
+      "shortDescription": "Protective film tape for surface protection during printing and handling.",
+      "description": "Protective film tape supplied for safeguarding rollers, plates, and finished print surfaces.",
+      "image": "/images/cat-pressroom.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Rollers, Plates & Print Surfaces"
+      ],
+      "applications": [
+        "Surface Protection",
+        "Pressroom Safety"
+      ],
+      "features": [
+        "Protective film backing"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-oth-inkduct-film",
+      "name": "Inkduct Film",
+      "slug": "inkduct-film",
+      "sku": "PP-OTH-IDF",
+      "categorySlug": "other",
+      "brandSlug": "technova",
+      "shortDescription": "Inkduct fountain liner film for fast ink colour changeovers.",
+      "description": "Disposable inkduct film liners helping press operators perform clean, rapid ink duct changeovers with reduced wash-up time.",
+      "image": "/images/cat-pressroom.jpg",
+      "mrpUnit": "per pack",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Offset Ink Ducts"
+      ],
+      "applications": [
+        "Fast Ink Changeovers",
+        "Reduced Wash-Up Time"
+      ],
+      "features": [
+        "Quick ink duct changeover liner"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-oth-anand-damping-cloth",
+      "name": "Anand Export Damping Cloth",
+      "slug": "anand-export-damping-cloth",
+      "sku": "PP-OTH-AED",
+      "categorySlug": "other",
+      "brandSlug": "technova",
+      "shortDescription": "Anand Export dampening roller sleeve cloth for consistent water transfer.",
+      "description": "Anand Export damping cloth supplied by Paras Products since its early global partnerships for consistent dampening roller performance.",
+      "image": "/images/cat-pressroom.jpg",
+      "mrpUnit": "per roll",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Dampening Rollers"
+      ],
+      "applications": [
+        "Offset Press Dampening"
+      ],
+      "features": [
+        "Uniform water retention & release"
+      ],
+      "specs": [
+        {
+          "label": "Category",
+          "value": "Other"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T02:43:33.944Z",
+      "id": "prod-oth-viskovita-sponge",
+      "name": "Sponge — Viskovita Germany Original",
+      "slug": "viskovita-germany-original-sponge",
+      "sku": "PP-OTH-VSK",
+      "categorySlug": "other",
+      "brandSlug": "technova",
+      "shortDescription": "Genuine Viskovita Germany original viscose pressroom sponge.",
+      "description": "Original Viskovita Germany viscose sponge (Spontex) for lint-free plate wiping, dampening, and pressroom cleaning.",
+      "image": "/images/catalogue/viskovita-sponge.jpg",
+      "mrpUnit": "per piece",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Offset Plates & Pressroom Surfaces"
+      ],
+      "applications": [
+        "Plate Cleaning",
+        "Pressroom Wiping"
+      ],
+      "features": [
+        "Original German Viskovita viscose sponge"
+      ],
+      "specs": [
+        {
+          "label": "Origin",
+          "value": "Germany"
+        },
+        {
+          "label": "Brand",
+          "value": "Viskovita (Spontex)"
+        }
+      ]
     }
   ],
   "documents": [

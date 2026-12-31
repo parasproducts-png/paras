@@ -1651,9 +1651,15 @@ export function AdminDashboardClient({
                       <option value="UV Inks & Coatings" />
                       <option value="Water-Based Flexo Inks" />
                       <option value="LED-UV Flexo Inks" />
+                      <option value="Ink for Woven Bags" />
+                      <option value="Toyo Chemicals" />
+                      <option value="Organic Coatings Inks" />
+                      <option value="Chemline Varnish" />
+                      <option value="Offset Chemicals" />
                       <option value="Thermal Plates" />
                       <option value="Violet Plates" />
                       <option value="UV Plates" />
+                      <option value="Korean Plates" />
                       <option value="Lamination" />
                       <option value="Mono Cartons" />
                       <option value="Litho Lamination (Fluting)" />
@@ -1662,10 +1668,17 @@ export function AdminDashboardClient({
                       <option value="Book Binding & Jelly Glues" />
                       <option value="Food Barrier Coatings" />
                       <option value="Industrial Tapes" />
+                      <option value="Round Wire" />
+                      <option value="Flat Wire" />
+                      <option value="Spools & Reels" />
+                      <option value="Spiral & Wire-O" />
                       <option value="Laser Printer Films" />
                       <option value="Backlit Films" />
                       <option value="Label Face Films" />
                       <option value="Inkjet Films" />
+                      <option value="Poster Media" />
+                      <option value="Banner Media" />
+                      <option value="Specialty Canvas Media" />
                     </datalist>
                   </label>
                   <label className="text-[12.5px] font-semibold text-ink">
