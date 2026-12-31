@@ -3,7 +3,6 @@ import path from "node:path";
 import { NextResponse, type NextRequest } from "next/server";
 import { readDb, UPLOADS_DIR } from "@/lib/db";
 import { buildBrandedPdf } from "@/lib/pdf";
-import { formatINR } from "@/lib/utils";
 
 export async function GET(
   _req: NextRequest,
@@ -76,12 +75,7 @@ export async function GET(
           ["SKU Code", linkedProduct.sku],
           ["Category", category?.name || linkedProduct.categorySlug],
           ["Authorised Channel Partner", brand?.name || linkedProduct.brandSlug],
-          [
-            "Indicative MRP",
-            linkedProduct.showMrp && linkedProduct.indicativeMrp !== null
-              ? `${formatINR(linkedProduct.indicativeMrp)} ${linkedProduct.mrpUnit} (Rough estimate, excl. GST)`
-              : "Price on Request (Custom B2B Quote)",
-          ],
+          ["Pricing", "Price on Request (Formal B2B Quote, excl. GST)"],
           ["Dispatch / Lead Time", linkedProduct.leadTime],
           ["Pack Sizes", linkedProduct.packSizes.join(", ")],
         ],
@@ -109,9 +103,7 @@ export async function GET(
         lines: ["Complete snapshot of featured and standard industrial printing products supplied by Paras Products."],
         keyValues: db.products.map((p) => [
           `${p.sku}  ${p.name.slice(0, 26)}`,
-          p.showMrp && p.indicativeMrp !== null
-            ? `Indicative: ${formatINR(p.indicativeMrp)} ${p.mrpUnit}`
-            : "Price on Request",
+          "Price on Request",
         ]),
       });
     } else {

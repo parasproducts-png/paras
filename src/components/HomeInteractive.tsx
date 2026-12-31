@@ -3,7 +3,6 @@
 import { useState } from "react";
 import { ProductCard } from "./ProductCard";
 import { QuoteModal, type QuoteTarget } from "./QuoteModal";
-import { formatINR } from "@/lib/utils";
 import type { BrandPartner, Category, Product } from "@/lib/types";
 
 export function FeaturedProductsSection({
@@ -74,10 +73,6 @@ export function FeaturedProductsSection({
                   productId: p.id,
                   productName: p.name,
                   productSku: p.sku,
-                  indicativeMrpShown:
-                    p.showMrp && p.indicativeMrp !== null
-                      ? `${formatINR(p.indicativeMrp)} ${p.mrpUnit}`
-                      : undefined,
                 })
               }
             />

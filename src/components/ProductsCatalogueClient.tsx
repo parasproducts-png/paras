@@ -5,7 +5,6 @@ import { useSearchParams, useRouter } from "next/navigation";
 import { RiSearchLine, RiEqualizerLine, RiCloseLine } from "@remixicon/react";
 import { ProductCard } from "./ProductCard";
 import { QuoteModal, type QuoteTarget } from "./QuoteModal";
-import { formatINR } from "@/lib/utils";
 import type { BrandPartner, Category, Product } from "@/lib/types";
 
 const PREFERRED_SUB_ORDER = [
@@ -68,7 +67,7 @@ export function ProductsCatalogueClient({
   const [category, setCategory] = useState(initialCategory);
   const [subCategory, setSubCategory] = useState(initialSub);
   const [brand, setBrand] = useState(initialBrand);
-  const [sort, setSort] = useState<"featured" | "name" | "price-asc" | "price-desc">("featured");
+  const [sort, setSort] = useState<"featured" | "name">("featured");
   const [quoteTarget, setQuoteTarget] = useState<QuoteTarget | null>(null);
 
   const updateUrl = (nextCat: string, nextBrand: string, nextSub = "all") => {
@@ -117,9 +116,7 @@ export function ProductsCatalogueClient({
 
     return [...list].sort((a, b) => {
       if (sort === "featured") return Number(b.featured) - Number(a.featured) || a.name.localeCompare(b.name);
-      if (sort === "name") return a.name.localeCompare(b.name);
-      if (sort === "price-asc") return (a.indicativeMrp ?? 999999) - (b.indicativeMrp ?? 999999);
-      return (b.indicativeMrp ?? -1) - (a.indicativeMrp ?? -1);
+      return a.name.localeCompare(b.name);
     });
   }, [products, category, subCategory, brand, query, sort]);
 
@@ -195,8 +192,6 @@ export function ProductsCatalogueClient({
             >
               <option value="featured">Sort: Featured</option>
               <option value="name">Name (A to Z)</option>
-              <option value="price-asc">MRP: Low to high</option>
-              <option value="price-desc">MRP: High to low</option>
             </select>
           </div>
         </div>
@@ -321,10 +316,6 @@ export function ProductsCatalogueClient({
                     productId: p.id,
                     productName: p.name,
                     productSku: p.sku,
-                    indicativeMrpShown:
-                      p.showMrp && p.indicativeMrp !== null
-                        ? `${formatINR(p.indicativeMrp)} ${p.mrpUnit}`
-                        : undefined,
                   })
                 }
               />

@@ -133,10 +133,10 @@ export const initialDatabase: Database = {
     },
     {
       "id": "br-technova",
-      "name": "TechNova Imaging",
+      "name": "TechNova DPM",
       "slug": "technova",
       "origin": "India",
-      "tagline": "Digital Print Media & Prepress Consumables",
+      "tagline": "Now Polyplex Digiprint Pvt. Ltd. — Prepress, CtP & Pressroom Chemistry",
       "description": "Associated since 2016 in the digital print media segment, supplying NovaLife synthetic substrates, NovaJet wide-format media, and offset chemistry.",
       "specialties": [
         "Digital Media",
@@ -150,10 +150,10 @@ export const initialDatabase: Database = {
     },
     {
       "id": "br-polyplex",
-      "name": "Polyplex Corporation Ltd.",
+      "name": "Polyplex Digiprint Pvt. Ltd.",
       "slug": "polyplex-digiprint",
       "origin": "India",
-      "tagline": "Non-Tearable Synthetic Films & Specialty Substrates",
+      "tagline": "Formerly Polyplex Corp. Ltd. — Saraprint PET, Thermal Lamination & Films",
       "description": "Associated since 2010 for coated polyester (PET) and polypropylene (PP) synthetic digital print films engineered for tear resistance and crisp adhesion.",
       "specialties": [
         "Saraprint PET",
@@ -277,10 +277,10 @@ export const initialDatabase: Database = {
       "shortDescription": "High-density sheetfed process ink set with rapid setting, superior gloss retention, and sharp halftone reproduction.",
       "description": "Engineered for high-speed multi-colour sheetfed presses running coated art paper, matt paper, and folding box board. Delivers balanced ink-water tolerance, minimal dot gain, and fast work-and-turn backup with exceptional rub resistance for commercial catalogues and premium cartons.",
       "image": "/images/catalogue/toyo-leoman-black.jpg",
-      "indicativeMrp": 680,
+      "indicativeMrp": null,
       "mrpUnit": "per kg",
-      "showMrp": true,
-      "mrpNote": "Rough estimate (excl. GST). Final B2B rate varies by shade (K/C/M/Y), order tonnage & press contract.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "1 kg",
         "2 kg",
@@ -348,10 +348,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Low-odour, food-packaging compliant sheetfed offset ink formulated for pharma and FMCG secondary cartons.",
       "description": "Developed specifically for food, confectionery, and pharmaceutical carton converters requiring strict odour control and low migration profiles. Offers clean printing across long continuous press runs with consistent colour density.",
       "image": "/images/catalogue/toyo-gt-plus-magenta.jpg",
-      "indicativeMrp": 940,
+      "indicativeMrp": null,
       "mrpUnit": "per kg",
-      "showMrp": true,
-      "mrpNote": "Indicative MRP estimate (excl. GST). Custom quotation provided for monthly blanket contracts.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "1 kg Can",
         "2.5 kg Can",
@@ -412,10 +412,10 @@ export const initialDatabase: Database = {
       "shortDescription": "High-bond polyurethane toluene-free rotogravure ink series for PET, BOPP, and snack lamination pouches.",
       "description": "Formulated without toluene or ketone hazards to meet modern food packaging safety norms. Provides superb printability at high press speeds (250–350 m/min) with low solvent retention and strong extrusion & solventless lamination bond strength.",
       "image": "/images/catalogue/toyo-lioflex-aqua-green.jpg",
-      "indicativeMrp": 420,
+      "indicativeMrp": null,
       "mrpUnit": "per kg",
-      "showMrp": true,
-      "mrpNote": "Rough estimate for standard process colours (excl. GST). White & metallics quoted separately.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "20 kg Pail",
         "25 kg Carboy",
@@ -477,10 +477,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Low-VOC water-based flexographic ink tailored for kraft liners, master cartons, and e-commerce shippers.",
       "description": "Delivers bold solid coverage and crisp barcode readability on recycled kraft, bleached white-top liners, and corrugated boards. Fast drying with excellent wet-rub resistance and clean anilox release.",
       "image": "/images/catalogue/toyo-lioflex-aqua-green.jpg",
-      "indicativeMrp": 295,
+      "indicativeMrp": null,
       "mrpUnit": "per kg",
-      "showMrp": true,
-      "mrpNote": "Rough estimate (excl. GST). Drum orders receive tiered bulk pricing.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "25 kg Drum",
         "50 kg Drum",
@@ -537,10 +537,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Instant-curing LED-UV (385–395 nm) ink designed for non-absorbent plastic films, metallic boards, and tight turnarounds.",
       "description": "Maximise press productivity with zero powder spray and instant dry-to-touch output. Compatible with modern LED-UV curing arrays and H-UV retrofits across commercial and packaging presses.",
       "image": "/images/catalogue/toyo-instacure-111-black.jpg",
-      "indicativeMrp": 1650,
+      "indicativeMrp": null,
       "mrpUnit": "per kg",
-      "showMrp": true,
-      "mrpNote": "Indicative MRP estimate (excl. GST). Request quote for complete CMYK + Opaque White kit.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "1 kg UV-Shielded Can",
         "2.5 kg Can"
@@ -597,10 +597,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Brilliant mirror-like metallic gold (871/874) and silver (877) specialty inks for luxury packaging and festive editions.",
       "description": "Leafing-grade micro-milled metallic pigments suspended in a high-gloss carrier vehicle to achieve dramatic foil-like brilliance directly on press without hot-foil tooling costs.",
       "image": "/images/catalogue/toyo-instacure-111-white.jpg",
-      "indicativeMrp": 2150,
+      "indicativeMrp": null,
       "mrpUnit": "per kg",
-      "showMrp": true,
-      "mrpNote": "Rough estimate for Rich Gold / Silver (excl. GST). Custom metallic Pantone blends via Ink Matching Centre.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "500 g Tin",
         "1 kg Can",
@@ -658,10 +658,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Waterproof, tear-resistant coated polyester sheets engineered for dry-toner laser & HP Indigo production presses.",
       "description": "Dual-side matte coated PET substrate that combines crisp photographic reproduction with extreme mechanical durability. Resists moisture, grease, chemicals, and repeated handling without lamination.",
       "image": "/images/cat-print-media.jpg",
-      "indicativeMrp": 1850,
+      "indicativeMrp": null,
       "mrpUnit": "per 100-sheet pack",
-      "showMrp": true,
-      "mrpNote": "Estimate for 175 micron (13x19 in) pack, excl. GST. Multiple thicknesses available.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "100 Sheets (12×18 in)",
         "100 Sheets (13×19 in)",
@@ -715,10 +715,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Precision-converted paper and filmic self-adhesive sheets for high-vibrancy short-run product labels.",
       "description": "High-tack acrylic permanent adhesive paired with lay-flat release liners ensures clean die-cutting and bubble-free application across cosmetics, pharma vials, food jars, and logistics barcodes.",
       "image": "/images/cat-print-media.jpg",
-      "indicativeMrp": 1420,
+      "indicativeMrp": null,
       "mrpUnit": "per 100-sheet pack",
-      "showMrp": true,
-      "mrpNote": "Rough estimate (excl. GST) for 13×19 in gloss paper/PVC grades.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "100 Sheets (12×18 in)",
         "100 Sheets (13×19 in)",
@@ -775,10 +775,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Precision 4-ply compressible rubber offset blanket engineered for razor-sharp solids and minimal smash recovery time.",
       "description": "Ideal for mixed commercial and heavy packaging carton runs. Features a micro-ground buffing surface that minimizes dot gain, releases sheets effortlessly, and resists swelling against both conventional and UV washes.",
       "image": "/images/cat-pressroom.jpg",
-      "indicativeMrp": 4850,
+      "indicativeMrp": null,
       "mrpUnit": "per sq. mtr (barred extra)",
-      "showMrp": true,
-      "mrpNote": "Rough estimate per sq. meter. Custom barring available for Heidelberg, Komori, Roland & KBA.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "Cut-to-Size Barred Blanket",
         "Master Roll (10 m / 25 m)"
@@ -830,10 +830,10 @@ export const initialDatabase: Database = {
       "shortDescription": "High-flash-point water-miscible press wash delivering rapid ink solvency with minimal roller swelling.",
       "description": "Safe, economical manual and automatic blanket & roller wash engineered for high-volume commercial pressrooms. Cleans stubborn dried ink pigments rapidly while protecting rubber elastomers and extending blanket life.",
       "image": "/images/cat-pressroom.jpg",
-      "indicativeMrp": 245,
+      "indicativeMrp": null,
       "mrpUnit": "per litre",
-      "showMrp": true,
-      "mrpNote": "Rough estimate (excl. GST). 200L barrel pricing offers substantial B2B savings.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "5 Litre Jerrycan",
         "20 Litre Drum",
@@ -888,10 +888,10 @@ export const initialDatabase: Database = {
       "shortDescription": "Fast-drying inline water-based gloss coating offering crystal clarity, zero yellowing, and strong rub protection.",
       "description": "Designed for inline chamber-doctor-blade and two-roller coating units on sheetfed offset presses. Provides fast block-free stacking, vibrant gloss pop over dark solids, and clean foil-stamp / glue-flap receptivity.",
       "image": "/images/cat-liquid-inks.jpg",
-      "indicativeMrp": 265,
+      "indicativeMrp": null,
       "mrpUnit": "per kg",
-      "showMrp": true,
-      "mrpNote": "Rough estimate (excl. GST). Also available in Satin Matte & Soft-Touch Velvet grades.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "25 kg Drum",
         "50 kg Drum",
@@ -949,10 +949,10 @@ export const initialDatabase: Database = {
       "shortDescription": "High-speed two-component solventless polyurethane adhesive for food-grade flexible packaging laminates.",
       "description": "Built for modern high-output solventless laminators processing PET, BOPP, metallised films, aluminium foil, and PE. Fast curing kinetics enable quick slitting turnaround with zero primary aromatic amine migration risks.",
       "image": "/images/cat-liquid-inks.jpg",
-      "indicativeMrp": 360,
+      "indicativeMrp": null,
       "mrpUnit": "per kg (set)",
-      "showMrp": true,
-      "mrpNote": "Rough estimate per blended kg set (excl. GST). Call for tanker/drum contract rates.",
+      "showMrp": false,
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "20 kg A + 16 kg B Pails",
         "200 kg Drum Pair"
@@ -1013,7 +1013,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "1 kg",
         "2 kg",
@@ -1066,19 +1066,19 @@ export const initialDatabase: Database = {
     },
     {
       "id": "prod-toyo-weboffset",
-      "name": "Web Offset Ink",
+      "name": "WT Black — Web Offset Ink (Newspaper)",
       "slug": "toyo-web-offset-ink",
       "sku": "PP-TI-WO02",
       "categorySlug": "inks-and-varnish",
       "subCategory": "Conventional Inks",
       "brandSlug": "artience-toyo-ink",
-      "shortDescription": "High-mileage conventional web offset inks delivering rapid setting, clean dot sharpness, and stable ink-water balance.",
+      "shortDescription": "artience NEWSKING WT Black web offset ink for newspaper segment (20 kg).",
       "description": "Conventional web offset ink series from artience Toyo Ink India designed for high-speed web presses requiring consistent colour density, clean dot reproduction, fast setting, blocking resistance, and reliable rub performance.",
       "image": "/images/catalogue/toyo-newsking-black.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "20 kg"
       ],
@@ -1101,23 +1101,15 @@ export const initialDatabase: Database = {
       "specs": [
         {
           "label": "Sub-category",
-          "value": "Conventional Inks — Web Offset"
+          "value": "Conventional Inks — Web Ink"
         },
         {
-          "label": "Formulation",
-          "value": "Mineral Oil & Cobalt Free"
+          "label": "Colour / Segment",
+          "value": "WT Black — For newspaper segment"
         },
         {
-          "label": "Regulatory Compliance",
-          "value": "ROHS, Phthalate Free, EN 71-3, PFOA & PFOS"
-        },
-        {
-          "label": "Chemical Standards",
-          "value": "REACH SVHC, Cobalt Free, MOAH/MOSH"
-        },
-        {
-          "label": "Industry Norms",
-          "value": "IS 15495:2020, EN 14582 Halogen Compliance, ISO 2846-1"
+          "label": "Packaging",
+          "value": "20 kg"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -1135,13 +1127,13 @@ export const initialDatabase: Database = {
       "categorySlug": "inks-and-varnish",
       "subCategory": "Conventional Inks",
       "brandSlug": "artience-toyo-ink",
-      "shortDescription": "High-pigmentation spot color conventional offset inks for brand colours, solid coverage, and custom Pantone matching.",
+      "shortDescription": "Spot colours: Royal Blue, Vivid Green, Fire Orange, India Red, Gloria Red, Violet, Gold & Mixing White.",
       "description": "Conventional spot color ink portfolio from artience Toyo Ink India suited for exact brand colour reproduction and solid packaging areas. Delivers strong pigmentation, gloss retention, rapid setting, and rub resistance. Custom matched shades available via Paras Ink Matching Centre.",
       "image": "/images/catalogue/toyo-spot-colour-shelf.jpg",
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1164,23 +1156,11 @@ export const initialDatabase: Database = {
       "specs": [
         {
           "label": "Sub-category",
-          "value": "Conventional Inks — Spot Color"
+          "value": "Conventional Inks — Spot Colour"
         },
         {
-          "label": "Formulation",
-          "value": "Mineral Oil & Cobalt Free"
-        },
-        {
-          "label": "Regulatory Compliance",
-          "value": "ROHS, Phthalate Free, EN 71-3, PFOA & PFOS"
-        },
-        {
-          "label": "Chemical Standards",
-          "value": "REACH SVHC, Cobalt Free, MOAH/MOSH"
-        },
-        {
-          "label": "Industry Norms",
-          "value": "IS 15495:2020, EN 14582 Halogen Compliance, ISO 2846-1"
+          "label": "Available Colours",
+          "value": "Royal Blue, Vivid Green, Fire Orange, India Red, Gloria Red, Violet, Gold, Mixing White"
         }
       ],
       "leadTime": "Confirm availability on enquiry",
@@ -1204,7 +1184,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per litre",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1262,7 +1242,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per litre",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1320,7 +1300,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per litre",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1378,7 +1358,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1447,7 +1427,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "20 kg"
       ],
@@ -1506,7 +1486,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "20 kg"
       ],
@@ -1567,7 +1547,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1626,7 +1606,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1684,7 +1664,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per blanket",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1770,7 +1750,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per blanket",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1853,7 +1833,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per blanket",
       "showMrp": false,
-      "mrpNote": "Price and packaging quantity on request. Contact Paras Products for B2B quotation and formal dispatch timelines.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "0.50 mm",
         "0.70 mm",
@@ -1922,7 +1902,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -1984,7 +1964,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2057,7 +2037,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2119,7 +2099,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2196,7 +2176,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2269,7 +2249,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2325,7 +2305,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2397,7 +2377,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2470,7 +2450,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2535,7 +2515,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per plate",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation and available plate sizes/gauges.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -2608,7 +2588,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -2672,7 +2652,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -2735,7 +2715,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -2798,7 +2778,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -2861,7 +2841,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "5 kg",
         "50 kg",
@@ -2926,7 +2906,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -2991,7 +2971,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3052,7 +3032,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3115,7 +3095,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3175,7 +3155,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3237,7 +3217,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3300,7 +3280,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3366,7 +3346,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3430,7 +3410,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3490,7 +3470,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3552,7 +3532,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3611,7 +3591,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in 50 kg & 200 kg drums (JIVANJOR Packaging Adhesive catalogue). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "50 kg Drum",
         "200 kg Drum"
@@ -3671,7 +3651,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -3730,7 +3710,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -3788,7 +3768,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -3853,7 +3833,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price and pack quantity on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -3913,7 +3893,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "Custom cutting sizes & log rolls on request"
       ],
@@ -3973,7 +3953,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "Custom cutting sizes & log rolls on request"
       ],
@@ -4032,7 +4012,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -4090,7 +4070,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -4144,7 +4124,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "Multiple widths on request"
       ],
@@ -4197,7 +4177,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -4256,7 +4236,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/cut sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "Multiple widths on request"
       ],
@@ -4313,7 +4293,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "2 kg",
         "3 kg",
@@ -4387,7 +4367,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "2 kg",
         "3 kg",
@@ -4459,7 +4439,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per kg",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "2 kg",
         "3 kg",
@@ -4520,7 +4500,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per spool",
       "showMrp": false,
-      "mrpNote": "Price on request. Available in plastic spools (2, 3, 4, 5, 10, 15, 40 & 90 kg) and coils (2–50 kg). Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "2 kg",
         "3 kg",
@@ -4597,7 +4577,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -4653,7 +4633,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -4709,7 +4689,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll sizes on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "610 mm × 45 mtr"
       ],
@@ -4765,7 +4745,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "11 in",
         "11.5 in",
@@ -4819,7 +4799,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "11 in",
         "11.5 in",
@@ -4873,7 +4853,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "11 in",
         "11.5 in",
@@ -4927,7 +4907,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "11 in",
         "11.5 in",
@@ -4981,7 +4961,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "11 in",
         "11.5 in",
@@ -5035,7 +5015,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "11 in",
         "11.5 in",
@@ -5089,7 +5069,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per pack",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "12×18 in",
         "13×19 in",
@@ -5141,7 +5121,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per pack",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "210×297 mm",
         "297×420 mm"
@@ -5193,7 +5173,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -5251,7 +5231,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -5310,7 +5290,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "Popular sheet & roll sizes on request"
       ],
@@ -5361,7 +5341,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per pack",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -5410,7 +5390,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per roll",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "On request"
       ],
@@ -5463,7 +5443,7 @@ export const initialDatabase: Database = {
       "indicativeMrp": null,
       "mrpUnit": "per pack",
       "showMrp": false,
-      "mrpNote": "Price and roll/sheet dimensions on request. Contact Paras Products for B2B quotation.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "packSizes": [
         "216×368 mm",
         "254×381 mm",
@@ -5521,19 +5501,19 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": true,
       "inStock": true,
       "updatedAt": "2026-12-31T02:43:33.944Z",
       "id": "prod-toyo-woven-yale-cyan",
-      "name": "Toyo King TK RD-Yale Cyan (Woven Bags)",
+      "name": "TK RO-YALE — Woven Bag Ink (5 kg)",
       "slug": "toyo-king-tk-rd-yale-cyan-woven-bags",
       "sku": "PP-TI-WB01",
       "categorySlug": "inks-and-varnish",
       "subCategory": "Ink for Woven Bags",
       "brandSlug": "artience-toyo-ink",
-      "shortDescription": "artience Toyo King specialty ink formulated for woven bags (5 kg pack).",
+      "shortDescription": "artience Toyo King TK RO-YALE specialty ink formulated for woven bags (5 kg).",
       "description": "artience Toyo King TK RD-Yale Cyan ink supplied by Paras Products for woven bag printing applications.",
       "image": "/images/catalogue/toyo-yale-cyan-woven.jpg",
       "mrpUnit": "per kg",
@@ -5568,7 +5548,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5616,7 +5596,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5664,7 +5644,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5712,7 +5692,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5760,7 +5740,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5808,7 +5788,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5856,7 +5836,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5904,7 +5884,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -5952,7 +5932,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6000,7 +5980,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6048,7 +6028,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6096,7 +6076,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6144,7 +6124,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6192,7 +6172,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6240,7 +6220,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6288,7 +6268,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6336,7 +6316,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6384,7 +6364,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6432,7 +6412,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6480,7 +6460,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": true,
       "inStock": true,
@@ -6531,7 +6511,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6581,7 +6561,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6623,7 +6603,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6665,7 +6645,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6707,7 +6687,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6749,7 +6729,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6791,7 +6771,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6834,7 +6814,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6877,7 +6857,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6920,7 +6900,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -6963,7 +6943,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7006,7 +6986,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7049,7 +7029,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7092,7 +7072,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7135,7 +7115,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7178,7 +7158,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7222,7 +7202,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7265,7 +7245,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7308,7 +7288,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7351,7 +7331,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7395,7 +7375,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7438,7 +7418,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7481,7 +7461,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7524,7 +7504,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7567,7 +7547,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7610,7 +7590,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7653,7 +7633,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7696,7 +7676,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7739,7 +7719,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7782,7 +7762,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7825,7 +7805,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7869,7 +7849,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7912,7 +7892,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7955,7 +7935,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -7998,7 +7978,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8041,7 +8021,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8084,7 +8064,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8127,7 +8107,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8170,7 +8150,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8213,7 +8193,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8251,7 +8231,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8288,7 +8268,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8326,7 +8306,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8369,7 +8349,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8413,7 +8393,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8457,7 +8437,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8506,7 +8486,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8545,7 +8525,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8583,7 +8563,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8621,7 +8601,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8659,7 +8639,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8697,7 +8677,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": true,
       "inStock": true,
@@ -8744,7 +8724,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8797,7 +8777,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8844,7 +8824,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8891,7 +8871,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8938,7 +8918,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -8985,7 +8965,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9032,7 +9012,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9079,7 +9059,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9126,7 +9106,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9174,7 +9154,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9220,7 +9200,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9265,7 +9245,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9308,7 +9288,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": true,
       "inStock": true,
@@ -9351,7 +9331,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9395,7 +9375,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9439,7 +9419,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9483,7 +9463,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9527,7 +9507,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9577,7 +9557,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9625,7 +9605,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9673,7 +9653,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9721,7 +9701,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9772,7 +9752,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9823,7 +9803,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9872,7 +9852,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9921,7 +9901,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -9971,7 +9951,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10021,7 +10001,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10076,7 +10056,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10126,7 +10106,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10182,7 +10162,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10235,7 +10215,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10273,7 +10253,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10311,7 +10291,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
@@ -10349,20 +10329,20 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": false,
       "inStock": true,
       "updatedAt": "2026-12-31T02:43:33.944Z",
       "id": "prod-oth-anand-damping-cloth",
-      "name": "Anand Export Damping Cloth",
+      "name": "Anand Export Plusch Damping Cloth",
       "slug": "anand-export-damping-cloth",
       "sku": "PP-OTH-AED",
       "categorySlug": "other",
       "brandSlug": "technova",
-      "shortDescription": "Anand Export dampening roller sleeve cloth for consistent water transfer.",
+      "shortDescription": "Lint-free, durable Anand Export Plusch damping cloth.",
       "description": "Anand Export damping cloth supplied by Paras Products since its early global partnerships for consistent dampening roller performance.",
-      "image": "/images/cat-pressroom.jpg",
+      "image": "/images/catalogue/anand-export-damping-cloth.jpg",
       "mrpUnit": "per roll",
       "packSizes": [
         "On request"
@@ -10386,7 +10366,7 @@ export const initialDatabase: Database = {
     {
       "indicativeMrp": null,
       "showMrp": false,
-      "mrpNote": "Price on request. Contact Paras Products for B2B quotation and bulk contract pricing.",
+      "mrpNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
       "leadTime": "Confirm availability on enquiry",
       "featured": true,
       "inStock": true,
@@ -10422,6 +10402,649 @@ export const initialDatabase: Database = {
         {
           "label": "Brand",
           "value": "Viskovita (Spontex)"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-bhadra",
+      "name": "TK Bhadra — Sheetfed Offset Ink",
+      "slug": "toyo-tk-bhadra-sheetfed-ink",
+      "sku": "PP-TI-BHADRA",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Maplitho / Paper Board Grade D sheetfed offset ink (5 kg pack).",
+      "description": "artience Toyo King TK Bhadra conventional sheetfed offset ink — Maplitho / Paper Board Grade D ink (5 kg). Manufactured in compliance with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3 standards.",
+      "image": "/images/catalogue/toyo-bhadra-s-black.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "5 kg"
+      ],
+      "substrates": [
+        "Maplitho",
+        "Paper Board"
+      ],
+      "applications": [
+        "Sheetfed Offset",
+        "Paper Board Printing"
+      ],
+      "features": [
+        "Grade D ink for Maplitho / Paper Board",
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Maplitho / Paper Board — Grade D"
+        },
+        {
+          "label": "Packaging",
+          "value": "5 kg"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-gt-plus",
+      "name": "TK GT PL-US — Sheetfed Offset Ink",
+      "slug": "toyo-tk-gt-pl-us-sheetfed-ink",
+      "sku": "PP-TI-GTPLUS",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Maplitho / Paper Board Grade C sheetfed offset ink (2 kg pack).",
+      "description": "artience Toyo King TK GT PL-US conventional sheetfed offset ink — Maplitho / Paper Board Grade C ink (2 kg). Compliant with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3.",
+      "image": "/images/catalogue/toyo-gt-plus-magenta.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg"
+      ],
+      "substrates": [
+        "Maplitho",
+        "Paper Board"
+      ],
+      "applications": [
+        "Sheetfed Offset",
+        "Carton Board Printing"
+      ],
+      "features": [
+        "Grade C ink for Maplitho / Paper Board",
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Maplitho / Paper Board — Grade C"
+        },
+        {
+          "label": "Packaging",
+          "value": "2 kg"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-in-tense",
+      "name": "TK IN-TENSE — Sheetfed Offset Ink",
+      "slug": "toyo-tk-in-tense-sheetfed-ink",
+      "sku": "PP-TI-INTENSE",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Art Paper Grade B sheetfed offset ink (2 kg pack).",
+      "description": "artience Toyo King TK IN-TENSE conventional sheetfed offset ink — Art Paper Grade B ink (2 kg). Compliant with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3.",
+      "image": "/images/catalogue/toyo-intense-cyan.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg"
+      ],
+      "substrates": [
+        "Art Paper",
+        "Coated Stock"
+      ],
+      "applications": [
+        "Sheetfed Commercial Printing"
+      ],
+      "features": [
+        "Grade B ink for Art Paper",
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Art Paper — Grade B"
+        },
+        {
+          "label": "Packaging",
+          "value": "2 kg"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-hy-pack",
+      "name": "TK HY PA-CK — Sheetfed Offset Ink",
+      "slug": "toyo-tk-hy-pa-ck-sheetfed-ink",
+      "sku": "PP-TI-HYPACK",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Art Paper Grade B sheetfed offset ink (2 kg pack).",
+      "description": "artience Toyo King TK HY PA-CK conventional sheetfed offset ink — Art Paper Grade B ink (2 kg). Compliant with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3.",
+      "image": "/images/catalogue/toyo-hy-pack-cyan.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg"
+      ],
+      "substrates": [
+        "Art Paper",
+        "Packaging Board"
+      ],
+      "applications": [
+        "Sheetfed Offset",
+        "Packaging Printing"
+      ],
+      "features": [
+        "Grade B ink for Art Paper",
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Art Paper — Grade B"
+        },
+        {
+          "label": "Packaging",
+          "value": "2 kg"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-leoman",
+      "name": "TK Leoman — Premium Sheetfed Offset Ink",
+      "slug": "toyo-tk-leoman-sheetfed-ink",
+      "sku": "PP-TI-LEOMAN",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Premium Art Paper Grade A sheetfed offset ink (1 kg pack).",
+      "description": "artience Toyo King TK Leoman conventional sheetfed offset ink — Premium Art Paper Grade A ink. Compliant with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3.",
+      "image": "/images/catalogue/toyo-leoman-black.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "1 kg",
+        "2 kg"
+      ],
+      "substrates": [
+        "Premium Art Paper",
+        "Art Card"
+      ],
+      "applications": [
+        "High-End Commercial Printing",
+        "Catalogues & Books"
+      ],
+      "features": [
+        "Grade A ink for Premium Art Paper",
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Premium Art Paper — Grade A"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-jpn",
+      "name": "TK JPN — Premium Sheetfed Offset Ink",
+      "slug": "toyo-tk-jpn-sheetfed-ink",
+      "sku": "PP-TI-JPN",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Premium Art Paper Grade A sheetfed offset ink.",
+      "description": "artience Toyo King TK JPN conventional sheetfed offset ink — Premium Art Paper Grade A ink. Compliant with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3.",
+      "image": "/images/catalogue/toyo-jpn-yellow.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Premium Art Paper"
+      ],
+      "applications": [
+        "Premium Sheetfed Offset"
+      ],
+      "features": [
+        "Grade A ink for Premium Art Paper",
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Premium Art Paper — Grade A"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-nxt",
+      "name": "TK NXT — Premium Sheetfed Offset Ink",
+      "slug": "toyo-tk-nxt-sheetfed-ink",
+      "sku": "PP-TI-NXT",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Premium Art Paper Grade A sheetfed offset ink.",
+      "description": "artience Toyo King TK NXT conventional sheetfed offset ink — Premium Art Paper Grade A ink. Compliant with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3.",
+      "image": "/images/catalogue/toyo-intense-cyan.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Premium Art Paper"
+      ],
+      "applications": [
+        "Premium Sheetfed Offset"
+      ],
+      "features": [
+        "Grade A ink for Premium Art Paper",
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Grade",
+          "value": "Premium Art Paper — Grade A"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-radiant",
+      "name": "TK RA-DIANT — Toy-Safe Offset Ink",
+      "slug": "toyo-tk-ra-diant-offset-ink",
+      "sku": "PP-TI-RADIANT",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Heavy-metal migration compliant sheetfed ink formulated for toys (EN 71-3).",
+      "description": "artience Toyo King TK RA-DIANT formulated specifically for toys and heavy-metal migration compliance under EN 71-3, ROHS, SVHC Free, IS 15495:2020, and ISO 2846-1.",
+      "image": "/images/catalogue/toyo-spot-colour-shelf.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Toy Packaging",
+        "Board & Art Paper"
+      ],
+      "applications": [
+        "Toys & Heavy-Metal Migration Sensitive Packaging"
+      ],
+      "features": [
+        "For toys — heavy-metal migration compliant",
+        "EN 71-3, ROHS, SVHC Free, IS 15495:2020, ISO 2846-1"
+      ],
+      "specs": [
+        {
+          "label": "Application",
+          "value": "For Toys — Heavy Metal Migration"
+        },
+        {
+          "label": "Standards",
+          "value": "EN 71-3, ROHS, SVHC Free, IS 15495:2020, ISO 2846-1"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-tk-mx-hue",
+      "name": "TK MX HUE — MAX Offset Ink",
+      "slug": "toyo-tk-mx-hue-max-offset-ink",
+      "sku": "PP-TI-MXHUE",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "Conventional Inks",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "High-strength conventional offset ink compliant with IS 15495:2020, ISO 2846-1 & EN 71-3.",
+      "description": "artience Toyo King TK MX HUE – MAX OFFSET conventional offset ink compliant with ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, and EN 71-3 test standards.",
+      "image": "/images/catalogue/toyo-spot-colour-shelf.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "On request"
+      ],
+      "substrates": [
+        "Art Paper",
+        "Carton Board"
+      ],
+      "applications": [
+        "Commercial Offset",
+        "Packaging"
+      ],
+      "features": [
+        "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+      ],
+      "specs": [
+        {
+          "label": "Series",
+          "value": "TK MX HUE – MAX OFFSET"
+        },
+        {
+          "label": "Standards",
+          "value": "ROHS, SVHC Free, IS 15495:2020, ISO 2846-1, EN 71-3"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-uv-duct-matt",
+      "name": "UV Duct Matt Varnish",
+      "slug": "toyo-uv-duct-matt-varnish",
+      "sku": "PP-TI-UVDM",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "UV Inks & Coatings",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Duct-application UV matt varnish (BC/BGA/ESPLUS/WTW/Other, 2 kg pack).",
+      "description": "artience Toyo Ink UV Duct Matt varnish for duct application across BC / BGA / ESPLUS / WTW / Other grades (2 kg pack).",
+      "image": "/images/catalogue/toyo-uv-111-gloss-texture.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg"
+      ],
+      "substrates": [
+        "Coated Paper & Carton Board"
+      ],
+      "applications": [
+        "Duct UV Matt Coating"
+      ],
+      "features": [
+        "Grades: BC / BGA / ESPLUS / WTW / Other"
+      ],
+      "specs": [
+        {
+          "label": "Application",
+          "value": "DUCT"
+        },
+        {
+          "label": "Grades",
+          "value": "BC / BGA / ESPLUS / WTW / Other"
+        },
+        {
+          "label": "Packaging",
+          "value": "2 kg"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-uv-texture-gloss",
+      "name": "UV Texture Gloss Coating & Varnish",
+      "slug": "toyo-uv-texture-gloss",
+      "sku": "PP-TI-UVTG",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "UV Inks & Coatings",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "UV texture gloss for Coater (GT/BPF/WTW, 20 kg) & Duct (BG/Other, 2 kg).",
+      "description": "artience Toyo Ink UV Texture Gloss — available for Coater application (GT / BPF / WTW / Other, 20 kg) and Duct application (BG / Other, 2 kg).",
+      "image": "/images/catalogue/toyo-uv-111-gloss-texture.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg (Duct)",
+        "20 kg (Coater)"
+      ],
+      "substrates": [
+        "Coated Paper & Carton Board"
+      ],
+      "applications": [
+        "Coater UV Texture Gloss",
+        "Duct UV Texture Gloss"
+      ],
+      "features": [
+        "Coater: GT/BPF/WTW/Other (20 kg)",
+        "Duct: BG/Other (2 kg)"
+      ],
+      "specs": [
+        {
+          "label": "Coater Grade (20 kg)",
+          "value": "GT / BPF / WTW / Other"
+        },
+        {
+          "label": "Duct Grade (2 kg)",
+          "value": "BG / Other"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-uv-gloss",
+      "name": "UV Gloss Coating & Varnish",
+      "slug": "toyo-uv-gloss-coating-varnish",
+      "sku": "PP-TI-UVGL",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "UV Inks & Coatings",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "UV Gloss for Coater (GC/UV/RC Varnish, 20 kg) & Duct (Gloss OP Varnish, 2 kg).",
+      "description": "artience Toyo Ink UV Gloss — available for Coater (GC IN / UV / RC Varnish / Other, 20 kg) and Duct (Gloss OP Varnish / Other, 2 kg).",
+      "image": "/images/catalogue/toyo-uv-111-gloss-texture.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg (Duct)",
+        "20 kg (Coater)"
+      ],
+      "substrates": [
+        "Coated Paper & Carton Board"
+      ],
+      "applications": [
+        "Coater UV Gloss",
+        "Duct Gloss OP Varnish"
+      ],
+      "features": [
+        "Coater: GC IN/UV/RC Varnish (20 kg)",
+        "Duct: Gloss OP Varnish (2 kg)"
+      ],
+      "specs": [
+        {
+          "label": "Coater Grade (20 kg)",
+          "value": "GC IN / UV / RC Varnish / Other"
+        },
+        {
+          "label": "Duct Grade (2 kg)",
+          "value": "Gloss OP Varnish / Other"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": false,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-uv-matt-feel",
+      "name": "UV Matt Feel Coating & Varnish",
+      "slug": "toyo-uv-matt-feel",
+      "sku": "PP-TI-UVMF",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "UV Inks & Coatings",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "Coater Feel (Flexo Matt, 20 kg) & Duct Feel (ES Plus, 2 kg).",
+      "description": "artience Toyo Ink UV Matt Feel — tactile soft-matt feel available for Coater Feel (Flexo Matt, 20 kg) and Duct Feel (ES Plus, 2 kg).",
+      "image": "/images/catalogue/toyo-uv-111-gloss-texture.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "2 kg (Duct Feel)",
+        "20 kg (Coater Feel)"
+      ],
+      "substrates": [
+        "Luxury Cartons & Art Card"
+      ],
+      "applications": [
+        "Coater Matt Feel",
+        "Duct Matt Feel"
+      ],
+      "features": [
+        "Coater Feel: Flexo Matt (20 kg)",
+        "Duct Feel: ES Plus (2 kg)"
+      ],
+      "specs": [
+        {
+          "label": "Coater Feel (20 kg)",
+          "value": "Flexo Matt"
+        },
+        {
+          "label": "Duct Feel (2 kg)",
+          "value": "ES Plus"
+        }
+      ]
+    },
+    {
+      "indicativeMrp": null,
+      "showMrp": false,
+      "mrpNote": "Get quotation for availability, pack quantities, and bulk B2B supply.",
+      "leadTime": "Confirm availability on enquiry",
+      "featured": true,
+      "inStock": true,
+      "updatedAt": "2026-12-31T17:17:39.158Z",
+      "id": "prod-toyo-instacure-111",
+      "name": "Instacure 111 UV Ink (C/M/Y/K)",
+      "slug": "toyo-instacure-111-uv-ink",
+      "sku": "PP-TI-IC111",
+      "categorySlug": "inks-and-varnish",
+      "subCategory": "UV Inks & Coatings",
+      "brandSlug": "artience-toyo-ink",
+      "shortDescription": "FLASH DRY Instacure 111 UV CMYK ink — also available for duct-to-duct transfer.",
+      "description": "artience Toyo Ink FLASH DRY Instacure 111 UV Ink (C/M/Y/K). Also available for duct-to-duct transfer applications.",
+      "image": "/images/catalogue/toyo-instacure-111-black.jpg",
+      "mrpUnit": "per kg",
+      "packSizes": [
+        "1 kg",
+        "2 kg"
+      ],
+      "substrates": [
+        "Non-Absorbent Board",
+        "Synthetic Films",
+        "Coated Stock"
+      ],
+      "applications": [
+        "UV Offset Printing",
+        "Duct-to-Duct Transfer"
+      ],
+      "features": [
+        "Available in C/M/Y/K",
+        "Duct-to-duct transfer compatible"
+      ],
+      "specs": [
+        {
+          "label": "Colours",
+          "value": "C / M / Y / K"
+        },
+        {
+          "label": "Transfer",
+          "value": "Available for duct-to-duct transfer also"
         }
       ]
     }
@@ -10566,7 +11189,7 @@ export const initialDatabase: Database = {
     "addressLine2": "Authorised Distribution & Ink Matching Centre",
     "cityStatePin": "India",
     "businessHours": "Mon – Sat: 10:30 AM – 8:30 PM IST",
-    "gstNote": "GSTIN: 23ACDPV6502B1Z2. Indicative MRP figures are rough estimates excluding applicable GST & freight. Final B2B pricing is confirmed via formal quotation. Government Tenders accepted. Delivery available across India.",
+    "gstNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
     "stats": [
       {
         "value": "30",

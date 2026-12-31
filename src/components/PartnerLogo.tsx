@@ -5,6 +5,11 @@ const marks = new Map([
   ["technova", "technova.jpg"],
   ["polyplex-digiprint", "polyplex-digiprint.png"],
   ["chemline", "chemline.jpg"],
+  ["organic-coatings-ltd", "organic-coatings-ltd.jpg"],
+  ["deuco-stitch-wire", "deuco-stitch-wire.jpg"],
+  ["trising-papers", "trising-papers.png"],
+  ["unique-labels", "unique-labels.png"],
+  ["jivanjor-packaging-adhesives", "jivanjor-packaging-adhesives.jpg"],
 ]);
 
 // The adjacent label already supplies the accessible brand name.

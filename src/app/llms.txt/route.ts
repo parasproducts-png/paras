@@ -1,6 +1,5 @@
 import { readDb } from "@/lib/db";
 import { getSiteUrl, toAbsoluteUrl } from "@/lib/seo";
-import { formatINR } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
@@ -14,7 +13,7 @@ export async function GET() {
     "",
     `> ${settings.tagline}. Founded in ${settings.foundedYear} by Mr. Narendra Vishwakarma (${settings.yearsExperienceLabel} years of experience). B2B catalogue and quotation portal for printing inks, pressroom consumables, digital print media, and custom Pantone Ink Matching Centre in India.`,
     "",
-    "Note: This is a B2B catalogue and enquiry website, not an e-commerce checkout. Indicative MRPs are rough estimates excluding GST; final pricing is confirmed via formal quotation.",
+    "Note: This is a B2B catalogue and enquiry website, not an e-commerce checkout. Pricing is confirmed via formal quotation (excl. GST).",
     "",
     "## Key Pages",
     `- [Home](${baseUrl}/): Overview of product divisions, authorised brand partners, Ink Kitchen, and RFQ channels.`,
@@ -32,10 +31,9 @@ export async function GET() {
     ),
     "",
     "## Featured & Catalogued Products",
-    ...products.map((p) => {
-      const mrp = p.showMrp && p.indicativeMrp !== null ? `${formatINR(p.indicativeMrp)} ${p.mrpUnit} (excl. GST, indicative)` : "Price on request";
-      return `- [${p.name} (${p.sku})](${toAbsoluteUrl(`/products/${p.slug}`)}): ${p.shortDescription} | ${mrp}`;
-    }),
+    ...products.map(
+      (p) => `- [${p.name} (${p.sku})](${toAbsoluteUrl(`/products/${p.slug}`)}): ${p.shortDescription} | Price on request`
+    ),
     "",
     "## Full Technical Reference",
     `- [llms-full.txt](${toAbsoluteUrl("/llms-full.txt")}): Detailed product specifications, substrates, Ink Matching Centre workflow, authorised channel partners, and technical documents.`,

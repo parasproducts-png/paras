@@ -143,7 +143,6 @@ export function Footer({
                 <span className="font-mono text-ink-2">GSTIN: {settings.gstNumber}</span>.{" "}
               </>
             ) : null}
-            Indicative MRPs exclude GST. Final B2B pricing is confirmed by formal quotation.{" "}
             {settings.businessHours}.
           </p>
 

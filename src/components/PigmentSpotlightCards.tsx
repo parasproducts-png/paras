@@ -36,7 +36,7 @@ const ITEMS: PinCardItem[] = [
     tone: "emerald",
     title: "Print with confidence",
     description:
-      "Offset, flexo, gravure, LED-UV inks, digital media, and pressroom consumables with indicative MRP.",
+      "Offset, flexo, gravure, LED-UV inks, digital media, and pressroom consumables ready for quotation.",
     footer: "Full catalogue",
     href: "/products",
     icon: RiStackLine,

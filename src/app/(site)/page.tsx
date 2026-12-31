@@ -128,7 +128,7 @@ export default async function HomePage() {
             {[
               { icon: RiShieldCheckLine, title: "Authorised supply", desc: "Authorised channel partners with sealed lots and Govt Tender readiness." },
               { icon: RiFlaskLine, title: "Ink Matching Centre", desc: "Spectrophotometric Pantone matching verified to ΔE under 1.0." },
-              { icon: RiFileTextLine, title: "Indicative MRP and RFQ", desc: "Rough estimates on each SKU, paired with formal bulk quotes." },
+              { icon: RiFileTextLine, title: "Formal B2B quotations", desc: "Technical specs on every SKU, paired with tailored bulk quotes." },
               { icon: RiTruckLine, title: "Delivery across India", desc: "Reliable dispatch across India on core ink sets and pressroom stock." },
             ].map((item) => (
               <div data-stagger-item key={item.title} className="ink-feature border-t border-rule pt-4 sm:pt-5">
@@ -199,7 +199,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Featured products with indicative MRP */}
+      {/* Featured products */}
       <section className="border-t border-rule bg-paper py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div data-aos="ink-title">
@@ -207,7 +207,7 @@ export default async function HomePage() {
               Featured formulations
             </h2>
             <p className="mt-2 max-w-[54ch] text-[14.5px] leading-relaxed text-ink-2 sm:mt-3 sm:text-[16px]">
-              Indicative MRP estimates exclude GST. Request a formal quotation for volume slab pricing.
+              Explore specifications and request a formal quotation for volume slab pricing.
             </p>
           </div>
 
@@ -449,7 +449,7 @@ export default async function HomePage() {
       <AnswerBlocks
         id="buyers-faq"
         heading="Frequently asked questions"
-        subheading="Direct answers on product supply, indicative MRP pricing, custom shade matching, and technical documentation."
+        subheading="Direct answers on product supply, B2B quotations, custom shade matching, and technical documentation."
         items={[
           {
             question: "What does Paras Products supply?",

@@ -202,6 +202,44 @@ export default async function AboutPage() {
           </div>
         </div>
 
+        {/* Shop & Godown Gallery */}
+        <div id="gallery" className="mt-20 scroll-mt-24">
+          <h2 data-aos="ink-title" className="text-3xl font-bold tracking-[-0.02em] text-ink">
+            Our shop &amp; godown gallery
+          </h2>
+          <p className="mt-2 max-w-[54ch] text-[15px] text-ink-2">
+            Real stock shelves, ready-to-dispatch drums, adhesives, and sealed ink cartons at Paras Products.
+          </p>
+          <div className="mt-8 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+            {[
+              { src: "/images/gallery/ink-stock-shelves-01.jpg", caption: "Spot colour & commercial ink stock shelves" },
+              { src: "/images/gallery/ink-stock-shelves-02.jpg", caption: "artience Toyo Ink specialty tins" },
+              { src: "/images/gallery/godown-artience-cartons.jpg", caption: "Sealed artience ink cartons in godown" },
+              { src: "/images/gallery/godown-chemline-stock.jpg", caption: "Chemline hotmelt & adhesive dispatch rack" },
+              { src: "/images/gallery/godown-drums-chemicals.jpg", caption: "Pressroom chemical carboys & ink buckets" },
+            ].map((item) => (
+              <figure
+                key={item.src}
+                className="surface-card overflow-hidden rounded-2xl"
+              >
+                <div className="aspect-[4/3] overflow-hidden bg-paper-2">
+                  <img
+                    src={item.src}
+                    alt={item.caption}
+                    width={640}
+                    height={480}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
+                  />
+                </div>
+                <figcaption className="px-3.5 py-2.5 text-[12.5px] font-medium text-ink-2 sm:px-4 sm:py-3 sm:text-[13.5px]">
+                  {item.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+
         {/* Philosophy & Looking Ahead */}
         <div className="mt-20 grid gap-8 lg:grid-cols-2">
           <div className="surface-card p-7 sm:p-9">
@@ -236,7 +274,7 @@ export default async function AboutPage() {
                 {[
                   "Offset, flexo, web, digital and LED-UV expertise",
                   "Custom Ink Matching Centre (Pantone®)",
-                  "Indicative MRPs paired with contract rates",
+                  "Custom B2B quotations & contract rates",
                   "Downloadable TDS and safety sheets",
                 ].map((pt) => (
                   <li key={pt} className="flex items-center gap-2">

@@ -25,9 +25,7 @@ export function ProductDetailActions({
 
   const waUrl = buildWhatsAppUrl(
     whatsappNumber,
-    `Hello Paras Products, I would like a B2B quotation for:\nProduct: ${productName}\nSKU: ${productSku}${
-      indicativeMrpShown ? `\nShown indicative MRP: ${indicativeMrpShown}` : ""
-    }\nPlease share bulk pricing, TDS and dispatch timeline.`
+    `Hello Paras Products, I would like a B2B quotation for:\nProduct: ${productName}\nSKU: ${productSku}\nPlease share bulk pricing, TDS and dispatch timeline.`
   );
 
   return (
@@ -38,7 +36,7 @@ export function ProductDetailActions({
         className="btn-primary w-full gap-2 px-6 text-[14px]"
       >
         <RiChatQuoteLine className="h-4 w-4" />
-        Request custom quotation
+        Get quotation
       </button>
 
       <div className="grid grid-cols-2 gap-3">

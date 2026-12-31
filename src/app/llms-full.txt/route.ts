@@ -1,6 +1,5 @@
 import { readDb } from "@/lib/db";
 import { getSiteUrl, toAbsoluteUrl } from "@/lib/seo";
-import { formatINR } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
 
@@ -38,7 +37,6 @@ export async function GET() {
     ...products.map((p) => {
       const brand = brands.find((b) => b.slug === p.brandSlug);
       const cat = categories.find((c) => c.slug === p.categorySlug);
-      const mrp = p.showMrp && p.indicativeMrp !== null ? `${formatINR(p.indicativeMrp)} ${p.mrpUnit} (indicative, excl. GST)` : "Price on request";
       const specLines = p.specs.map((s) => `  - ${s.label}: ${s.value}`).join("\n");
       return [
         `### ${p.name}`,
@@ -46,7 +44,7 @@ export async function GET() {
         `- URL: ${toAbsoluteUrl(`/products/${p.slug}`)}`,
         `- Division: ${cat?.name || p.categorySlug}`,
         `- Brand: ${brand?.name || p.brandSlug}`,
-        `- Indicative Pricing: ${mrp}`,
+        `- Pricing: Price on request (formal B2B quotation, excl. GST)`,
         `- Availability: ${p.inStock ? "In Stock" : "Made to Order / Pre-Order"} (${p.leadTime})`,
         `- Pack Sizes: ${p.packSizes.join(", ")}`,
         `- Substrates: ${p.substrates.join(", ")}`,

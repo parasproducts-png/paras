@@ -78,7 +78,7 @@ export default async function ProductsPage() {
           Product catalogue
         </h1>
         <p className="mt-3 max-w-[54ch] text-[16px] leading-relaxed text-ink-2">
-          Indicative MRPs exclude GST. Request a formal quotation for bulk rates.
+          Browse technical specifications and request a formal B2B quotation for bulk rates.
         </p>
       </PageFilm>
 
@@ -96,6 +96,12 @@ export default async function ProductsPage() {
           whatsappNumber={db.settings.whatsappNumber}
         />
       </Suspense>
+
+      <div className="mx-auto max-w-[1440px] px-4 pt-6 sm:px-6 lg:px-8">
+        <p className="rounded-xl border border-rule bg-paper-2 px-5 py-4 text-[12.5px] leading-relaxed text-muted">
+          <strong className="font-semibold text-ink-2">Note:</strong> All third-party brand names, trademarks, logos, product images and descriptions belong to their respective owners and are used with their permission or authorisation, wherever applicable. We do not claim ownership of third-party intellectual property. Product specifications and information are subject to change without prior notice. All trademarks are acknowledged as the property of their respective owners.
+        </p>
+      </div>
     </div>
   );
 }

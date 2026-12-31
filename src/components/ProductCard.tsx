@@ -4,7 +4,7 @@ import { useId } from "react";
 import Link from "next/link";
 import { RiChatQuoteLine } from "@remixicon/react";
 import { PartnerLogo } from "./PartnerLogo";
-import { formatINR, safeImageSrc } from "@/lib/utils";
+import { safeImageSrc } from "@/lib/utils";
 import type { BrandPartner, Category, Product } from "@/lib/types";
 
 // Match droplet framing to photos that actually show liquid/paste ink or paint.
@@ -65,11 +65,6 @@ export function ProductCard({
   brand?: BrandPartner;
   onRequestQuote?: (product: Product) => void;
 }) {
-  const mrpLabel =
-    product.showMrp && product.indicativeMrp !== null
-      ? `${formatINR(product.indicativeMrp)} ${product.mrpUnit}`
-      : null;
-
   const imageSrc = safeImageSrc(product.image);
   const isRealPackPhoto = imageSrc.startsWith("/images/catalogue/");
   const dropTone = INK_DROP_IMAGE_TONES[imageSrc];
@@ -234,14 +229,7 @@ export function ProductCard({
         </p>
 
         <div className="mt-auto w-full pt-3 sm:pt-4">
-          <div className="flex flex-col items-center gap-0.5 border-t border-dashed border-rule pt-2.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-3 sm:pt-3.5 sm:text-left">
-            <span className="text-[11px] text-muted sm:text-[12px]">Indicative MRP</span>
-            <span className="font-mono text-[12.5px] font-semibold tabular-nums text-accent sm:text-[14px]">
-              {mrpLabel || "On request"}
-            </span>
-          </div>
-
-          <div className="mt-2.5 flex flex-col gap-1.5 sm:mt-4 sm:flex-row sm:items-center sm:gap-2.5">
+          <div className="flex flex-col gap-1.5 border-t border-dashed border-rule pt-2.5 sm:flex-row sm:items-center sm:gap-2.5 sm:pt-3.5">
             <Link
               href={`/products/${product.slug}`}
               className="btn-secondary min-h-[34px] w-full px-2.5 text-[12px] sm:min-h-[40px] sm:w-auto sm:flex-1 sm:px-3 sm:text-[13px]"
@@ -255,7 +243,7 @@ export function ProductCard({
                 className="btn-primary min-h-[34px] w-full gap-1 px-2.5 text-[12px] sm:min-h-[40px] sm:w-auto sm:gap-1.5 sm:px-4 sm:text-[13px]"
               >
                 <RiChatQuoteLine className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
-                Quote
+                Get quote
               </button>
             ) : (
               <Link
@@ -263,7 +251,7 @@ export function ProductCard({
                 className="btn-primary min-h-[34px] w-full gap-1 px-2.5 text-[12px] sm:min-h-[40px] sm:w-auto sm:gap-1.5 sm:px-4 sm:text-[13px]"
               >
                 <RiChatQuoteLine className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />
-                Quote
+                Get quote
               </Link>
             )}
           </div>

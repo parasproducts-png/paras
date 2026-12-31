@@ -15,11 +15,10 @@ import {
 import { readDb } from "@/lib/db";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductDetailActions } from "@/components/ProductDetailActions";
-import { formatINR, safeImageSrc } from "@/lib/utils";
+import { safeImageSrc } from "@/lib/utils";
 import {
   buildBreadcrumbJsonLd,
   buildPageMetadata,
-  getSiteUrl,
   safeJsonLd,
   toAbsoluteUrl,
 } from "@/lib/seo";
@@ -77,12 +76,6 @@ export default async function ProductDetailPage({
     .filter((p) => p.id !== product.id && (p.categorySlug === product.categorySlug || p.brandSlug === product.brandSlug))
     .slice(0, 3);
 
-  const mrpShown =
-    product.showMrp && product.indicativeMrp !== null
-      ? `${formatINR(product.indicativeMrp)} ${product.mrpUnit}`
-      : undefined;
-
-  const baseUrl = getSiteUrl();
   const productUrl = toAbsoluteUrl(`/products/${product.slug}`);
   const breadcrumbJsonLd = buildBreadcrumbJsonLd([
     { name: "Home", path: "/" },
@@ -120,24 +113,6 @@ export default async function ProductDetailPage({
             encodingFormat: "application/pdf",
             url: toAbsoluteUrl(`/api/documents/${doc.id}/download`),
           })),
-        }
-      : {}),
-    ...(product.showMrp && product.indicativeMrp !== null
-      ? {
-          offers: {
-            "@type": "Offer",
-            priceCurrency: "INR",
-            price: String(product.indicativeMrp),
-            availability: product.inStock
-              ? "https://schema.org/InStock"
-              : "https://schema.org/PreOrder",
-            url: productUrl,
-            itemCondition: "https://schema.org/NewCondition",
-            seller: {
-              "@id": `${baseUrl}/#organization`,
-              name: db.settings.companyName,
-            },
-          },
         }
       : {}),
   };
@@ -261,17 +236,12 @@ export default async function ProductDetailPage({
             </p>
 
             <div className="luminous-panel mt-6 p-5">
-              <div className="flex flex-wrap items-baseline justify-between gap-2 text-[13px]">
-                <span className="text-muted">
-                  {mrpShown ? "Indicative MRP (rough estimate)" : "B2B commercial pricing"}
-                </span>
+              <div className="flex flex-wrap items-center justify-between gap-2 text-[13px]">
+                <span className="font-semibold text-ink">Get quotation</span>
                 <span className="text-ink-2">{product.leadTime}</span>
               </div>
-              <p className="mt-2 font-mono text-2xl font-bold tabular-nums text-accent sm:text-3xl">
-                {mrpShown || "Price on request"}
-              </p>
-              <p className="mt-2 text-[13px] text-muted">
-                {product.mrpNote || db.settings.gstNote}
+              <p className="mt-1.5 text-[13px] text-muted">
+                Share your required quantity and location for a tailored B2B quote.
               </p>
             </div>
 
@@ -279,7 +249,6 @@ export default async function ProductDetailPage({
               productId={product.id}
               productName={product.name}
               productSku={product.sku}
-              indicativeMrpShown={mrpShown}
               whatsappNumber={db.settings.whatsappNumber}
               phoneRaw={db.settings.phoneRaw}
             />

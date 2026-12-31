@@ -111,7 +111,6 @@ export function QuoteModal({
               <p className="mt-1 text-[13px] text-muted">
                 {target.productName}
                 {target.productSku ? `, ${target.productSku}` : ""}
-                {target.indicativeMrpShown ? `, est. ${target.indicativeMrpShown}` : ""}
               </p>
             )}
           </div>
