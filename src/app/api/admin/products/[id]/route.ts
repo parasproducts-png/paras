@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { verifyAdminRequest } from "@/lib/auth";
@@ -9,7 +10,7 @@ const patchSchema = z.object({
   slug: z.string().trim().optional(),
   sku: z.string().trim().min(2).max(80).optional(),
   categorySlug: z.string().trim().min(1).optional(),
-  subCategory: z.string().trim().max(120).optional(),
+  subCategory: z.string().trim().max(120).nullable().optional(),
   brandSlug: z.string().trim().min(1).optional(),
   shortDescription: z.string().trim().min(2).max(400).optional(),
   description: z.string().trim().min(2).max(4000).optional(),
@@ -47,9 +48,14 @@ export async function PATCH(req: NextRequest, context: { params: Promise<{ id: s
       if (idx === -1) return null;
       const existing = db.products[idx];
       const nextSlug = parsed.data.slug ? slugify(parsed.data.slug) : existing.slug;
+      const nextSub =
+        "subCategory" in parsed.data
+          ? parsed.data.subCategory?.trim() || undefined
+          : existing.subCategory;
       db.products[idx] = {
         ...existing,
         ...parsed.data,
+        subCategory: nextSub,
         slug: nextSlug || existing.slug,
         updatedAt: new Date().toISOString(),
       };
@@ -57,6 +63,9 @@ export async function PATCH(req: NextRequest, context: { params: Promise<{ id: s
     });
 
     if (!updated) return NextResponse.json({ error: "Product not found" }, { status: 404 });
+    revalidatePath("/", "layout");
+    revalidatePath("/products");
+    revalidatePath(`/products/${updated.slug}`);
     return NextResponse.json({ ok: true, product: updated });
   } catch {
     return NextResponse.json({ error: "Failed to update product" }, { status: 500 });
@@ -75,5 +84,7 @@ export async function DELETE(req: NextRequest, context: { params: Promise<{ id: 
   });
 
   if (!deleted) return NextResponse.json({ error: "Product not found" }, { status: 404 });
+  revalidatePath("/", "layout");
+  revalidatePath("/products");
   return NextResponse.json({ ok: true });
 }

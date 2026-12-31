@@ -1,3 +1,4 @@
+import dns from "node:dns";
 import { promises as fs } from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -35,6 +36,12 @@ const ADVISORY_LOCK_KEY = 727271;
 declare global {
   // eslint-disable-next-line no-var
   var __parasPgPool: Pool | undefined;
+  // eslint-disable-next-line no-var
+  var __parasPgFallbackPool: Pool | undefined;
+  // eslint-disable-next-line no-var
+  var __parasPgFallbackIp: string | undefined;
+  // eslint-disable-next-line no-var
+  var __parasPgFallbackUntil: number | undefined;
 }
 
 let fileWriteQueue: Promise<void> = Promise.resolve();
@@ -69,6 +76,68 @@ function getPool(): Pool | null {
     globalThis.__parasPgPool = pool;
   }
   return globalThis.__parasPgPool;
+}
+
+const DNS_FALLBACK_CODES = new Set(["ENOTFOUND", "EAI_AGAIN"]);
+
+function isDnsError(err: unknown): boolean {
+  if (!err || typeof err !== "object") return false;
+  const code = (err as { code?: unknown }).code;
+  return typeof code === "string" && DNS_FALLBACK_CODES.has(code);
+}
+
+async function getFallbackPool(): Promise<Pool | null> {
+  const raw = process.env.DATABASE_URL;
+  if (!raw) return null;
+
+  const parsed = new URL(normalizeSslMode(raw));
+  const originalHost = parsed.hostname;
+  const resolver = new dns.promises.Resolver();
+  resolver.setServers(["8.8.8.8", "1.1.1.1"]);
+
+  let ip: string | undefined;
+  try {
+    const addrs = await resolver.resolve4(originalHost);
+    ip = addrs[0];
+  } catch {
+    return null;
+  }
+  if (!ip) return null;
+
+  if (globalThis.__parasPgFallbackPool && globalThis.__parasPgFallbackIp === ip) {
+    globalThis.__parasPgFallbackUntil = Date.now() + 60_000;
+    return globalThis.__parasPgFallbackPool;
+  }
+
+  if (globalThis.__parasPgFallbackPool) {
+    globalThis.__parasPgFallbackPool.end().catch(() => {});
+  }
+
+  parsed.hostname = ip;
+  // Strip sslmode so pg-connection-string does not override ssl.servername (keeps strict verify-full via SNI)
+  parsed.searchParams.delete("sslmode");
+  const fallbackPool = new pg.Pool({
+    connectionString: parsed.toString(),
+    ssl: { rejectUnauthorized: true, servername: originalHost },
+    max: 6,
+    idleTimeoutMillis: 30_000,
+    connectionTimeoutMillis: 8_000,
+  });
+  globalThis.__parasPgFallbackPool = fallbackPool;
+  globalThis.__parasPgFallbackIp = ip;
+  globalThis.__parasPgFallbackUntil = Date.now() + 60_000;
+  return fallbackPool;
+}
+
+function getActiveFallbackPool(): Pool | null {
+  if (
+    globalThis.__parasPgFallbackPool &&
+    globalThis.__parasPgFallbackUntil &&
+    Date.now() < globalThis.__parasPgFallbackUntil
+  ) {
+    return globalThis.__parasPgFallbackPool;
+  }
+  return null;
 }
 
 function normalizeWhatsappDigits(raw?: string): string | null {
@@ -230,38 +299,43 @@ function mapEnquiry(r: Record<string, unknown>): Enquiry {
 }
 
 async function queryAll(runner: Pool | PoolClient): Promise<Database> {
-  const [cats, brands, prods, docs, events, enqs, settings] = await Promise.all([
-    runner.query(
-      "SELECT id, slug, name, short_description, description, image, icon, sort_order FROM categories ORDER BY sort_order ASC, id ASC"
-    ),
-    runner.query(
-      "SELECT id, slug, name, origin, tagline, description, specialties, website, monogram, accent_color, featured, sort_order FROM brands ORDER BY sort_order ASC, id ASC"
-    ),
-    runner.query(
-      `SELECT id, slug, sku, name, category_slug, sub_category, brand_slug, short_description, description,
-              image, gallery, indicative_mrp, mrp_unit, show_mrp, mrp_note,
-              pack_sizes, substrates, applications, features, specs,
-              lead_time, featured, in_stock, seo_title, seo_description, updated_at, sort_order
-       FROM products ORDER BY sort_order ASC, id ASC`
-    ),
-    runner.query(
-      `SELECT id, title, code, type, category_slug, product_id, description,
-              file_url, uploaded_file_name, file_size_label, updated_at, sort_order
-       FROM documents ORDER BY sort_order ASC, id ASC`
-    ),
-    runner.query(
-      `SELECT id, title, slug, date_label, start_date, end_date, venue, city,
-              booth, category, description, status, registration_url, sort_order
-       FROM events ORDER BY sort_order ASC, id ASC`
-    ),
-    runner.query(
-      `SELECT id, type, name, company, email, phone, city, product_id, product_name, product_sku,
-              quantity, indicative_mrp_shown, shade_ref, shade_hex, substrate, finish_type,
-              message, status, created_at
-       FROM enquiries ORDER BY created_at DESC, id DESC`
-    ),
-    runner.query("SELECT data FROM site_settings WHERE id = 1"),
-  ]);
+  const queries = [
+    "SELECT id, slug, name, short_description, description, image, icon, sort_order FROM categories ORDER BY sort_order ASC, id ASC",
+    "SELECT id, slug, name, origin, tagline, description, specialties, website, monogram, accent_color, featured, sort_order FROM brands ORDER BY sort_order ASC, id ASC",
+    `SELECT id, slug, sku, name, category_slug, sub_category, brand_slug, short_description, description,
+            image, gallery, indicative_mrp, mrp_unit, show_mrp, mrp_note,
+            pack_sizes, substrates, applications, features, specs,
+            lead_time, featured, in_stock, seo_title, seo_description, updated_at, sort_order
+     FROM products ORDER BY sort_order ASC, id ASC`,
+    `SELECT id, title, code, type, category_slug, product_id, description,
+            file_url, uploaded_file_name, file_size_label, updated_at, sort_order
+     FROM documents ORDER BY sort_order ASC, id ASC`,
+    `SELECT id, title, slug, date_label, start_date, end_date, venue, city,
+            booth, category, description, status, registration_url, sort_order
+     FROM events ORDER BY sort_order ASC, id ASC`,
+    `SELECT id, type, name, company, email, phone, city, product_id, product_name, product_sku,
+            quantity, indicative_mrp_shown, shade_ref, shade_hex, substrate, finish_type,
+            message, status, created_at
+     FROM enquiries ORDER BY created_at DESC, id DESC`,
+    "SELECT data FROM site_settings WHERE id = 1",
+  ] as const;
+
+  const isClient = typeof (runner as PoolClient).release === "function";
+  let cats, brands, prods, docs, events, enqs, settings;
+  if (isClient) {
+    // Run sequentially on a single PoolClient to avoid pg deprecation / transaction interleaving
+    cats = await runner.query(queries[0]);
+    brands = await runner.query(queries[1]);
+    prods = await runner.query(queries[2]);
+    docs = await runner.query(queries[3]);
+    events = await runner.query(queries[4]);
+    enqs = await runner.query(queries[5]);
+    settings = await runner.query(queries[6]);
+  } else {
+    [cats, brands, prods, docs, events, enqs, settings] = await Promise.all(
+      queries.map((q) => runner.query(q))
+    );
+  }
 
   return {
     categories: cats.rows.map(mapCategory),
@@ -275,13 +349,13 @@ async function queryAll(runner: Pool | PoolClient): Promise<Database> {
 }
 
 function diffItems<T extends { id: string }>(before: T[], after: T[]) {
-  const beforeMap = new Map(before.map((item, idx) => [item.id, { json: JSON.stringify(item), idx }]));
+  const beforeMap = new Map(before.map((item) => [item.id, JSON.stringify(item)]));
   const afterIds = new Set(after.map((item) => item.id));
   const deleted = before.filter((item) => !afterIds.has(item.id)).map((item) => item.id);
   const upserted: { item: T; idx: number }[] = [];
   after.forEach((item, idx) => {
     const prev = beforeMap.get(item.id);
-    if (!prev || prev.json !== JSON.stringify(item) || prev.idx !== idx) {
+    if (!prev || prev !== JSON.stringify(item)) {
       upserted.push({ item, idx });
     }
   });
@@ -511,10 +585,31 @@ export async function readDb(): Promise<Database> {
   const pool = getPool();
   if (!pool) return readFileDb();
 
+  const cachedFallback = getActiveFallbackPool();
+  if (cachedFallback) {
+    try {
+      return await queryAll(cachedFallback);
+    } catch {
+      globalThis.__parasPgFallbackUntil = 0;
+    }
+  }
+
   try {
     return await queryAll(pool);
   } catch (err) {
     if (!isTransientDbError(err)) throw err;
+
+    // Fallback via public DNS when local ISP resolver drops Neon hostnames
+    if (isDnsError(err)) {
+      const fbPool = await getFallbackPool();
+      if (fbPool) {
+        try {
+          return await queryAll(fbPool);
+        } catch {
+          // Fall through to brief retry / local snapshot
+        }
+      }
+    }
 
     // One brief retry for transient DNS/network blips
     try {
@@ -544,7 +639,25 @@ export async function mutateDb<T>(updater: (db: Database) => T | Promise<T>): Pr
     return result;
   }
 
-  const client = await pool.connect();
+  let client: PoolClient;
+  const cachedFallback = getActiveFallbackPool();
+  if (cachedFallback) {
+    try {
+      client = await cachedFallback.connect();
+    } catch {
+      globalThis.__parasPgFallbackUntil = 0;
+      client = await pool.connect();
+    }
+  } else {
+    try {
+      client = await pool.connect();
+    } catch (err) {
+      if (!isDnsError(err)) throw err;
+      const fbPool = await getFallbackPool();
+      if (!fbPool) throw err;
+      client = await fbPool.connect();
+    }
+  }
   try {
     await client.query("BEGIN");
     await client.query("SELECT pg_advisory_xact_lock($1)", [ADVISORY_LOCK_KEY]);

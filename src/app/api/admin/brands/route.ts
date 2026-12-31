@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { verifyAdminRequest } from "@/lib/auth";
@@ -32,7 +33,36 @@ export async function POST(req: NextRequest) {
     db.brands.push(item);
     return item;
   });
+  revalidatePath("/", "layout");
+  revalidatePath("/partners");
   return NextResponse.json({ ok: true, brand: created }, { status: 201 });
+}
+
+export async function PATCH(req: NextRequest) {
+  const session = await verifyAdminRequest(req);
+  if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  const body = await req.json();
+  const id = String(body.id || "").trim();
+  if (!id) return NextResponse.json({ error: "Missing id" }, { status: 400 });
+  const parsed = brandSchema.partial().safeParse(body);
+  if (!parsed.success) return NextResponse.json({ error: "Invalid brand partner data" }, { status: 400 });
+
+  const updated = await mutateDb((db) => {
+    const idx = db.brands.findIndex((b) => b.id === id);
+    if (idx === -1) return null;
+    const prev = db.brands[idx];
+    db.brands[idx] = {
+      ...prev,
+      ...parsed.data,
+      id: prev.id,
+      slug: prev.slug,
+    };
+    return db.brands[idx];
+  });
+  if (!updated) return NextResponse.json({ error: "Brand not found" }, { status: 404 });
+  revalidatePath("/", "layout");
+  revalidatePath("/partners");
+  return NextResponse.json({ ok: true, brand: updated });
 }
 
 export async function DELETE(req: NextRequest) {
@@ -43,5 +73,7 @@ export async function DELETE(req: NextRequest) {
   await mutateDb((db) => {
     db.brands = db.brands.filter((b) => b.id !== id);
   });
+  revalidatePath("/", "layout");
+  revalidatePath("/partners");
   return NextResponse.json({ ok: true });
 }

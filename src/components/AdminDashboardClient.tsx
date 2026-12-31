@@ -23,10 +23,14 @@ import {
   RiCloseLine,
   RiSearchLine,
   RiRadarLine,
+  RiImageLine,
+  RiGlobalLine,
 } from "@remixicon/react";
 import { BrandMark } from "./BrandMark";
-import { buildWhatsAppUrl, formatINR } from "@/lib/utils";
+import { buildWhatsAppUrl, safeImageSrc } from "@/lib/utils";
 import type { Database, Product } from "@/lib/types";
+
+type MediaItem = { url: string; name: string; group: string };
 
 type Tab =
   | "overview"
@@ -56,8 +60,14 @@ export function AdminDashboardClient({
   const [toast, setToast] = useState<ToastState>(null);
   const [busy, setBusy] = useState(false);
   const [indexBusy, setIndexBusy] = useState(false);
+  const [publishBusy, setPublishBusy] = useState(false);
   const [productQuery, setProductQuery] = useState("");
+  const [productCatFilter, setProductCatFilter] = useState("all");
   const [enquiryFilter, setEnquiryFilter] = useState<string>("All");
+  const [mediaOpen, setMediaOpen] = useState(false);
+  const [mediaItems, setMediaItems] = useState<MediaItem[]>([]);
+  const [mediaQuery, setMediaQuery] = useState("");
+  const [mediaLoading, setMediaLoading] = useState(false);
   const toastTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   // Product Editor state
@@ -68,13 +78,15 @@ export function AdminDashboardClient({
   const [appsText, setAppsText] = useState("");
   const [featuresText, setFeaturesText] = useState("");
 
-  // Quick add states
+  // Quick add / edit states
+  const [editingCatId, setEditingCatId] = useState<string | null>(null);
   const [newCat, setNewCat] = useState({
     name: "",
     shortDescription: "",
     description: "",
     image: "/images/cat-offset-inks.jpg",
   });
+  const [editingBrandId, setEditingBrandId] = useState<string | null>(null);
   const [newBrand, setNewBrand] = useState({
     name: "",
     origin: "India",
@@ -181,34 +193,63 @@ export function AdminDashboardClient({
     }
   };
 
+  const handlePublishLive = async () => {
+    setPublishBusy(true);
+    try {
+      const res = await apiCall("/api/admin/publish", { method: "POST" });
+      if (res.ok) {
+        notify("Published! All live site pages are now refreshed.");
+      }
+    } finally {
+      setPublishBusy(false);
+    }
+  };
+
+  const openMediaLibrary = async () => {
+    setMediaOpen(true);
+    if (mediaItems.length > 0) return;
+    setMediaLoading(true);
+    try {
+      const res = await apiCall("/api/admin/media");
+      if (res.ok && Array.isArray(res.json.images)) {
+        setMediaItems(res.json.images as MediaItem[]);
+      }
+    } finally {
+      setMediaLoading(false);
+    }
+  };
+
   const openNewProduct = () => {
+    setMediaOpen(false);
     setEditingProduct({
       name: "",
       sku: "",
+      slug: "",
       categorySlug: data.categories[0]?.slug || "",
       subCategory: "",
       brandSlug: data.brands[0]?.slug || "",
       shortDescription: "",
       description: "",
       image: "/images/cat-offset-inks.jpg",
-      indicativeMrp: 0,
+      indicativeMrp: null,
       mrpUnit: "per kg",
-      showMrp: true,
-      mrpNote: data.settings.gstNote,
-      leadTime: "Ready Stock — 24–48 hrs",
+      showMrp: false,
+      mrpNote: "",
+      leadTime: "Confirm availability on enquiry",
       featured: false,
       inStock: true,
       seoTitle: "",
       seoDescription: "",
     });
-    setSpecsText("Ink Type: Sheetfed Offset\nGloss: 70 GU");
-    setPackText("1 kg Can, 2.5 kg Can");
-    setSubstratesText("Coated Art Paper, FBB Board");
-    setAppsText("Commercial Printing, Cartons");
-    setFeaturesText("High pigment strength\nFast setting");
+    setSpecsText("Type: Standard\nApplication: Offset Printing");
+    setPackText("On request");
+    setSubstratesText("Coated Paper, Carton Board");
+    setAppsText("Commercial Printing");
+    setFeaturesText("Consistent press performance");
   };
 
   const openEditProduct = (p: Product) => {
+    setMediaOpen(false);
     setEditingProduct({ ...p });
     setSpecsText(p.specs.map((s) => `${s.label}: ${s.value}`).join("\n"));
     setPackText(p.packSizes.join(", "));
@@ -245,13 +286,9 @@ export function AdminDashboardClient({
 
       const payload = {
         ...editingProduct,
-        subCategory: editingProduct.subCategory?.trim() || undefined,
-        indicativeMrp:
-          editingProduct.showMrp &&
-          editingProduct.indicativeMrp !== null &&
-          editingProduct.indicativeMrp !== undefined
-            ? Number(editingProduct.indicativeMrp)
-            : null,
+        subCategory: editingProduct.subCategory?.trim() || null,
+        indicativeMrp: null,
+        showMrp: false,
         packSizes: packText.split(",").map((s) => s.trim()).filter(Boolean),
         substrates: substratesText.split(",").map((s) => s.trim()).filter(Boolean),
         applications: appsText.split(",").map((s) => s.trim()).filter(Boolean),
@@ -270,8 +307,13 @@ export function AdminDashboardClient({
       );
       if (res.ok) {
         setEditingProduct(null);
+        setMediaOpen(false);
         await refreshAll();
-        notify(isEdit ? "Product updated." : "Product added to catalogue.");
+        notify(
+          isEdit
+            ? "Product updated & published to live site."
+            : "Product added & published to live site."
+        );
       }
     } finally {
       setBusy(false);
@@ -332,14 +374,22 @@ export function AdminDashboardClient({
   const newEnquiryCount = data.enquiries.filter((e) => e.status === "New").length;
 
   const filteredProducts = data.products.filter((p) => {
+    if (productCatFilter !== "all" && p.categorySlug !== productCatFilter) return false;
     const q = productQuery.trim().toLowerCase();
     if (!q) return true;
     return (
       p.name.toLowerCase().includes(q) ||
       p.sku.toLowerCase().includes(q) ||
+      (p.subCategory || "").toLowerCase().includes(q) ||
       p.brandSlug.toLowerCase().includes(q) ||
       p.categorySlug.toLowerCase().includes(q)
     );
+  });
+
+  const filteredMedia = mediaItems.filter((item) => {
+    const q = mediaQuery.trim().toLowerCase();
+    if (!q) return true;
+    return item.name.toLowerCase().includes(q) || item.group.toLowerCase().includes(q);
   });
 
   const filteredEnquiries = data.enquiries.filter((e) =>
@@ -419,6 +469,19 @@ export function AdminDashboardClient({
         </nav>
 
         <div className="hidden space-y-2 border-t border-rule p-4 lg:block">
+          <button
+            type="button"
+            disabled={publishBusy}
+            onClick={handlePublishLive}
+            className="btn-primary min-h-[40px] w-full gap-2 px-4 text-[13px]"
+          >
+            {publishBusy ? (
+              <RiLoader4Line className="h-3.5 w-3.5 animate-spin" />
+            ) : (
+              <RiGlobalLine className="h-3.5 w-3.5" />
+            )}
+            Publish to live site
+          </button>
           <Link
             href="/"
             target="_blank"
@@ -460,10 +523,23 @@ export function AdminDashboardClient({
               <div>
                 <h1 className="text-2xl font-bold text-ink">Dashboard overview</h1>
                 <p className="mt-1 text-[14px] text-ink-2">
-                  Manage catalogue items, indicative MRPs, Ink Kitchen content, technical PDFs, and enquiries.
+                  Manage catalogue items, photos, specs, Ink Matching Centre content, technical PDFs, and enquiries.
                 </p>
               </div>
               <div className="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  disabled={publishBusy}
+                  onClick={handlePublishLive}
+                  className="btn-secondary min-h-[40px] gap-2 px-4 text-[13px]"
+                >
+                  {publishBusy ? (
+                    <RiLoader4Line className="h-4 w-4 animate-spin" />
+                  ) : (
+                    <RiGlobalLine className="h-4 w-4" />
+                  )}
+                  Publish live
+                </button>
                 <button
                   type="button"
                   disabled={indexBusy}
@@ -552,45 +628,82 @@ export function AdminDashboardClient({
           </div>
         )}
 
-        {/* PRODUCTS & INDICATIVE MRP */}
+        {/* PRODUCTS */}
         {tab === "products" && (
           <div>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div>
-                <h1 className="text-2xl font-bold text-ink">Products &amp; Indicative MRPs</h1>
+                <h1 className="text-2xl font-bold text-ink">
+                  Products &amp; Images ({filteredProducts.length})
+                </h1>
                 <p className="mt-1 text-[14px] text-ink-2">
-                  Add or edit SKUs, indicative MRP estimates, SEO fields, specs, and photos.
+                  Edit SKUs, photos, sub-categories, technical specs, pack sizes, and publish directly to the live site.
                 </p>
               </div>
-              <button
-                type="button"
-                onClick={openNewProduct}
-                className="btn-primary gap-2 px-5 text-[13.5px]"
-              >
-                <RiAddLine className="h-4 w-4" />
-                Add product
-              </button>
+              <div className="flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  disabled={publishBusy}
+                  onClick={handlePublishLive}
+                  className="btn-secondary min-h-[40px] gap-2 px-4 text-[13px]"
+                >
+                  {publishBusy ? (
+                    <RiLoader4Line className="h-4 w-4 animate-spin" />
+                  ) : (
+                    <RiGlobalLine className="h-4 w-4" />
+                  )}
+                  Publish live
+                </button>
+                <button
+                  type="button"
+                  onClick={openNewProduct}
+                  className="btn-primary min-h-[40px] gap-2 px-5 text-[13.5px]"
+                >
+                  <RiAddLine className="h-4 w-4" />
+                  Add product
+                </button>
+              </div>
             </div>
 
-            <div className="relative mt-5 max-w-sm">
-              <RiSearchLine className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
-              <input
-                type="search"
-                value={productQuery}
-                onChange={(e) => setProductQuery(e.target.value)}
-                placeholder="Search by SKU, name, brand, category..."
-                className={`${inputCls} !pl-10`}
-              />
+            <div className="mt-5 grid gap-3 sm:grid-cols-12">
+              <div className="relative sm:col-span-7">
+                <RiSearchLine className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" />
+                <input
+                  type="search"
+                  value={productQuery}
+                  onChange={(e) => setProductQuery(e.target.value)}
+                  placeholder="Search by SKU, name, sub-category, brand..."
+                  className={`${inputCls} !pl-10`}
+                />
+              </div>
+              <div className="sm:col-span-5">
+                <select
+                  aria-label="Filter products by category"
+                  value={productCatFilter}
+                  onChange={(e) => setProductCatFilter(e.target.value)}
+                  className={selectCls}
+                >
+                  <option value="all">All categories ({data.products.length})</option>
+                  {data.categories.map((c) => {
+                    const count = data.products.filter((p) => p.categorySlug === c.slug).length;
+                    return (
+                      <option key={c.id} value={c.slug}>
+                        {c.name} ({count})
+                      </option>
+                    );
+                  })}
+                </select>
+              </div>
             </div>
 
             <div className="mt-5 overflow-x-auto rounded-2xl border border-rule bg-paper-2">
-              <table className="w-full min-w-[640px] text-left text-[13.5px]">
+              <table className="w-full min-w-[740px] text-left text-[13.5px]">
                 <thead className="border-b border-rule bg-paper-3 text-[12.5px] font-semibold text-ink">
                   <tr>
-                    <th className="px-4 py-3">SKU</th>
-                    <th className="px-4 py-3">Product</th>
+                    <th className="px-4 py-3">Photo</th>
+                    <th className="px-4 py-3">Product &amp; SKU</th>
+                    <th className="px-4 py-3">Category / Sub</th>
                     <th className="px-4 py-3">Brand</th>
-                    <th className="px-4 py-3">Indicative MRP</th>
                     <th className="px-4 py-3">Status</th>
                     <th className="px-4 py-3 text-right">Actions</th>
                   </tr>
@@ -603,64 +716,96 @@ export function AdminDashboardClient({
                       </td>
                     </tr>
                   ) : (
-                    filteredProducts.map((p) => (
-                      <tr key={p.id} className="transition-colors hover:bg-paper-3">
-                        <td className="px-4 py-3 font-mono text-[12px] font-semibold text-accent">
-                          {p.sku}
-                        </td>
-                        <td className="px-4 py-3">
-                          <Link
-                            href={`/products/${p.slug}`}
-                            target="_blank"
-                            className="font-semibold text-ink hover:text-accent"
-                          >
-                            {p.name}
-                          </Link>
-                          <div className="text-[12px] text-muted">
-                            {p.categorySlug}
-                            {p.subCategory ? ` · ${p.subCategory}` : ""}
-                          </div>
-                        </td>
-                        <td className="px-4 py-3 text-[12.5px] text-ink-2">
-                          {data.brands.find((b) => b.slug === p.brandSlug)?.name || p.brandSlug}
-                        </td>
-                        <td className="px-4 py-3 font-mono text-[12.5px] font-semibold tabular-nums text-ink">
-                          {p.showMrp && p.indicativeMrp !== null
-                            ? `${formatINR(p.indicativeMrp)} ${p.mrpUnit}`
-                            : "On request"}
-                        </td>
-                        <td className="px-4 py-3 text-[12px]">
-                          <span className={p.inStock ? "font-semibold text-success" : "text-muted"}>
-                            {p.inStock ? "In stock" : "Pre-order"}
-                          </span>
-                          {p.featured && (
-                            <span className="ml-2 text-accent">Featured</span>
-                          )}
-                        </td>
-                        <td className="px-4 py-3 text-right">
-                          <div className="inline-flex gap-1.5">
+                    filteredProducts.map((p) => {
+                      const imgUrl = safeImageSrc(p.image);
+                      const isPack = imgUrl.startsWith("/images/catalogue/");
+                      return (
+                        <tr key={p.id} className="transition-colors hover:bg-paper-3">
+                          <td className="px-4 py-2.5">
                             <button
                               type="button"
-                              aria-label={`Edit ${p.name}`}
-                              title={`Edit ${p.name}`}
                               onClick={() => openEditProduct(p)}
-                              className="rounded-lg border border-rule bg-paper p-2 text-ink transition-colors hover:border-accent hover:text-accent"
+                              title="Click to edit product & image"
+                              className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-lg border border-rule bg-logo-plate"
                             >
-                              <RiPencilLine className="h-4 w-4" />
+                              <img
+                                src={imgUrl}
+                                alt={p.name}
+                                loading="lazy"
+                                className={
+                                  isPack
+                                    ? "h-full w-full object-contain p-0.5"
+                                    : "h-full w-full object-cover"
+                                }
+                              />
                             </button>
-                            <button
-                              type="button"
-                              aria-label={`Delete ${p.name}`}
-                              title={`Delete ${p.name}`}
-                              onClick={() => deleteProduct(p.id, p.name)}
-                              className="rounded-lg border border-rule bg-paper p-2 text-danger transition-colors hover:bg-danger-bg"
+                          </td>
+                          <td className="px-4 py-3">
+                            <Link
+                              href={`/products/${p.slug}`}
+                              target="_blank"
+                              className="font-semibold text-ink hover:text-accent"
                             >
-                              <RiDeleteBinLine className="h-4 w-4" />
-                            </button>
-                          </div>
-                        </td>
-                      </tr>
-                    ))
+                              {p.name}
+                            </Link>
+                            <div className="font-mono text-[11.5px] font-semibold text-accent">
+                              {p.sku}
+                            </div>
+                          </td>
+                          <td className="px-4 py-3 text-[12.5px]">
+                            <div className="text-ink-2">
+                              {data.categories.find((c) => c.slug === p.categorySlug)?.name ||
+                                p.categorySlug}
+                            </div>
+                            {p.subCategory && (
+                              <div className="text-[11.5px] text-muted">{p.subCategory}</div>
+                            )}
+                          </td>
+                          <td className="px-4 py-3 text-[12.5px] text-ink-2">
+                            {data.brands.find((b) => b.slug === p.brandSlug)?.name || p.brandSlug}
+                          </td>
+                          <td className="px-4 py-3 text-[12px]">
+                            <span className={p.inStock ? "font-semibold text-success" : "text-muted"}>
+                              {p.inStock ? "In stock" : "Pre-order"}
+                            </span>
+                            {p.featured && (
+                              <span className="ml-2 text-accent">Featured</span>
+                            )}
+                          </td>
+                          <td className="px-4 py-3 text-right">
+                            <div className="inline-flex gap-1.5">
+                              <Link
+                                href={`/products/${p.slug}`}
+                                target="_blank"
+                                aria-label={`View ${p.name} on site`}
+                                title={`View ${p.name} on site`}
+                                className="rounded-lg border border-rule bg-paper p-2 text-ink-2 transition-colors hover:border-accent hover:text-accent"
+                              >
+                                <RiExternalLinkLine className="h-4 w-4" />
+                              </Link>
+                              <button
+                                type="button"
+                                aria-label={`Edit ${p.name}`}
+                                title={`Edit ${p.name}`}
+                                onClick={() => openEditProduct(p)}
+                                className="rounded-lg border border-rule bg-paper p-2 text-ink transition-colors hover:border-accent hover:text-accent"
+                              >
+                                <RiPencilLine className="h-4 w-4" />
+                              </button>
+                              <button
+                                type="button"
+                                aria-label={`Delete ${p.name}`}
+                                title={`Delete ${p.name}`}
+                                onClick={() => deleteProduct(p.id, p.name)}
+                                className="rounded-lg border border-rule bg-paper p-2 text-danger transition-colors hover:bg-danger-bg"
+                              >
+                                <RiDeleteBinLine className="h-4 w-4" />
+                              </button>
+                            </div>
+                          </td>
+                        </tr>
+                      );
+                    })
                   )}
                 </tbody>
               </table>
@@ -805,42 +950,70 @@ export function AdminDashboardClient({
                         {b.origin}, {b.tagline}
                       </p>
                     </div>
-                    <button
-                      type="button"
-                      aria-label={`Delete ${b.name}`}
-                      onClick={async () => {
-                        if (!confirm(`Delete brand "${b.name}"?`)) return;
-                        const res = await apiCall(`/api/admin/brands?id=${b.id}`, {
-                          method: "DELETE",
-                        });
-                        if (res.ok) {
-                          await refreshAll();
-                          notify("Brand removed.");
-                        }
-                      }}
-                      className="shrink-0 rounded-lg p-1.5 text-danger hover:bg-danger-bg"
-                    >
-                      <RiDeleteBinLine className="h-4 w-4" />
-                    </button>
+                    <div className="flex shrink-0 items-center gap-1">
+                      <button
+                        type="button"
+                        aria-label={`Edit ${b.name}`}
+                        title={`Edit ${b.name}`}
+                        onClick={() => {
+                          setEditingBrandId(b.id);
+                          setNewBrand({
+                            name: b.name,
+                            origin: b.origin,
+                            tagline: b.tagline,
+                            description: b.description,
+                            monogram: b.monogram,
+                            website: b.website ?? "",
+                            accentColor: b.accentColor || "#0B1F3A",
+                            specialties: (b.specialties ?? []).join(", "),
+                          });
+                        }}
+                        className="rounded-lg p-1.5 text-ink-2 hover:bg-paper-2 hover:text-accent"
+                      >
+                        <RiPencilLine className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        aria-label={`Delete ${b.name}`}
+                        onClick={async () => {
+                          if (!confirm(`Delete brand "${b.name}"?`)) return;
+                          const res = await apiCall(`/api/admin/brands?id=${b.id}`, {
+                            method: "DELETE",
+                          });
+                          if (res.ok) {
+                            if (editingBrandId === b.id) setEditingBrandId(null);
+                            await refreshAll();
+                            notify("Brand removed.");
+                          }
+                        }}
+                        className="rounded-lg p-1.5 text-danger hover:bg-danger-bg"
+                      >
+                        <RiDeleteBinLine className="h-4 w-4" />
+                      </button>
+                    </div>
                   </div>
                 ))}
               </div>
               <form
                 onSubmit={async (e) => {
                   e.preventDefault();
+                  const payload = {
+                    ...(editingBrandId ? { id: editingBrandId } : {}),
+                    ...newBrand,
+                    website: newBrand.website.trim() || undefined,
+                    specialties: newBrand.specialties
+                      .split(",")
+                      .map((s) => s.trim())
+                      .filter(Boolean),
+                  };
                   const res = await apiCall("/api/admin/brands", {
-                    method: "POST",
+                    method: editingBrandId ? "PATCH" : "POST",
                     headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify({
-                      ...newBrand,
-                      website: newBrand.website.trim() || undefined,
-                      specialties: newBrand.specialties
-                        .split(",")
-                        .map((s) => s.trim())
-                        .filter(Boolean),
-                    }),
+                    body: JSON.stringify(payload),
                   });
                   if (res.ok) {
+                    const wasEdit = Boolean(editingBrandId);
+                    setEditingBrandId(null);
                     setNewBrand({
                       name: "",
                       origin: "India",
@@ -852,12 +1025,37 @@ export function AdminDashboardClient({
                       specialties: "",
                     });
                     await refreshAll();
-                    notify("Brand partner added.");
+                    notify(wasEdit ? "Brand partner updated." : "Brand partner added.");
                   }
                 }}
                 className="mt-6 space-y-3 border-t border-rule pt-5"
               >
-                <p className="text-[13px] font-semibold text-accent">Add new brand partner</p>
+                <div className="flex items-center justify-between gap-2">
+                  <p className="text-[13px] font-semibold text-accent">
+                    {editingBrandId ? "Edit brand partner" : "Add new brand partner"}
+                  </p>
+                  {editingBrandId && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEditingBrandId(null);
+                        setNewBrand({
+                          name: "",
+                          origin: "India",
+                          tagline: "",
+                          description: "",
+                          monogram: "",
+                          website: "",
+                          accentColor: "#0B1F3A",
+                          specialties: "",
+                        });
+                      }}
+                      className="text-[12px] font-semibold text-muted hover:text-ink"
+                    >
+                      Cancel edit
+                    </button>
+                  )}
+                </div>
                 <div className="grid grid-cols-2 gap-2.5">
                   <input
                     required
@@ -913,7 +1111,7 @@ export function AdminDashboardClient({
                   className={inputCls}
                 />
                 <button type="submit" className="btn-primary min-h-[40px] px-5 text-[13px]">
-                  Add brand
+                  {editingBrandId ? "Save brand" : "Add brand"}
                 </button>
               </form>
             </div>
@@ -930,35 +1128,61 @@ export function AdminDashboardClient({
                       <p className="truncate text-[14px] font-bold text-ink">{c.name}</p>
                       <p className="truncate font-mono text-[11.5px] text-muted">{c.slug}</p>
                     </div>
-                    <button
-                      type="button"
-                      aria-label={`Delete ${c.name}`}
-                      onClick={async () => {
-                        if (!confirm(`Delete category "${c.name}"?`)) return;
-                        const res = await apiCall(`/api/admin/categories?id=${c.id}`, {
-                          method: "DELETE",
-                        });
-                        if (res.ok) {
-                          await refreshAll();
-                          notify("Category removed.");
-                        }
-                      }}
-                      className="shrink-0 rounded-lg p-1.5 text-danger hover:bg-danger-bg"
-                    >
-                      <RiDeleteBinLine className="h-4 w-4" />
-                    </button>
+                    <div className="flex shrink-0 items-center gap-1">
+                      <button
+                        type="button"
+                        aria-label={`Edit ${c.name}`}
+                        title={`Edit ${c.name}`}
+                        onClick={() => {
+                          setEditingCatId(c.id);
+                          setNewCat({
+                            name: c.name,
+                            shortDescription: c.shortDescription,
+                            description: c.description,
+                            image: c.image || "/images/cat-offset-inks.jpg",
+                          });
+                        }}
+                        className="rounded-lg p-1.5 text-ink-2 hover:bg-paper-2 hover:text-accent"
+                      >
+                        <RiPencilLine className="h-4 w-4" />
+                      </button>
+                      <button
+                        type="button"
+                        aria-label={`Delete ${c.name}`}
+                        onClick={async () => {
+                          if (!confirm(`Delete category "${c.name}"?`)) return;
+                          const res = await apiCall(`/api/admin/categories?id=${c.id}`, {
+                            method: "DELETE",
+                          });
+                          if (res.ok) {
+                            if (editingCatId === c.id) setEditingCatId(null);
+                            await refreshAll();
+                            notify("Category removed.");
+                          }
+                        }}
+                        className="rounded-lg p-1.5 text-danger hover:bg-danger-bg"
+                      >
+                        <RiDeleteBinLine className="h-4 w-4" />
+                      </button>
+                    </div>
                   </div>
                 ))}
               </div>
               <form
                 onSubmit={async (e) => {
                   e.preventDefault();
+                  const payload = {
+                    ...(editingCatId ? { id: editingCatId } : {}),
+                    ...newCat,
+                  };
                   const res = await apiCall("/api/admin/categories", {
-                    method: "POST",
+                    method: editingCatId ? "PATCH" : "POST",
                     headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify(newCat),
+                    body: JSON.stringify(payload),
                   });
                   if (res.ok) {
+                    const wasEdit = Boolean(editingCatId);
+                    setEditingCatId(null);
                     setNewCat({
                       name: "",
                       shortDescription: "",
@@ -966,17 +1190,44 @@ export function AdminDashboardClient({
                       image: "/images/cat-offset-inks.jpg",
                     });
                     await refreshAll();
-                    notify("Category added.");
+                    notify(wasEdit ? "Category updated." : "Category added.");
                   }
                 }}
                 className="mt-6 space-y-3 border-t border-rule pt-5"
               >
-                <p className="text-[13px] font-semibold text-accent">Add new category</p>
+                <div className="flex items-center justify-between gap-2">
+                  <p className="text-[13px] font-semibold text-accent">
+                    {editingCatId ? "Edit category" : "Add new category"}
+                  </p>
+                  {editingCatId && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEditingCatId(null);
+                        setNewCat({
+                          name: "",
+                          shortDescription: "",
+                          description: "",
+                          image: "/images/cat-offset-inks.jpg",
+                        });
+                      }}
+                      className="text-[12px] font-semibold text-muted hover:text-ink"
+                    >
+                      Cancel edit
+                    </button>
+                  )}
+                </div>
                 <input
                   required
                   placeholder="Category name"
                   value={newCat.name}
                   onChange={(e) => setNewCat({ ...newCat, name: e.target.value })}
+                  className={inputCls}
+                />
+                <input
+                  placeholder="Category image path (e.g. /images/cat-offset-inks.jpg)"
+                  value={newCat.image}
+                  onChange={(e) => setNewCat({ ...newCat, image: e.target.value })}
                   className={inputCls}
                 />
                 <input
@@ -997,7 +1248,7 @@ export function AdminDashboardClient({
                   className={textareaCls}
                 />
                 <button type="submit" className="btn-primary min-h-[40px] px-5 text-[13px]">
-                  Add category
+                  {editingCatId ? "Save category" : "Add category"}
                 </button>
               </form>
             </div>
@@ -1699,54 +1950,134 @@ export function AdminDashboardClient({
                   </label>
                 </div>
 
-                {/* Indicative MRP Editor */}
+                {/* Product Image Preview, Media Picker & Upload */}
                 <div className="rounded-xl border border-rule-strong bg-paper p-4">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-[13px] font-semibold text-accent">
-                      Indicative MRP (rough estimate)
-                    </span>
-                    <label className="inline-flex items-center gap-2 text-[12.5px] font-semibold text-ink">
-                      <input
-                        type="checkbox"
-                        checked={editingProduct.showMrp ?? true}
-                        onChange={(e) =>
-                          setEditingProduct({ ...editingProduct, showMrp: e.target.checked })
-                        }
-                      />
-                      Show MRP on site
-                    </label>
+                  <div className="grid items-center gap-4 sm:grid-cols-12">
+                    <div className="sm:col-span-4">
+                      <div className="flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-xl border border-rule bg-logo-plate p-2">
+                        <img
+                          src={safeImageSrc(editingProduct.image)}
+                          alt={editingProduct.name || "Product preview"}
+                          className={
+                            safeImageSrc(editingProduct.image).startsWith("/images/catalogue/")
+                              ? "h-full w-full object-contain"
+                              : "h-full w-full rounded object-cover"
+                          }
+                        />
+                      </div>
+                    </div>
+                    <div className="space-y-3 sm:col-span-8">
+                      <label className="block text-[12.5px] font-semibold text-ink">
+                        Image URL / path
+                        <input
+                          value={editingProduct.image || ""}
+                          onChange={(e) =>
+                            setEditingProduct({ ...editingProduct, image: e.target.value })
+                          }
+                          placeholder="/images/catalogue/..."
+                          className={`${inputCls} mt-1 font-mono text-[12px] font-normal`}
+                        />
+                      </label>
+                      <div className="flex flex-wrap gap-2">
+                        <button
+                          type="button"
+                          onClick={openMediaLibrary}
+                          className="btn-secondary min-h-[36px] gap-1.5 px-3.5 text-[12.5px]"
+                        >
+                          <RiImageLine className="h-4 w-4" />
+                          {mediaOpen ? "Refresh media library" : "Choose from media library"}
+                        </button>
+                        <label className="inline-flex min-h-[36px] cursor-pointer items-center gap-1.5 rounded-full border border-dashed border-rule-strong bg-paper-2 px-3.5 text-[12.5px] font-semibold text-ink hover:border-accent">
+                          <RiUploadCloud2Line className="h-4 w-4" />
+                          Upload photo
+                          <input
+                            type="file"
+                            accept=".jpg,.jpeg,.png,.webp"
+                            className="hidden"
+                            onChange={async (ev) => {
+                              const f = ev.target.files?.[0];
+                              if (!f) return;
+                              try {
+                                const res = await uploadFile(f, "image");
+                                setEditingProduct({ ...editingProduct, image: res.url });
+                                setMediaItems([]);
+                                notify("Image uploaded & applied.");
+                              } catch (err) {
+                                notify(
+                                  err instanceof Error ? err.message : "Image upload failed",
+                                  "error"
+                                );
+                              }
+                            }}
+                          />
+                        </label>
+                      </div>
+                    </div>
                   </div>
-                  <div className="mt-3 grid gap-3 sm:grid-cols-2">
-                    <input
-                      type="number"
-                      min={0}
-                      placeholder="Amount in INR"
-                      value={editingProduct.indicativeMrp ?? ""}
-                      onChange={(e) =>
-                        setEditingProduct({
-                          ...editingProduct,
-                          indicativeMrp: e.target.value === "" ? null : Number(e.target.value),
-                        })
-                      }
-                      className={inputCls}
-                    />
-                    <input
-                      placeholder="Unit (e.g. per kg)"
-                      value={editingProduct.mrpUnit || "per kg"}
-                      onChange={(e) =>
-                        setEditingProduct({ ...editingProduct, mrpUnit: e.target.value })
-                      }
-                      className={inputCls}
-                    />
-                  </div>
-                  <input
-                    placeholder="MRP disclaimer note"
-                    value={editingProduct.mrpNote || ""}
-                    onChange={(e) =>
-                      setEditingProduct({ ...editingProduct, mrpNote: e.target.value })
-                    }
-                    className={`${inputCls} mt-3`}
-                  />
+
+                  {mediaOpen && (
+                    <div className="mt-4 border-t border-rule pt-4">
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <span className="text-[12.5px] font-semibold text-accent">
+                          Site media library ({filteredMedia.length})
+                        </span>
+                        <div className="flex items-center gap-2">
+                          <input
+                            type="search"
+                            value={mediaQuery}
+                            onChange={(e) => setMediaQuery(e.target.value)}
+                            placeholder="Filter photos..."
+                            className={`${inputCls} !min-h-[34px] !py-1 text-[12px]`}
+                          />
+                          <button
+                            type="button"
+                            onClick={() => setMediaOpen(false)}
+                            className="rounded-lg p-1.5 text-muted hover:bg-paper-2 hover:text-ink"
+                            aria-label="Close media library"
+                          >
+                            <RiCloseLine className="h-4 w-4" />
+                          </button>
+                        </div>
+                      </div>
+                      {mediaLoading ? (
+                        <p className="py-6 text-center text-[12.5px] text-muted">Loading images…</p>
+                      ) : (
+                        <div className="mt-3 grid max-h-64 grid-cols-3 gap-2 overflow-y-auto pr-1 sm:grid-cols-5">
+                          {filteredMedia.map((m) => {
+                            const selected = editingProduct.image === m.url;
+                            return (
+                              <button
+                                key={m.url}
+                                type="button"
+                                onClick={() => {
+                                  setEditingProduct({ ...editingProduct, image: m.url });
+                                  setMediaOpen(false);
+                                }}
+                                title={`${m.group}: ${m.name}`}
+                                className={`overflow-hidden rounded-lg border p-1 text-left transition-colors ${
+                                  selected
+                                    ? "border-accent bg-paper-3"
+                                    : "border-rule bg-logo-plate hover:border-rule-strong"
+                                }`}
+                              >
+                                <div className="flex aspect-square items-center justify-center overflow-hidden rounded">
+                                  <img
+                                    src={m.url}
+                                    alt={m.name}
+                                    loading="lazy"
+                                    className="h-full w-full object-contain"
+                                  />
+                                </div>
+                                <span className="mt-1 block truncate text-[10px] text-ink-2">
+                                  {m.name}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
+                  )}
                 </div>
 
                 <label className="block text-[12.5px] font-semibold text-ink">
@@ -1775,7 +2106,7 @@ export function AdminDashboardClient({
 
                 <div className="grid gap-3 sm:grid-cols-2">
                   <label className="text-[12.5px] font-semibold text-ink">
-                    Lead time
+                    Lead time / availability
                     <input
                       value={editingProduct.leadTime || ""}
                       onChange={(e) =>
@@ -1785,38 +2116,17 @@ export function AdminDashboardClient({
                     />
                   </label>
                   <label className="text-[12.5px] font-semibold text-ink">
-                    Image URL
+                    URL slug (optional)
                     <input
-                      value={editingProduct.image || ""}
+                      value={editingProduct.slug || ""}
                       onChange={(e) =>
-                        setEditingProduct({ ...editingProduct, image: e.target.value })
+                        setEditingProduct({ ...editingProduct, slug: e.target.value })
                       }
-                      placeholder="/images/..."
-                      className={`${inputCls} mt-1 font-normal`}
+                      placeholder="auto-generated-from-name"
+                      className={`${inputCls} mt-1 font-mono text-[12px] font-normal`}
                     />
                   </label>
                 </div>
-
-                <label className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-dashed border-rule-strong bg-paper px-4 py-2 text-[12.5px] font-semibold text-ink hover:border-accent">
-                  <RiUploadCloud2Line className="h-4 w-4" />
-                  Upload photo (optional)
-                  <input
-                    type="file"
-                    accept=".jpg,.jpeg,.png,.webp"
-                    className="hidden"
-                    onChange={async (ev) => {
-                      const f = ev.target.files?.[0];
-                      if (!f) return;
-                      try {
-                        const res = await uploadFile(f, "image");
-                        setEditingProduct({ ...editingProduct, image: res.url });
-                        notify("Image uploaded.");
-                      } catch (err) {
-                        notify(err instanceof Error ? err.message : "Image upload failed", "error");
-                      }
-                    }}
-                  />
-                </label>
 
                 <label className="block text-[12.5px] font-semibold text-ink">
                   Technical specs (one per line: Label: Value)

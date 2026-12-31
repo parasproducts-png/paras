@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { verifyAdminRequest } from "@/lib/auth";
@@ -9,14 +10,14 @@ const productSchema = z.object({
   slug: z.string().trim().optional(),
   sku: z.string().trim().min(2).max(80),
   categorySlug: z.string().trim().min(1),
-  subCategory: z.string().trim().max(120).optional(),
+  subCategory: z.string().trim().max(120).nullable().optional(),
   brandSlug: z.string().trim().min(1),
   shortDescription: z.string().trim().min(4).max(400),
   description: z.string().trim().min(4).max(4000),
   image: z.string().trim().min(1),
-  indicativeMrp: z.number().nonnegative().nullable(),
-  mrpUnit: z.string().trim().min(1).max(60),
-  showMrp: z.boolean().default(true),
+  indicativeMrp: z.number().nonnegative().nullable().default(null),
+  mrpUnit: z.string().trim().min(1).max(60).default("per kg"),
+  showMrp: z.boolean().default(false),
   mrpNote: z.string().trim().max(300).optional(),
   packSizes: z.array(z.string().trim().min(1)).default([]),
   substrates: z.array(z.string().trim().min(1)).default([]),
@@ -51,12 +52,17 @@ export async function POST(req: NextRequest) {
       const product = {
         id: generateId("prod"),
         ...parsed.data,
+        subCategory: parsed.data.subCategory?.trim() || undefined,
         slug: uniqueSlug,
         updatedAt: new Date().toISOString(),
       };
-      db.products.unshift(product);
+      db.products.push(product);
       return product;
     });
+
+    revalidatePath("/", "layout");
+    revalidatePath("/products");
+    revalidatePath(`/products/${created.slug}`);
 
     return NextResponse.json({ ok: true, product: created }, { status: 201 });
   } catch {
