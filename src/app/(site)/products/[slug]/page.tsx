@@ -190,15 +190,31 @@ export default async function ProductDetailPage({
       <div className="mx-auto max-w-[1440px] px-4 pt-10 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <div className="overflow-hidden rounded-2xl border border-rule bg-paper-2">
-              <img
-                src={safeImageSrc(product.image)}
-                alt={`${product.name} — ${brand ? brand.name : "Paras Products"} ${category ? category.name : "printing consumable"}`}
-                width={800}
-                height={600}
-                className="photo-editorial aspect-[4/3] w-full object-cover"
-              />
-            </div>
+            {(() => {
+              const detailImgSrc = safeImageSrc(product.image);
+              const isPackShot = detailImgSrc.startsWith("/images/catalogue/");
+              return (
+                <div
+                  className={
+                    isPackShot
+                      ? "flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-2xl border border-rule bg-logo-plate p-4 sm:p-6"
+                      : "overflow-hidden rounded-2xl border border-rule bg-paper-2"
+                  }
+                >
+                  <img
+                    src={detailImgSrc}
+                    alt={`${product.name} — ${brand ? brand.name : "Paras Products"} ${category ? category.name : "printing consumable"}`}
+                    width={800}
+                    height={600}
+                    className={
+                      isPackShot
+                        ? "h-full w-full rounded-lg object-contain"
+                        : "photo-editorial aspect-[4/3] w-full object-cover"
+                    }
+                  />
+                </div>
+              );
+            })()}
 
             <dl className="mt-6 grid grid-cols-3 gap-4 border-t border-rule pt-5 text-[13px]">
               <div>

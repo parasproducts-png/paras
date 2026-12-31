@@ -71,6 +71,7 @@ export function ProductCard({
       : null;
 
   const imageSrc = safeImageSrc(product.image);
+  const isRealPackPhoto = imageSrc.startsWith("/images/catalogue/");
   const dropTone = INK_DROP_IMAGE_TONES[imageSrc];
   const toneKey = CATEGORY_TONES[product.categorySlug] || "cyan";
   const tone = dropTone || TONE_VARS[toneKey];
@@ -187,13 +188,18 @@ export function ProductCard({
             />
           </svg>
         ) : (
-          <div className="ink-tag-rect">
+          <div className={isRealPackPhoto ? "ink-tag-rect ink-tag-rect--contain" : "ink-tag-rect"}>
             <img
               src={imageSrc}
               alt={product.name}
               width={640}
               height={480}
-              className="photo-editorial h-full w-full object-cover"
+              loading="lazy"
+              className={
+                isRealPackPhoto
+                  ? "ink-tag-img h-full w-full object-contain"
+                  : "ink-tag-img photo-editorial h-full w-full object-cover"
+              }
             />
           </div>
         )}

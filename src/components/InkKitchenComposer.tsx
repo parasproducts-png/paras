@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import {
   RiCheckLine,
   RiCheckboxCircleLine,
@@ -8,6 +8,7 @@ import {
   RiLoader4Line,
   RiPaletteLine,
   RiSendPlaneLine,
+  RiSipLine,
 } from "@remixicon/react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import {
@@ -29,6 +30,9 @@ import {
   rgbToOklch,
 } from "@/lib/color";
 import { buildWhatsAppUrl } from "@/lib/utils";
+
+type EyeDropperInstance = { open: () => Promise<{ sRGBHex: string }> };
+type EyeDropperCtor = new () => EyeDropperInstance;
 
 type ColorFormat = "HEX" | "RGB" | "CMYK" | "HSL" | "HSV" | "LAB" | "OKLCH" | "HWB";
 const FORMAT_TABS: ColorFormat[] = ["CMYK", "HEX", "RGB", "HSL", "HSV", "LAB", "OKLCH", "HWB"];
@@ -221,6 +225,10 @@ export function InkKitchenComposer({
   const [activeTab, setActiveTab] = useState<ColorFormat>("CMYK");
   const [brightness, setBrightness] = useState(() => rgbToHsv(hexToRgb(safeInitial)).v || 100);
   const [copiedKey, setCopiedKey] = useState<ColorFormat | null>(null);
+  const [dropperActive, setDropperActive] = useState(false);
+  const [dropperNote, setDropperNote] = useState<string>("");
+  const nativePickerRef = useRef<HTMLInputElement>(null);
+  const [eyeDropperSupported, setEyeDropperSupported] = useState(false);
 
   const [finishType, setFinishType] = useState("Gloss offset");
   const [substrate, setSubstrate] = useState("Coated art card or FBB");
@@ -233,6 +241,42 @@ export function InkKitchenComposer({
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [done, setDone] = useState(false);
+
+  const handleOpenDropper = async () => {
+    setDropperNote("");
+    const w = typeof window !== "undefined"
+      ? (window as unknown as { EyeDropper?: EyeDropperCtor })
+      : undefined;
+    if (w?.EyeDropper) {
+      setEyeDropperSupported(true);
+      setDropperActive(true);
+      try {
+        const dropper = new w.EyeDropper();
+        const result = await dropper.open();
+        if (result?.sRGBHex) {
+          const picked = normalizeHex(result.sRGBHex);
+          if (picked) {
+            applyHex(picked, `Sampled ${picked}`);
+            setDropperNote(`Sampled ${picked}`);
+            window.setTimeout(() => setDropperNote(""), 2200);
+          }
+        }
+      } catch (err) {
+        // User pressing Escape throws AbortError — keep quiet
+        if (err instanceof DOMException && err.name === "AbortError") {
+          setDropperNote("");
+        } else {
+          nativePickerRef.current?.click();
+        }
+      } finally {
+        setDropperActive(false);
+      }
+      return;
+    }
+    setDropperNote("Screen dropper not supported here — opened colour picker.");
+    window.setTimeout(() => setDropperNote(""), 2600);
+    nativePickerRef.current?.click();
+  };
 
   const rgb = useMemo(() => hexToRgb(shadeHex), [shadeHex]);
   const cmyk = useMemo(() => rgbToCmyk(rgb), [rgb]);
@@ -344,67 +388,82 @@ export function InkKitchenComposer({
       </div>
 
       <div className="grid gap-8 p-5 sm:p-8 lg:grid-cols-12">
-        {/* Left: Color wheel + live swatch + multi-format controls */}
+        {/* Left: Color wheel (~50% page width on desktop) + live swatch + multi-format controls */}
         <div className="min-w-0 space-y-6 lg:col-span-6">
-          {/* Wheel & live preview side-by-side on tablet+ */}
-          <div className="grid items-center gap-5 sm:grid-cols-2">
-            <div className="flex flex-col items-center">
-              <SegmentedColorWheel
-                hex={shadeHex}
-                brightness={brightness}
-                onPick={(picked, label) => applyHex(picked, label, false)}
+          {/* Full-column radial colour wheel */}
+          <div className="flex flex-col items-center">
+            <SegmentedColorWheel
+              hex={shadeHex}
+              brightness={brightness}
+              onPick={(picked, label) => applyHex(picked, label, false)}
+            />
+            <div className="mt-4 w-full max-w-[460px]">
+              <div className="flex items-center justify-between text-[12.5px] text-muted">
+                <span>Value / depth</span>
+                <span className="font-mono tabular-nums text-ink">{brightness}%</span>
+              </div>
+              <input
+                type="range"
+                aria-label="Colour wheel brightness value"
+                min={15}
+                max={100}
+                value={brightness}
+                onChange={(e) => {
+                  const nextV = Number(e.target.value);
+                  setBrightness(nextV);
+                  const nextHex = rgbToHex(hsvToRgb({ h: hsv.h, s: hsv.s, v: nextV }));
+                  applyHex(nextHex, undefined, false);
+                }}
+                className="ik-slider mt-1"
               />
-              <div className="mt-3 w-full max-w-[260px]">
-                <div className="flex items-center justify-between text-[12px] text-muted">
-                  <span>Value / depth</span>
-                  <span className="font-mono tabular-nums text-ink">{brightness}%</span>
-                </div>
-                <input
-                  type="range"
-                  aria-label="Colour wheel brightness value"
-                  min={15}
-                  max={100}
-                  value={brightness}
-                  onChange={(e) => {
-                    const nextV = Number(e.target.value);
-                    setBrightness(nextV);
-                    const nextHex = rgbToHex(hsvToRgb({ h: hsv.h, s: hsv.s, v: nextV }));
-                    applyHex(nextHex, undefined, false);
-                  }}
-                  className="ik-slider mt-1"
-                />
+            </div>
+          </div>
+
+          {/* Compact live swatch + real Eyedropper & native picker row */}
+          <div className="grid gap-3 sm:grid-cols-12 sm:items-stretch">
+            <div
+              className="shade-preview flex min-h-[84px] flex-col justify-between rounded-2xl p-3.5 transition-colors sm:col-span-7"
+              style={{ backgroundColor: shadeHex }}
+            >
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="rounded-md bg-scrim px-2 py-0.5 font-mono text-[11.5px] text-ink">
+                  {shadeRef || "Custom shade"}
+                </span>
+                <span className="rounded-md bg-scrim px-2 py-0.5 font-mono text-[11.5px] font-semibold tabular-nums text-ink">
+                  {shadeHex}
+                </span>
+              </div>
+              <div className="mt-2 w-fit rounded-lg bg-scrim px-2.5 py-1">
+                <p className="text-[12.5px] font-semibold leading-tight text-ink">
+                  {finishType} <span className="font-normal text-ink-2">· {substrate}</span>
+                </p>
               </div>
             </div>
 
-            <div className="space-y-4">
-              <div
-                className="shade-preview flex min-h-[188px] flex-col justify-between rounded-2xl p-4 transition-colors"
-                style={{ backgroundColor: shadeHex }}
+            <div className="flex flex-col justify-between gap-2 sm:col-span-5">
+              <button
+                type="button"
+                onClick={handleOpenDropper}
+                disabled={dropperActive}
+                aria-pressed={dropperActive}
+                title="Pick any colour directly from your screen"
+                className="btn-primary min-h-[42px] w-full gap-2 px-3.5 text-[13px]"
               >
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="rounded-md bg-scrim px-2.5 py-1 font-mono text-[12px] text-ink">
-                    {shadeRef || "Custom shade"}
-                  </span>
-                  <span className="rounded-md bg-scrim px-2.5 py-1 font-mono text-[12px] text-ink">
-                    {shadeHex}
-                  </span>
-                </div>
-                <div className="w-fit rounded-lg bg-scrim px-3 py-1.5">
-                  <p className="text-[16px] font-semibold text-ink">{finishType}</p>
-                  <p className="text-[12px] text-ink-2">{substrate}</p>
-                </div>
-              </div>
+                <RiSipLine className="h-4 w-4 shrink-0" aria-hidden="true" />
+                {dropperActive ? "Sampling…" : "Eyedropper"}
+              </button>
 
-              <label className="flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-rule bg-paper px-3.5 py-2.5 text-[13px] text-ink-2">
-                <span className="flex items-center gap-2.5">
+              <label className="flex min-h-[40px] cursor-pointer items-center justify-between gap-2 rounded-xl border border-rule bg-paper px-3 py-1.5 text-[12.5px] text-ink-2 transition-colors hover:border-rule-strong">
+                <span className="flex items-center gap-2">
                   <input
+                    ref={nativePickerRef}
                     type="color"
-                    aria-label="Pick visual approximation colour"
+                    aria-label="Open native colour picker"
                     value={shadeHex}
                     onChange={(e) => applyHex(e.target.value, shadeRef)}
-                    className="h-8 w-10 cursor-pointer rounded border-0 bg-transparent p-0"
+                    className="h-6 w-8 cursor-pointer rounded border-0 bg-transparent p-0"
                   />
-                  <span>Eyedropper / native picker</span>
+                  <span>Colour picker</span>
                 </span>
                 <span
                   className="font-mono text-[11px] font-semibold tabular-nums"
@@ -413,6 +472,19 @@ export function InkKitchenComposer({
                   {shadeHex}
                 </span>
               </label>
+
+              {dropperNote && (
+                <p
+                  role="status"
+                  aria-live="polite"
+                  className="text-center text-[11.5px] font-medium text-accent sm:text-left"
+                >
+                  {dropperNote}
+                </p>
+              )}
+              {!dropperNote && eyeDropperSupported && (
+                <span className="sr-only">Screen eyedropper is supported in this browser.</span>
+              )}
             </div>
           </div>
 
@@ -605,6 +677,49 @@ export function InkKitchenComposer({
                     className="field-input mt-1.5"
                   />
                 </label>
+                <div className="block text-[13px] font-semibold text-ink">
+                  <label htmlFor="ik-form-hex">HEX code</label>
+                  <div className="relative mt-1.5 flex items-center">
+                    <span
+                      aria-hidden="true"
+                      className="pointer-events-none absolute left-3 h-4 w-4 rounded border border-rule-strong"
+                      style={{ backgroundColor: shadeHex }}
+                    />
+                    <input
+                      id="ik-form-hex"
+                      required
+                      name="shadeHex"
+                      value={hexDraft}
+                      onChange={(e) => {
+                        const val = e.target.value.toUpperCase();
+                        setHexDraft(val);
+                        const valid = normalizeHex(val);
+                        if (valid) {
+                          setShadeHex(valid);
+                          setBrightness(Math.max(15, rgbToHsv(hexToRgb(valid)).v));
+                        }
+                      }}
+                      onBlur={() => setHexDraft(shadeHex)}
+                      placeholder="#C9A14E"
+                      className="field-input pl-9 pr-10 font-mono uppercase tabular-nums"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => copyFormat("HEX", shadeHex)}
+                      title="Copy HEX code"
+                      aria-label="Copy HEX code"
+                      className="absolute right-2 rounded-md p-1.5 text-muted transition-colors hover:text-accent"
+                    >
+                      {copiedKey === "HEX" ? (
+                        <RiCheckLine className="h-4 w-4 text-success" aria-hidden="true" />
+                      ) : (
+                        <RiFileCopyLine className="h-4 w-4" aria-hidden="true" />
+                      )}
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div className="grid gap-4 sm:grid-cols-2">
                 <label className="block text-[13px] font-semibold text-ink">
                   Ink system or finish
                   <select
@@ -621,8 +736,6 @@ export function InkKitchenComposer({
                     <option>Metallic or screen</option>
                   </select>
                 </label>
-              </div>
-              <div className="grid gap-4 sm:grid-cols-2">
                 <label className="block text-[13px] font-semibold text-ink">
                   Target substrate
                   <input
@@ -632,6 +745,8 @@ export function InkKitchenComposer({
                     className="field-input mt-1.5"
                   />
                 </label>
+              </div>
+              <div className="grid gap-4 sm:grid-cols-2">
                 <label className="block text-[13px] font-semibold text-ink">
                   Batch quantity
                   <input
@@ -639,6 +754,15 @@ export function InkKitchenComposer({
                     value={quantity}
                     onChange={(e) => setQuantity(e.target.value)}
                     className="field-input mt-1.5"
+                  />
+                </label>
+                <label className="block text-[13px] font-semibold text-ink">
+                  CMYK equivalent
+                  <input
+                    readOnly
+                    value={`${cmyk.c}% ${cmyk.m}% ${cmyk.y}% ${cmyk.k}%`}
+                    aria-label="Calculated CMYK equivalent"
+                    className="field-input mt-1.5 cursor-default bg-paper-2 font-mono tabular-nums text-ink-2"
                   />
                 </label>
               </div>

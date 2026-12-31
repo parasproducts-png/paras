@@ -1847,7 +1847,7 @@ li:has(> .ink-row) {
 
 .ink-tag-rect {
   width: 100%;
-  height: 104px;
+  height: 112px;
   overflow: hidden;
   border-radius: 8px;
   background-color: var(--color-paper);
@@ -1856,9 +1856,29 @@ li:has(> .ink-row) {
     0 10px 20px -10px color-mix(in oklch, var(--tag-pigment, var(--color-ink)) 26%, transparent);
 }
 
+.ink-tag-rect--contain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  background-color: var(--color-logo-plate);
+}
+
+.ink-tag-img {
+  display: block;
+  transition: transform 280ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.ink-tag-rect--contain .ink-tag-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
 @media (min-width: 640px) {
   .ink-tag-specimen {
-    min-height: 190px;
+    min-height: 204px;
     padding-inline: var(--space-md);
     padding-bottom: var(--space-sm);
   }
@@ -1866,8 +1886,11 @@ li:has(> .ink-row) {
     width: min(220px, 100%);
   }
   .ink-tag-rect {
-    height: 178px;
+    height: 196px;
     border-radius: 10px;
+  }
+  .ink-tag-rect--contain {
+    padding: 10px;
   }
 }
 
@@ -1883,6 +1906,11 @@ li:has(> .ink-row) {
   transform: translateY(-3px) rotate(1.2deg);
 }
 
+.ink-tag:hover .ink-tag-img,
+.ink-tag:focus-within .ink-tag-img {
+  transform: scale(1.035);
+}
+
 .ink-tag-sku {
   color: var(--tag-pigment, var(--color-accent));
 }
@@ -1890,13 +1918,16 @@ li:has(> .ink-row) {
 @media (prefers-reduced-motion: reduce) {
   .ink-tag,
   .ink-tag-overlay,
-  .ink-tag-wash {
+  .ink-tag-wash,
+  .ink-tag-img {
     transition: none;
   }
   .ink-tag:hover,
   .ink-tag:focus-within,
   .ink-tag:hover .ink-tag-wash,
-  .ink-tag:focus-within .ink-tag-wash {
+  .ink-tag:focus-within .ink-tag-wash,
+  .ink-tag:hover .ink-tag-img,
+  .ink-tag:focus-within .ink-tag-img {
     transform: none;
   }
 }
@@ -2185,12 +2216,18 @@ li:has(> .ink-row) {
    InkKitchenComposer — Segmented Radial Colour Wheel & Multi-Format Studio
    ========================================================================= */
 .ik-wheel-wrap {
-  width: min(100%, 272px);
+  width: min(100%, 460px);
   aspect-ratio: 1 / 1;
   border-radius: 50%;
-  padding: var(--space-2xs);
+  padding: var(--space-xs);
   background-color: var(--color-paper);
-  box-shadow: 0 12px 28px color-mix(in oklch, var(--color-ink) 10%, transparent);
+  box-shadow: 0 16px 36px color-mix(in oklch, var(--color-ink) 12%, transparent);
+}
+
+@media (max-width: 639px) {
+  .ik-wheel-wrap {
+    width: min(100%, 340px);
+  }
 }
 
 .ik-wheel {
