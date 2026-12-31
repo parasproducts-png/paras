@@ -52,6 +52,7 @@ export async function POST(req: NextRequest) {
         id: entry.id,
         whatsappUrl: notify.whatsappUrl,
         notified: {
+          openwa: notify.openwaSent,
           email: notify.emailSent,
           webhook: notify.webhookSent,
         },

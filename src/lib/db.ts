@@ -71,14 +71,28 @@ function getPool(): Pool | null {
   return globalThis.__parasPgPool;
 }
 
+function normalizeWhatsappDigits(raw?: string): string | null {
+  if (!raw) return null;
+  const digits = raw.replace(/\D/g, "");
+  if (!digits) return null;
+  return digits.length === 10 ? `91${digits}` : digits;
+}
+
 function mergeSettings(raw?: Partial<SiteSettings>): SiteSettings {
-  return {
+  const envWhatsapp = normalizeWhatsappDigits(
+    process.env.OWNER_WHATSAPP_NUMBER || process.env.NEXT_PUBLIC_WHATSAPP_NUMBER
+  );
+  const merged = {
     ...initialDatabase.settings,
     ...(raw ?? {}),
     inkKitchen: {
       ...initialDatabase.settings.inkKitchen,
       ...(raw?.inkKitchen ?? {}),
     },
+  };
+  return {
+    ...merged,
+    ...(envWhatsapp ? { whatsappNumber: envWhatsapp } : {}),
   };
 }
 
