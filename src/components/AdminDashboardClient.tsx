@@ -718,7 +718,9 @@ export function AdminDashboardClient({
                   ) : (
                     filteredProducts.map((p) => {
                       const imgUrl = safeImageSrc(p.image);
-                      const isPack = imgUrl.startsWith("/images/catalogue/");
+                      const isPack =
+                        imgUrl.startsWith("/images/catalogue/") ||
+                        imgUrl.startsWith("/uploads/");
                       return (
                         <tr key={p.id} className="transition-colors hover:bg-paper-3">
                           <td className="px-4 py-2.5">
@@ -726,7 +728,11 @@ export function AdminDashboardClient({
                               type="button"
                               onClick={() => openEditProduct(p)}
                               title="Click to edit product & image"
-                              className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-lg border border-rule bg-logo-plate"
+                              className={
+                                isPack
+                                  ? "product-stage product-stage--thumb h-12 w-12 rounded-lg p-1"
+                                  : "flex h-12 w-12 items-center justify-center overflow-hidden rounded-lg border border-rule bg-paper-2"
+                              }
                             >
                               <img
                                 src={imgUrl}
@@ -734,7 +740,7 @@ export function AdminDashboardClient({
                                 loading="lazy"
                                 className={
                                   isPack
-                                    ? "h-full w-full object-contain p-0.5"
+                                    ? "object-contain"
                                     : "h-full w-full object-cover"
                                 }
                               />
@@ -1626,6 +1632,25 @@ export function AdminDashboardClient({
                     onChange={(e) => setSettingsForm({ ...settingsForm, whatsappNumber: e.target.value })}
                     className={`${inputCls} mt-1 font-normal`}
                   />
+                  <span className="mt-1 block text-[11px] font-normal text-muted">
+                    If set in Vercel env, NEXT_PUBLIC_WHATSAPP_NUMBER overrides this value.
+                  </span>
+                </label>
+                <label className="text-[12.5px] font-semibold text-ink">
+                  Founded year
+                  <input
+                    type="number"
+                    min={1900}
+                    max={2100}
+                    value={settingsForm.foundedYear}
+                    onChange={(e) =>
+                      setSettingsForm({
+                        ...settingsForm,
+                        foundedYear: Number(e.target.value) || settingsForm.foundedYear,
+                      })
+                    }
+                    className={`${inputCls} mt-1 font-normal`}
+                  />
                 </label>
                 <label className="text-[12.5px] font-semibold text-ink">
                   Experience label
@@ -1954,13 +1979,14 @@ export function AdminDashboardClient({
                 <div className="rounded-xl border border-rule-strong bg-paper p-4">
                   <div className="grid items-center gap-4 sm:grid-cols-12">
                     <div className="sm:col-span-4">
-                      <div className="flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-xl border border-rule bg-logo-plate p-2">
+                      <div className="product-stage aspect-[4/3] w-full rounded-xl p-3">
                         <img
                           src={safeImageSrc(editingProduct.image)}
                           alt={editingProduct.name || "Product preview"}
                           className={
-                            safeImageSrc(editingProduct.image).startsWith("/images/catalogue/")
-                              ? "h-full w-full object-contain"
+                            safeImageSrc(editingProduct.image).startsWith("/images/catalogue/") ||
+                            safeImageSrc(editingProduct.image).startsWith("/uploads/")
+                              ? "object-contain"
                               : "h-full w-full rounded object-cover"
                           }
                         />

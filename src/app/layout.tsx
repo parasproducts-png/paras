@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     template: "%s | Paras Products",
   },
   description:
-    "Authorised Channel Partner since 1996 for offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, paper rolls, and Paras Ink Matching Centre. Delivery across India. Govt Tenders accepted.",
+    "Authorised Channel Partner since 1998 for offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, paper rolls, and Paras Ink Matching Centre. Delivery across India. Govt Tenders accepted.",
   alternates: {
     canonical: siteUrl,
   },

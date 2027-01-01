@@ -1856,12 +1856,118 @@ li:has(> .ink-row) {
     0 10px 20px -10px color-mix(in oklch, var(--tag-pigment, var(--color-ink)) 26%, transparent);
 }
 
+/* Professional studio pedestal backdrop for varied-aspect product pack shots */
+.product-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      88% 72% at 50% 34%,
+      color-mix(in oklch, #ffffff 94%, var(--tag-pigment, var(--color-accent))) 0%,
+      color-mix(in oklch, var(--tag-pigment, var(--color-accent)) 9%, var(--color-paper-2)) 58%,
+      color-mix(in oklch, var(--tag-soft, var(--color-accent)) 18%, var(--color-paper-3)) 100%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in oklch, var(--tag-pigment, var(--color-accent)) 6%, var(--color-paper-2)) 0%,
+      color-mix(in oklch, var(--color-paper) 90%, var(--tag-soft, var(--color-accent))) 66%,
+      color-mix(in oklch, var(--tag-pigment, var(--color-accent)) 16%, var(--color-paper-3)) 100%
+    );
+  box-shadow:
+    inset 0 1px 0 color-mix(in oklch, #ffffff 80%, transparent),
+    inset 0 0 0 1px color-mix(in oklch, var(--tag-pigment, var(--color-rule-strong)) 22%, transparent);
+}
+
+.product-stage::after {
+  content: "";
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  bottom: 6%;
+  height: 10px;
+  border-radius: 9999px;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at center,
+    color-mix(in oklch, var(--color-ink) 18%, transparent) 0%,
+    transparent 74%
+  );
+  filter: blur(4px);
+}
+
+.product-stage--thumb::after {
+  display: none;
+}
+
+.product-stage--hero {
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.product-stage--hero::after {
+  left: 20%;
+  right: 20%;
+  bottom: 5.5%;
+  height: 16px;
+  filter: blur(7px);
+}
+
+[data-theme="dark"] .product-stage {
+  background:
+    radial-gradient(
+      85% 70% at 50% 34%,
+      color-mix(in oklch, var(--color-paper-3) 90%, var(--tag-pigment, var(--color-accent))) 0%,
+      color-mix(in oklch, var(--tag-pigment, var(--color-accent)) 18%, var(--color-paper-2)) 58%,
+      color-mix(in oklch, var(--tag-soft, var(--color-accent)) 14%, var(--color-paper)) 100%
+    ),
+    linear-gradient(
+      180deg,
+      color-mix(in oklch, var(--tag-pigment, var(--color-accent)) 10%, var(--color-paper-2)) 0%,
+      color-mix(in oklch, var(--color-paper-2) 86%, var(--color-paper)) 66%,
+      color-mix(in oklch, var(--tag-pigment, var(--color-accent)) 18%, var(--color-paper)) 100%
+    );
+  box-shadow:
+    inset 0 1px 0 color-mix(in oklch, #ffffff 14%, transparent),
+    inset 0 0 0 1px color-mix(in oklch, var(--tag-pigment, var(--color-rule-strong)) 34%, transparent);
+}
+
+[data-theme="dark"] .product-stage::after {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0.48) 0%,
+    transparent 74%
+  );
+}
+
+.product-stage > img {
+  position: relative;
+  z-index: 1;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  filter: drop-shadow(0 10px 16px color-mix(in oklch, var(--color-ink) 15%, transparent));
+}
+
+.product-stage--thumb > img {
+  border-radius: 3px;
+  filter: drop-shadow(0 2px 4px color-mix(in oklch, var(--color-ink) 14%, transparent));
+}
+
+[data-theme="dark"] .product-stage > img {
+  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.48));
+}
+
 .ink-tag-rect--contain {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 6px;
-  background-color: var(--color-logo-plate);
+  padding: 8px;
 }
 
 .ink-tag-img {
@@ -1870,10 +1976,12 @@ li:has(> .ink-row) {
 }
 
 .ink-tag-rect--contain .ink-tag-img {
-  width: 100%;
-  height: 100%;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
 @media (min-width: 640px) {

@@ -35,7 +35,7 @@ export const dynamic = "force-dynamic";
 export const metadata = buildPageMetadata({
   title: "Paras Products | Offset, Flexo, Web, Digital & UV Inks, Pressroom Chemicals & Ink Matching Centre",
   description:
-    "Authorised B2B supplier since 1996 for offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, plotter and thermal lamination paper rolls, CTP plates, rubber blankets, adhesives, and Pantone Ink Matching.",
+    "Authorised B2B supplier since 1998 for offset, flexo, web, digital and UV inks, pressroom chemicals, digital media, PET, PP, plotter and thermal lamination paper rolls, CTP plates, rubber blankets, adhesives, and Pantone Ink Matching.",
   path: "/",
   keywords: [
     "offset inks",
@@ -337,7 +337,7 @@ export default async function HomePage() {
           <div className="mt-16">
             <JourneyCards
               id="company-journey"
-              ariaLabel="Paras Products company journey milestones from 1996 to 2027"
+              ariaLabel="Paras Products company journey milestones from 1998 to 2027"
               steps={settings.milestones.map((m, i) => ({
                 marker: m.year,
                 title: m.title,

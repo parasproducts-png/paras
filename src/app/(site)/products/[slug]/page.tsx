@@ -167,12 +167,34 @@ export default async function ProductDetailPage({
           <div className="lg:col-span-6">
             {(() => {
               const detailImgSrc = safeImageSrc(product.image);
-              const isPackShot = detailImgSrc.startsWith("/images/catalogue/");
+              const isPackShot =
+                detailImgSrc.startsWith("/images/catalogue/") ||
+                detailImgSrc.startsWith("/uploads/");
+              const toneMap: Record<string, { pigment: string; soft: string }> = {
+                "inks-and-varnish": { pigment: "var(--color-cyan)", soft: "var(--ps-cyan-rim)" },
+                "rubber-blankets": { pigment: "var(--color-yellow)", soft: "var(--ps-lime-rim)" },
+                "ctp-plates": { pigment: "var(--color-cyan)", soft: "var(--ps-cyan-rim)" },
+                "packaging-adhesives-hotmelt": { pigment: "var(--ps-coral-rim)", soft: "var(--color-yellow)" },
+                "stitching-wire": { pigment: "var(--color-yellow)", soft: "var(--ps-lime-rim)" },
+                "plotter-paper-roll": { pigment: "var(--color-success)", soft: "var(--ps-lime-rim)" },
+                "thermal-lamination-roll": { pigment: "var(--color-yellow)", soft: "var(--color-accent)" },
+                "pet-pp-films": { pigment: "var(--color-success)", soft: "var(--ps-lime-rim)" },
+                "backlit-laser-inkjet-label-face-films": { pigment: "var(--color-cyan)", soft: "var(--ps-cyan-rim)" },
+                "digital-stickers-allied-products": { pigment: "var(--color-magenta)", soft: "var(--ps-coral-rim)" },
+              };
+              const stageTone = toneMap[product.categorySlug] || {
+                pigment: "var(--color-accent)",
+                soft: "var(--ps-violet-rim)",
+              };
               return (
                 <div
+                  style={{
+                    ["--tag-pigment" as string]: stageTone.pigment,
+                    ["--tag-soft" as string]: stageTone.soft,
+                  }}
                   className={
                     isPackShot
-                      ? "flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-2xl border border-rule bg-logo-plate p-4 sm:p-6"
+                      ? "product-stage product-stage--hero aspect-[4/3] w-full"
                       : "overflow-hidden rounded-2xl border border-rule bg-paper-2"
                   }
                 >
@@ -183,7 +205,7 @@ export default async function ProductDetailPage({
                     height={600}
                     className={
                       isPackShot
-                        ? "h-full w-full rounded-lg object-contain"
+                        ? "rounded-lg object-contain"
                         : "photo-editorial aspect-[4/3] w-full object-cover"
                     }
                   />

@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { verifyAdminRequest } from "@/lib/auth";
 import { mutateDb } from "@/lib/db";
@@ -7,6 +8,10 @@ export async function PATCH(req: NextRequest) {
   if (!session) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   try {
     const body = await req.json();
+    const parsedYear =
+      body.foundedYear !== undefined && Number.isFinite(Number(body.foundedYear))
+        ? Number(body.foundedYear)
+        : undefined;
     const updated = await mutateDb((db) => {
       db.settings = {
         ...db.settings,
@@ -22,11 +27,17 @@ export async function PATCH(req: NextRequest) {
         ...(body.businessHours !== undefined ? { businessHours: String(body.businessHours) } : {}),
         ...(body.gstNumber !== undefined ? { gstNumber: String(body.gstNumber) } : {}),
         ...(body.gstNote !== undefined ? { gstNote: String(body.gstNote) } : {}),
+        ...(parsedYear !== undefined ? { foundedYear: parsedYear } : {}),
         ...(body.yearsExperienceLabel !== undefined ? { yearsExperienceLabel: String(body.yearsExperienceLabel) } : {}),
         ...(body.inkKitchen ? { inkKitchen: { ...db.settings.inkKitchen, ...body.inkKitchen } } : {}),
       };
       return db.settings;
     });
+    revalidatePath("/", "layout");
+    revalidatePath("/about");
+    revalidatePath("/contact");
+    revalidatePath("/products");
+    revalidatePath("/ink-kitchen");
     return NextResponse.json({ ok: true, settings: updated });
   } catch {
     return NextResponse.json({ error: "Failed to save settings" }, { status: 500 });

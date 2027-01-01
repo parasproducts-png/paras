@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { verifyAdminRequest } from "@/lib/auth";
@@ -10,6 +11,7 @@ const docSchema = z.object({
   categorySlug: z.string().trim().optional(),
   productId: z.string().trim().optional(),
   description: z.string().trim().min(2).max(1000),
+  fileUrl: z.string().trim().optional(),
   uploadedFileName: z.string().trim().optional(),
   fileSizeLabel: z.string().trim().default("Generated PDF"),
 });
@@ -26,9 +28,11 @@ export async function POST(req: NextRequest) {
       ...parsed.data,
       updatedAt: new Date().toISOString().slice(0, 10),
     };
-    db.documents.unshift(item);
+    db.documents.push(item);
     return item;
   });
+  revalidatePath("/", "layout");
+  revalidatePath("/resources");
   return NextResponse.json({ ok: true, document: created }, { status: 201 });
 }
 
@@ -40,5 +44,7 @@ export async function DELETE(req: NextRequest) {
   await mutateDb((db) => {
     db.documents = db.documents.filter((d) => d.id !== id);
   });
+  revalidatePath("/", "layout");
+  revalidatePath("/resources");
   return NextResponse.json({ ok: true });
 }

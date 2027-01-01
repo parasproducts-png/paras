@@ -20,16 +20,16 @@ import {
 export const dynamic = "force-dynamic";
 
 export const metadata = buildPageMetadata({
-  title: "About Paras Products: Our Story, Founder & Journey Since 1996",
+  title: "About Paras Products: Our Story, Founder & Journey Since 1998",
   description:
-    "Founded in 1996 by Mr. Narendra Vishwakarma, Paras Products delivers printing inks, pressroom consumables, digital media, authorised partnerships, and Ink Matching Centre support across India.",
+    "Founded in 1998 by Mr. Narendra Vishwakarma, Paras Products delivers printing inks, pressroom consumables, digital media, authorised partnerships, and Ink Matching Centre support across India.",
   path: "/about",
   image: "/images/founder-narendra-vishwakarma.jpg",
   imageAlt: "Mr. Narendra Vishwakarma, Founder of Paras Products",
   keywords: [
     "about Paras Products",
     "Narendra Vishwakarma Paras Products",
-    "printing ink supplier since 1996",
+    "printing ink supplier since 1998",
     "Toyo Ink India Pvt Ltd partner",
     "Polyplex Corporation Ltd",
     "TechNova digital print media",
@@ -110,7 +110,7 @@ export default async function AboutPage() {
 
           <div className="space-y-4 text-[15px] leading-relaxed text-ink-2 lg:col-span-7 lg:col-start-1">
             <p>
-              The roots of Paras Products trace back to an early understanding of the printing and newspaper industry. Before establishing Paras Products in 1996,{" "}
+              The roots of Paras Products trace back to an early understanding of the printing and newspaper industry. Before establishing Paras Products in 1998,{" "}
               <strong className="font-semibold text-ink">Mr. Narendra Vishwakarma</strong>{" "}
               gained close exposure to the industry through his father&apos;s professional association as Personal Assistant to the founder of the{" "}
               <strong className="font-semibold text-ink">Dainik Bhaskar Group</strong>.
@@ -171,7 +171,7 @@ export default async function AboutPage() {
           </div>
         </div>
 
-        {/* Full Official Journey (1996-2027) */}
+        {/* Full Official Journey (1998-2027) */}
         <div className="mt-20">
           <h2 data-aos="ink-title" className="text-3xl font-bold tracking-[-0.02em] text-ink">
             Our journey through the years
@@ -182,7 +182,7 @@ export default async function AboutPage() {
           <div className="mt-12">
             <JourneyCards
               id="about-journey"
-              ariaLabel="Paras Products milestones from 1996 to 2027"
+              ariaLabel="Paras Products milestones from 1998 to 2027"
               steps={settings.milestones.map((m, i) => ({
                 marker: m.year,
                 title: m.title,
@@ -254,7 +254,7 @@ export default async function AboutPage() {
           <div className="surface-card p-7 sm:p-9">
             <h2 className="text-2xl font-bold text-ink">Looking ahead</h2>
             <p className="mt-3 text-[15px] leading-relaxed text-ink-2">
-              From our beginnings in 1996 to our continued expansion into new product divisions and technical capabilities, our journey reflects a constant commitment to progress and stronger customer partnerships.
+              From our beginnings in 1998 to our continued expansion into new product divisions and technical capabilities, our journey reflects a constant commitment to progress and stronger customer partnerships.
             </p>
             <p className="mt-4 text-[15px] font-semibold text-ink">
               Paras Products: Growing with the Industry. Built on Trust. Driven by Commitment.

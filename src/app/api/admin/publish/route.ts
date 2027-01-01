@@ -15,6 +15,8 @@ export async function POST(req: NextRequest) {
   revalidatePath("/contact");
   revalidatePath("/ink-kitchen");
   revalidatePath("/sitemap.xml");
+  revalidatePath("/llms.txt");
+  revalidatePath("/llms-full.txt");
 
   return NextResponse.json({
     ok: true,

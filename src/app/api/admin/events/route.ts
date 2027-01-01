@@ -1,3 +1,4 @@
+import { revalidatePath } from "next/cache";
 import { NextResponse, type NextRequest } from "next/server";
 import { z } from "zod";
 import { verifyAdminRequest } from "@/lib/auth";
@@ -29,9 +30,11 @@ export async function POST(req: NextRequest) {
       slug: slugify(parsed.data.title),
       ...parsed.data,
     };
-    db.events.unshift(item);
+    db.events.push(item);
     return item;
   });
+  revalidatePath("/", "layout");
+  revalidatePath("/events");
   return NextResponse.json({ ok: true, event: created }, { status: 201 });
 }
 
@@ -43,5 +46,7 @@ export async function DELETE(req: NextRequest) {
   await mutateDb((db) => {
     db.events = db.events.filter((e) => e.id !== id);
   });
+  revalidatePath("/", "layout");
+  revalidatePath("/events");
   return NextResponse.json({ ok: true });
 }

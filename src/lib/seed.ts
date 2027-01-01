@@ -11179,8 +11179,8 @@ export const initialDatabase: Database = {
   "settings": {
     "companyName": "Paras Products",
     "tagline": "Where Chemistry meets creativity.",
-    "foundedYear": 1996,
-    "yearsExperienceLabel": "30",
+    "foundedYear": 1998,
+    "yearsExperienceLabel": "29",
     "email": "parasproducts@parasproduct.com",
     "phoneDisplay": "+91 93008 82151",
     "phoneRaw": "+919300882151",
@@ -11192,8 +11192,8 @@ export const initialDatabase: Database = {
     "gstNote": "All prices exclude GST. Final B2B pricing is confirmed via formal quotation based on order volume.",
     "stats": [
       {
-        "value": "30",
-        "label": "Years Experience (Since 1996)"
+        "value": "29",
+        "label": "Years Experience (Since 1998)"
       },
       {
         "value": "11",
@@ -11210,7 +11210,7 @@ export const initialDatabase: Database = {
     ],
     "milestones": [
       {
-        "year": "1996",
+        "year": "1998",
         "title": "The Foundation",
         "description": "Paras Products was established by Mr. Narendra Vishwakarma with a vision to bring reliability, accountability, and service excellence to the printing industry's raw material supply chain."
       },
