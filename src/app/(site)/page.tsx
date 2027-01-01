@@ -226,6 +226,16 @@ export default async function HomePage() {
       <section className="kitchen-feature" aria-labelledby="kitchen-heading">
         <div className="kitchen-layout">
           <div className="kitchen-intro" data-aos="ink-title">
+            <div className="mb-4 inline-flex items-center rounded-xl border border-rule bg-logo-plate px-3.5 py-2 shadow-sm">
+              <img
+                src="/brands/shrinaya-industries.jpg"
+                alt="Shrinaya Industries — Inks for a Brighter Tomorrow"
+                width={200}
+                height={74}
+                loading="lazy"
+                className="h-10 w-auto object-contain sm:h-12"
+              />
+            </div>
             <h2 id="kitchen-heading">{settings.inkKitchen.headline}</h2>
             <p>{settings.inkKitchen.subheadline}</p>
           </div>

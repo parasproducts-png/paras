@@ -77,6 +77,15 @@ export default async function InkKitchenPage({
       />
 
       <PageFilm scene="kitchen">
+        <div className="mb-5 inline-flex items-center rounded-xl border border-rule bg-logo-plate px-4 py-2.5 shadow-sm">
+          <img
+            src="/brands/shrinaya-industries.jpg"
+            alt="Shrinaya Industries — Inks for a Brighter Tomorrow"
+            width={240}
+            height={88}
+            className="h-12 w-auto object-contain sm:h-14"
+          />
+        </div>
         <h1 className="text-3xl font-bold leading-tight tracking-[-0.025em] text-ink sm:text-[46px]">
           {inkKitchen.headline}
         </h1>
