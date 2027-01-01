@@ -1,13 +1,18 @@
 import Link from "next/link";
 import {
+  RiDirectionLine,
+  RiHome4Line,
   RiMailLine,
-  RiMapPinLine,
+  RiMapPin2Fill,
   RiPhoneLine,
   RiWhatsappLine,
 } from "@remixicon/react";
 import { BrandMark } from "./BrandMark";
 import { buildWhatsAppUrl, formatPhoneDisplay } from "@/lib/utils";
 import type { Category, SiteSettings } from "@/lib/types";
+
+const PRIMARY_ADDRESS = "Z-20/6, Zone-I, M.P. Nagar, Bhopal (M.P.) 462011";
+const SECONDARY_ADDRESS = "Plot No. 23-24, Satpurawani, Zone-I, M.P. Nagar, Bhopal (M.P.) 462011";
 
 export function Footer({
   settings,
@@ -27,10 +32,16 @@ export function Footer({
     { href: "/contact", label: "Contact" },
   ];
 
-  const mapsQuery = encodeURIComponent(
-    `${settings.companyName}, ${settings.addressLine1}, ${settings.cityStatePin}`
-  );
-  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
+  const primaryAddr = settings.addressLine1 && !settings.addressLine1.includes("Industrial Printing")
+    ? `${settings.addressLine1}, ${settings.cityStatePin}`
+    : PRIMARY_ADDRESS;
+
+  const primaryDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+    `${settings.companyName}, ${primaryAddr}`
+  )}`;
+  const secondaryDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+    `${settings.companyName}, ${SECONDARY_ADDRESS}`
+  )}`;
   const waDisplay = formatPhoneDisplay(settings.whatsappNumber);
   const waUrl = buildWhatsAppUrl(
     settings.whatsappNumber,
@@ -66,23 +77,35 @@ export function Footer({
           </nav>
         </div>
 
-        {/* Hairline divider + clear contact details (Call, WhatsApp, Email, Address) */}
+        {/* Hairline divider + clear contact details (Call, WhatsApp, Email, Directions) */}
         <div className="mt-8 border-t border-rule pt-7">
           <div className="grid gap-5 text-[13.5px] sm:grid-cols-2 lg:grid-cols-4">
-            <a
-              href={`tel:${settings.phoneRaw}`}
-              className="group flex items-start gap-2.5 text-ink-2 transition-colors hover:text-ink"
-            >
+            <div className="flex items-start gap-2.5 text-ink-2">
               <RiPhoneLine className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
-              <span>
+              <div className="space-y-1">
                 <span className="block text-[11.5px] font-medium uppercase tracking-[0.06em] text-muted">
                   Call
                 </span>
-                <span className="mt-0.5 block font-semibold tabular-nums text-ink group-hover:text-accent">
+                <a
+                  href={`tel:${settings.phoneRaw}`}
+                  className="block font-semibold tabular-nums text-ink transition-colors hover:text-accent"
+                >
                   {settings.phoneDisplay}
-                </span>
-              </span>
-            </a>
+                </a>
+                <a
+                  href="tel:+919424558661"
+                  className="block text-[12.5px] tabular-nums text-ink-2 transition-colors hover:text-accent"
+                >
+                  +91 94245 58661
+                </a>
+                <a
+                  href="tel:07554354141"
+                  className="block text-[12.5px] tabular-nums text-ink-2 transition-colors hover:text-accent"
+                >
+                  0755-4354141
+                </a>
+              </div>
+            </div>
 
             <a
               href={waUrl}
@@ -101,39 +124,80 @@ export function Footer({
               </span>
             </a>
 
-            <a
-              href={`mailto:${settings.email}`}
-              className="group flex items-start gap-2.5 text-ink-2 transition-colors hover:text-ink"
-            >
+            <div className="flex items-start gap-2.5 text-ink-2">
               <RiMailLine className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
-              <span className="min-w-0">
+              <div className="min-w-0 space-y-1">
                 <span className="block text-[11.5px] font-medium uppercase tracking-[0.06em] text-muted">
                   Email
                 </span>
-                <span className="mt-0.5 block break-all font-semibold text-ink group-hover:text-accent">
+                <a
+                  href={`mailto:${settings.email}`}
+                  className="block break-all font-semibold text-ink transition-colors hover:text-accent"
+                >
                   {settings.email}
-                </span>
-              </span>
-            </a>
+                </a>
+                <a
+                  href="mailto:parasproductsbpl@gmail.com"
+                  className="block break-all text-[12.5px] text-ink-2 transition-colors hover:text-accent"
+                >
+                  parasproductsbpl@gmail.com
+                </a>
+              </div>
+            </div>
 
-            <a
-              href={mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group flex items-start gap-2.5 text-ink-2 transition-colors hover:text-ink"
-            >
-              <RiMapPinLine className="mt-0.5 h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
-              <span>
-                <span className="block text-[11.5px] font-medium uppercase tracking-[0.06em] text-muted">
-                  Address &middot; Map
+            <div className="space-y-3 text-ink-2">
+              <a
+                href={primaryDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-start gap-2.5 transition-colors hover:text-ink"
+              >
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-rule bg-logo-plate">
+                  <img
+                    src="/brands/google-maps.svg"
+                    alt=""
+                    width={14}
+                    height={14}
+                    className="h-3.5 w-3.5 object-contain"
+                  />
                 </span>
-                <span className="mt-0.5 block leading-snug text-ink group-hover:text-accent">
-                  {settings.addressLine1}
-                  {settings.addressLine2 ? `, ${settings.addressLine2}` : ""},{" "}
-                  {settings.cityStatePin}
+                <span className="min-w-0">
+                  <span className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-[0.06em] text-muted">
+                    <RiMapPin2Fill className="h-3 w-3 text-accent" aria-hidden="true" />
+                    Office &middot; Directions
+                  </span>
+                  <span className="mt-0.5 block leading-snug text-ink group-hover:text-accent">
+                    {primaryAddr}
+                  </span>
                 </span>
-              </span>
-            </a>
+              </a>
+
+              <a
+                href={secondaryDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex items-start gap-2.5 transition-colors hover:text-ink"
+              >
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-rule bg-logo-plate">
+                  <img
+                    src="/brands/google-maps.svg"
+                    alt=""
+                    width={14}
+                    height={14}
+                    className="h-3.5 w-3.5 object-contain"
+                  />
+                </span>
+                <span className="min-w-0">
+                  <span className="flex items-center gap-1 text-[11px] font-semibold uppercase tracking-[0.06em] text-muted">
+                    <RiHome4Line className="h-3 w-3 text-accent" aria-hidden="true" />
+                    Branch / Godown &middot; Directions
+                  </span>
+                  <span className="mt-0.5 block leading-snug text-ink group-hover:text-accent">
+                    {SECONDARY_ADDRESS}
+                  </span>
+                </span>
+              </a>
+            </div>
           </div>
 
           <p className="mt-6 max-w-[82ch] text-[13px] leading-relaxed text-muted">
@@ -146,18 +210,30 @@ export function Footer({
             {settings.businessHours}.
           </p>
 
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 text-[13px] text-muted">
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 pr-16 text-[13px] text-muted sm:pr-0">
             <p>
               © {year} {settings.companyName}. Since {settings.foundedYear}.
             </p>
-            <a
-              href={mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="link-glide hover:text-ink"
-            >
-              Get directions
-            </a>
+            <div className="flex flex-wrap items-center gap-4">
+              <a
+                href={primaryDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-glide inline-flex items-center gap-1.5 font-medium text-ink-2 hover:text-ink"
+              >
+                <RiDirectionLine className="h-4 w-4 text-accent" aria-hidden="true" />
+                Office directions
+              </a>
+              <a
+                href={secondaryDirectionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-glide inline-flex items-center gap-1.5 font-medium text-ink-2 hover:text-ink"
+              >
+                <RiDirectionLine className="h-4 w-4 text-accent" aria-hidden="true" />
+                Godown directions
+              </a>
+            </div>
           </div>
         </div>
       </div>
