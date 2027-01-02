@@ -92,18 +92,6 @@ export function Footer({
                 >
                   {settings.phoneDisplay}
                 </a>
-                <a
-                  href="tel:+919424558661"
-                  className="block text-[12.5px] tabular-nums text-ink-2 transition-colors hover:text-accent"
-                >
-                  +91 94245 58661
-                </a>
-                <a
-                  href="tel:07554354141"
-                  className="block text-[12.5px] tabular-nums text-ink-2 transition-colors hover:text-accent"
-                >
-                  0755-4354141
-                </a>
               </div>
             </div>
 

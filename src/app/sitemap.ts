@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { readDb } from "@/lib/db";
+import { productImage } from "@/lib/product-images";
 import { getSiteUrl, toAbsoluteUrl } from "@/lib/seo";
 
 export const dynamic = "force-dynamic";
@@ -82,7 +83,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     lastModified: product.updatedAt ? new Date(product.updatedAt) : latestProductUpdate,
     changeFrequency: "weekly",
     priority: product.featured ? 0.9 : 0.75,
-    images: [toAbsoluteUrl(product.image)],
+    images: [toAbsoluteUrl(productImage(product).src)],
   }));
 
   return [...staticRoutes, ...productRoutes];

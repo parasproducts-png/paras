@@ -1856,6 +1856,59 @@ li:has(> .ink-row) {
     0 10px 20px -10px color-mix(in oklch, var(--tag-pigment, var(--color-ink)) 26%, transparent);
 }
 
+.studio-shot {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+  background: #eae9ff;
+}
+.studio-shot--detail {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border-radius: 1rem;
+}
+.studio-shot::before, .studio-shot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/images/studio/base.webp") center / 100% 100% no-repeat;
+  z-index: -2;
+}
+.studio-shot::after {
+  inset: 77% 23% 12%;
+  background: radial-gradient(ellipse, rgb(26 12 64 / 36%), transparent 70%);
+  z-index: -1;
+}
+[data-theme="dark"] .studio-shot::before {
+  background-image:
+    radial-gradient(ellipse at 50% 45%, #736eb4 0%, transparent 68%),
+    url("/images/studio/base.webp");
+  background-color: #392e6c;
+  background-blend-mode: normal, multiply;
+}
+[data-theme="dark"] .studio-shot::after {
+  background: radial-gradient(ellipse, rgb(7 4 27 / 80%), transparent 70%);
+}
+.studio-shot img {
+  position: absolute;
+  bottom: 17%;
+  left: 12%;
+  width: 76%;
+  height: 74%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 4px 4px rgb(24 11 57 / 18%));
+  transform-origin: center bottom;
+  transition: transform 220ms ease-out;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .ink-tag-specimen:is(:hover, :focus-visible) .studio-shot img {
+    transform: scale(1.04);
+  }
+}
+
 /* Professional studio pedestal backdrop for varied-aspect product pack shots */
 .product-stage {
   position: relative;

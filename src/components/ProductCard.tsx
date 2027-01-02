@@ -4,7 +4,8 @@ import { useId } from "react";
 import Link from "next/link";
 import { RiChatQuoteLine } from "@remixicon/react";
 import { PartnerLogo } from "./PartnerLogo";
-import { safeImageSrc } from "@/lib/utils";
+import { productImage } from "@/lib/product-images";
+import { ProductVisual } from "./ProductVisual";
 import type { BrandPartner, Category, Product } from "@/lib/types";
 
 // Match droplet framing to photos that actually show liquid/paste ink or paint.
@@ -65,7 +66,7 @@ export function ProductCard({
   brand?: BrandPartner;
   onRequestQuote?: (product: Product) => void;
 }) {
-  const imageSrc = safeImageSrc(product.image);
+  const { src: imageSrc, srcSet } = productImage(product);
   const isRealPackPhoto =
     imageSrc.startsWith("/images/catalogue/") || imageSrc.startsWith("/uploads/");
   const dropTone = INK_DROP_IMAGE_TONES[imageSrc];
@@ -96,7 +97,9 @@ export function ProductCard({
           className="ink-tag-specimen"
           aria-label={`View ${product.name}`}
         >
-        {isInkDrop ? (
+        {srcSet ? (
+          <ProductVisual product={product} />
+        ) : isInkDrop ? (
           <svg
             aria-hidden="true"
             viewBox="0 0 220 190"

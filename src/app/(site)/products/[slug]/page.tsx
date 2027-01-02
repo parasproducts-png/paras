@@ -15,7 +15,8 @@ import {
 import { readDb } from "@/lib/db";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductDetailActions } from "@/components/ProductDetailActions";
-import { safeImageSrc } from "@/lib/utils";
+import { productImage } from "@/lib/product-images";
+import { ProductVisual } from "@/components/ProductVisual";
 import {
   buildBreadcrumbJsonLd,
   buildPageMetadata,
@@ -42,7 +43,7 @@ export async function generateMetadata({
     title,
     description,
     path: `/products/${product.slug}`,
-    image: safeImageSrc(product.image),
+    image: productImage(product).src,
     imageAlt: product.name,
     keywords: [
       product.name,
@@ -93,7 +94,7 @@ export default async function ProductDetailPage({
     mpn: product.sku,
     description: product.description,
     url: productUrl,
-    image: [toAbsoluteUrl(safeImageSrc(product.image))],
+    image: [toAbsoluteUrl(productImage(product).src)],
     ...(brand ? { brand: { "@type": "Brand", name: brand.name } } : {}),
     ...(category ? { category: category.name } : {}),
     ...(product.specs.length > 0
@@ -166,7 +167,8 @@ export default async function ProductDetailPage({
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-6">
             {(() => {
-              const detailImgSrc = safeImageSrc(product.image);
+              const { src: detailImgSrc, srcSet } = productImage(product);
+              if (srcSet) return <ProductVisual product={product} detail />;
               const isPackShot =
                 detailImgSrc.startsWith("/images/catalogue/") ||
                 detailImgSrc.startsWith("/uploads/");
