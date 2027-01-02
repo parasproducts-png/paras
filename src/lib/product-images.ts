@@ -4,6 +4,21 @@ import catalogue from "./studio-catalogue.json";
 
 type Item = Pick<Product, "image" | "categorySlug" | "slug">;
 const originals = new Set(catalogue);
+const studioPhotos = new Map(catalogue.map(path => [path.slice("/images/catalogue/".length, -4), path]));
+export const studioNames = new Set([
+  ...studioPhotos.keys(),
+  "adhesive", "blanket", "bottle", "film", "granules", "ink", "inkjet", "metallic",
+  "pail", "paper", "plates", "powder", "sheets", "tape", "wash", "wire",
+]);
+
+// Legacy catalogue paths trigger automatic substitutions. Mark an explicit
+// choice of the original so that it survives a save and reload.
+export function selectedImageUrl(url: string) {
+  const path = url.trim();
+  return originals.has(path) || /^\/images\/cat-(print-media|pressroom|liquid-inks|uv-inks)\.jpg$/.test(path)
+    ? path + "?original=1"
+    : path;
+}
 
 // Several stock records share a photo of a different grade or brand.
 // Don't show that label (or link it as the original) on the other products.
@@ -45,18 +60,24 @@ function illustration({ image, categorySlug, slug }: Item) {
   }
 }
 
-export function productImage(product: Item) {
+export function productImage(product: Item): { src: string; srcSet?: string; reference?: string } {
   const original = safeImageSrc(product.image);
+  const explicit = /^\/images\/studio\/([\w-]+)\.webp$/.exec(original)?.[1];
+  if (explicit && studioNames.has(explicit)) return studioImage(explicit, studioPhotos.get(explicit));
   const bundled = originals.has(original);
   const substitute = bundled && sharedIllustration(product);
   const name = bundled
     ? substitute || original.slice("/images/catalogue/".length, -4)
     : illustration(product);
   if (!name) return { src: original };
+  return studioImage(name, bundled && !substitute ? original : undefined);
+}
+
+function studioImage(name: string, reference?: string) {
   const src = `/images/studio/${name}.webp`;
   return {
     src,
     srcSet: `/images/studio/small/${name}.webp 256w, ${src} 576w`,
-    reference: bundled && !substitute ? original : undefined,
+    reference,
   };
 }

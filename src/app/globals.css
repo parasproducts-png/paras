@@ -711,6 +711,14 @@ li:has(> .ink-row) {
 .ink-division:is(:hover, :focus-visible) {
   border-color: var(--pigment);
 }
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .ink-division img {
+    transition: transform 450ms ease-out;
+  }
+  .ink-division:is(:hover, :focus-visible) img {
+    transform: scale(1.04);
+  }
+}
 .ink-row:is(:hover, :focus-visible) svg {
   color: var(--pigment);
 }

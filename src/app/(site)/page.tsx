@@ -26,7 +26,8 @@ import { JourneyCards, type JourneyIconName } from "@/components/JourneyCards";
 import { PigmentSpotlightCards } from "@/components/PigmentSpotlightCards";
 import { ShadeExplorer } from "@/components/ShadeExplorer";
 import { FeaturedProductsSection } from "@/components/HomeInteractive";
-import { buildWhatsAppUrl, safeImageSrc } from "@/lib/utils";
+import { buildWhatsAppUrl } from "@/lib/utils";
+import { divisionImage } from "@/lib/division-images";
 
 const divisionIcons = new Map(Object.entries({ Layers: RiStackLine, Droplets: RiDropLine, Sparkles: RiSparklingLine, Palette: RiPaletteLine, ScrollText: RiFileList3Line, FlaskConical: RiFlaskLine, ShieldCheck: RiShieldCheckLine }));
 
@@ -141,7 +142,7 @@ export default async function HomePage() {
         </div>
       </section>
 
-      {/* Product categories: compact 2-col (4 items) on mobile, full 3-col (6 items) on desktop */}
+      {/* Product divisions */}
       <section className="border-t border-rule bg-paper-2 py-14 sm:py-20 lg:py-28">
         <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-8">
           <div data-aos="ink-title">
@@ -154,7 +155,7 @@ export default async function HomePage() {
           </div>
 
           <div data-stagger-group className="mt-7 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-6 lg:grid-cols-3">
-            {categories.map((cat, idx) => {
+            {categories.map((cat) => {
               const Icon = divisionIcons.get(cat.icon) ?? RiStackLine;
               const count = products.filter((p) => p.categorySlug === cat.slug).length;
               return (
@@ -162,16 +163,17 @@ export default async function HomePage() {
                   data-stagger-item
                   key={cat.id}
                   href={`/products?category=${cat.slug}`}
-                  className={`ink-division surface-card surface-card-interactive min-w-0 overflow-hidden ${idx >= 4 ? "hidden sm:block" : "block"}`}
+                  className="ink-division surface-card surface-card-interactive block min-w-0 overflow-hidden"
                 >
                   <div className="aspect-[16/10] overflow-hidden bg-paper">
                     <img
                       loading="lazy"
-                      src={safeImageSrc(cat.id === "cat-specialty" && cat.image === "/images/cat-offset-inks.jpg" ? "/images/hero-inks.jpg" : cat.image)}
-                      alt={cat.name}
-                      width={640}
-                      height={400}
-                      className="photo-editorial h-full w-full object-cover"
+                      decoding="async"
+                      {...divisionImage(cat)}
+                      alt=""
+                      width={1152}
+                      height={720}
+                      className="h-full w-full object-cover"
                     />
                   </div>
                   <div className="p-3 sm:p-6">
@@ -194,7 +196,7 @@ export default async function HomePage() {
             })}
           </div>
           <Link href="/products" className="btn-secondary mt-5 w-full px-5 text-[13.5px] md:hidden">
-            View all {categories.length} divisions
+            Browse all products
           </Link>
         </div>
       </section>

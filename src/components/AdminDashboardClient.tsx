@@ -28,6 +28,8 @@ import {
 } from "@remixicon/react";
 import { BrandMark } from "./BrandMark";
 import { buildWhatsAppUrl, safeImageSrc } from "@/lib/utils";
+import { productImage, selectedImageUrl } from "@/lib/product-images";
+import { divisionImage } from "@/lib/division-images";
 import type { Database, Product } from "@/lib/types";
 
 type MediaItem = { url: string; name: string; group: string };
@@ -207,7 +209,7 @@ export function AdminDashboardClient({
 
   const openMediaLibrary = async () => {
     setMediaOpen(true);
-    if (mediaItems.length > 0) return;
+    if (mediaLoading) return;
     setMediaLoading(true);
     try {
       const res = await apiCall("/api/admin/media");
@@ -221,6 +223,7 @@ export function AdminDashboardClient({
 
   const openNewProduct = () => {
     setMediaOpen(false);
+    setMediaQuery("");
     setEditingProduct({
       name: "",
       sku: "",
@@ -248,14 +251,24 @@ export function AdminDashboardClient({
     setFeaturesText("Consistent press performance");
   };
 
+  const productText = (p: Product) => ({
+    specs: p.specs.map((s) => `${s.label}: ${s.value}`).join("\n"),
+    packs: p.packSizes.join(", "),
+    substrates: p.substrates.join(", "),
+    apps: p.applications.join(", "),
+    features: p.features.join("\n"),
+  });
+
   const openEditProduct = (p: Product) => {
     setMediaOpen(false);
-    setEditingProduct({ ...p });
-    setSpecsText(p.specs.map((s) => `${s.label}: ${s.value}`).join("\n"));
-    setPackText(p.packSizes.join(", "));
-    setSubstratesText(p.substrates.join(", "));
-    setAppsText(p.applications.join(", "));
-    setFeaturesText(p.features.join("\n"));
+    setMediaQuery("");
+    setEditingProduct({ ...p, image: productImage(p).src });
+    const fields = productText(p);
+    setSpecsText(fields.specs);
+    setPackText(fields.packs);
+    setSubstratesText(fields.substrates);
+    setAppsText(fields.apps);
+    setFeaturesText(fields.features);
   };
 
   const uploadFile = async (file: File, kind: "image" | "document") => {
@@ -284,11 +297,18 @@ export function AdminDashboardClient({
             : { label: line, value: "Standard" };
         });
 
+      const existing = data.products.find(p => p.id === editingProduct.id);
+      const image = selectedImageUrl(editingProduct.image ?? "");
+      const fields = existing && productText(existing);
+      const imageOnly = existing && fields && image !== productImage(existing).src &&
+        (Object.keys(editingProduct) as (keyof Product)[]).every(
+          key => key === "image" || editingProduct[key] === existing[key]
+        ) && specsText === fields.specs && packText === fields.packs &&
+        substratesText === fields.substrates && appsText === fields.apps && featuresText === fields.features;
       const payload = {
         ...editingProduct,
+        image: existing && productImage(existing).src === image ? existing.image : image,
         subCategory: editingProduct.subCategory?.trim() || null,
-        indicativeMrp: null,
-        showMrp: false,
         packSizes: packText.split(",").map((s) => s.trim()).filter(Boolean),
         substrates: substratesText.split(",").map((s) => s.trim()).filter(Boolean),
         applications: appsText.split(",").map((s) => s.trim()).filter(Boolean),
@@ -302,7 +322,7 @@ export function AdminDashboardClient({
         {
           method: isEdit ? "PATCH" : "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
+          body: JSON.stringify(imageOnly ? { image } : payload),
         }
       );
       if (res.ok) {
@@ -717,8 +737,9 @@ export function AdminDashboardClient({
                     </tr>
                   ) : (
                     filteredProducts.map((p) => {
-                      const imgUrl = safeImageSrc(p.image);
+                      const { src: imgUrl, srcSet } = productImage(p);
                       const isPack =
+                        srcSet ||
                         imgUrl.startsWith("/images/catalogue/") ||
                         imgUrl.startsWith("/uploads/");
                       return (
@@ -736,6 +757,8 @@ export function AdminDashboardClient({
                             >
                               <img
                                 src={imgUrl}
+                                srcSet={srcSet}
+                                sizes="48px"
                                 alt={p.name}
                                 loading="lazy"
                                 className={
@@ -1145,7 +1168,7 @@ export function AdminDashboardClient({
                             name: c.name,
                             shortDescription: c.shortDescription,
                             description: c.description,
-                            image: c.image || "/images/cat-offset-inks.jpg",
+                            image: divisionImage(c).src,
                           });
                         }}
                         className="rounded-lg p-1.5 text-ink-2 hover:bg-paper-2 hover:text-accent"
@@ -1230,8 +1253,16 @@ export function AdminDashboardClient({
                   onChange={(e) => setNewCat({ ...newCat, name: e.target.value })}
                   className={inputCls}
                 />
+                {newCat.image && (
+                  <img
+                    src={safeImageSrc(newCat.image)}
+                    alt="Category image preview"
+                    className="aspect-[16/10] w-full max-w-xs rounded-xl object-cover"
+                  />
+                )}
                 <input
-                  placeholder="Category image path (e.g. /images/cat-offset-inks.jpg)"
+                  aria-label="Category image path"
+                  placeholder="Category image URL or path"
                   value={newCat.image}
                   onChange={(e) => setNewCat({ ...newCat, image: e.target.value })}
                   className={inputCls}
@@ -1983,12 +2014,7 @@ export function AdminDashboardClient({
                         <img
                           src={safeImageSrc(editingProduct.image)}
                           alt={editingProduct.name || "Product preview"}
-                          className={
-                            safeImageSrc(editingProduct.image).startsWith("/images/catalogue/") ||
-                            safeImageSrc(editingProduct.image).startsWith("/uploads/")
-                              ? "object-contain"
-                              : "h-full w-full rounded object-cover"
-                          }
+                          className="object-contain"
                         />
                       </div>
                     </div>
@@ -2000,7 +2026,8 @@ export function AdminDashboardClient({
                           onChange={(e) =>
                             setEditingProduct({ ...editingProduct, image: e.target.value })
                           }
-                          placeholder="/images/catalogue/..."
+                          required
+                          placeholder="/images/studio/..."
                           className={`${inputCls} mt-1 font-mono text-[12px] font-normal`}
                         />
                       </label>
@@ -2027,7 +2054,7 @@ export function AdminDashboardClient({
                                 const res = await uploadFile(f, "image");
                                 setEditingProduct({ ...editingProduct, image: res.url });
                                 setMediaItems([]);
-                                notify("Image uploaded & applied.");
+                                notify("Photo uploaded. Save the product to publish it.");
                               } catch (err) {
                                 notify(
                                   err instanceof Error ? err.message : "Image upload failed",
@@ -2052,7 +2079,7 @@ export function AdminDashboardClient({
                             type="search"
                             value={mediaQuery}
                             onChange={(e) => setMediaQuery(e.target.value)}
-                            placeholder="Filter photos..."
+                            placeholder="Search photos or type Studio"
                             className={`${inputCls} !min-h-[34px] !py-1 text-[12px]`}
                           />
                           <button
@@ -2075,6 +2102,7 @@ export function AdminDashboardClient({
                               <button
                                 key={m.url}
                                 type="button"
+                                aria-pressed={selected}
                                 onClick={() => {
                                   setEditingProduct({ ...editingProduct, image: m.url });
                                   setMediaOpen(false);
@@ -2088,14 +2116,14 @@ export function AdminDashboardClient({
                               >
                                 <div className="flex aspect-square items-center justify-center overflow-hidden rounded">
                                   <img
-                                    src={m.url}
+                                    src={m.group === "Studio" ? m.url.replace("/studio/", "/studio/small/") : m.url}
                                     alt={m.name}
                                     loading="lazy"
                                     className="h-full w-full object-contain"
                                   />
                                 </div>
                                 <span className="mt-1 block truncate text-[10px] text-ink-2">
-                                  {m.name}
+                                  {m.group} · {m.name}
                                 </span>
                               </button>
                             );
